@@ -1,5 +1,53 @@
 [
   {
+    "id": "cmwivdfwu01hr4qc7k81a53zr",
+    "titleEn": "Poultry WorldData and artificial intelligence: The next revolutionNov 12News",
+    "titleZh": "数据与人工智能：蛋鸡行业的下一场革命",
+    "summaryZh": "荷兰合作银行与世界蛋品组织联合发布报告，指出全球蛋鸡行业正进入以数据、自动化、人工智能和互联数字系统为驱动的新时代。报告提出智慧数字蛋品价值链框架，涵盖传感器、计算机视觉、声学监测、数据平台、AI和机器人等8项互联功能，强调技术集成而非孤立应用。报告识别了投资自动化和数字化的三大理由：提高生产力、降低风险、改善规划，并指出需求驱动的供应规划是最具商业价值的机会之一。",
+    "featuredReason": "该报告由荷兰合作银行与世界蛋品组织联合发布，系统提出了蛋鸡行业数字化转型的框架和商业逻辑，对智慧畜牧从业者理解AI、传感器和数据分析在蛋鸡价值链中的集成应用具有重要参考价值。",
+    "url": "https://www.foodagribusiness.world/poultry/data-and-artificial-intelligence-the-next-revolution",
+    "source": {
+      "name": "Poultry World",
+      "nameZh": "禽业世界",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "poultryworld",
+    "species": "poultry",
+    "category": "livestock",
+    "subcategory": "poultry",
+    "techTags": "",
+    "qualityScore": 63,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "publishedAt": "2026-11-12T08:11:38.998Z"
+  },
+  {
+    "id": "cmwivdfyk01hz4qc7n1vexbs3",
+    "titleEn": "Poultry WorldPartnerThe benefits of integrating climate, feed and water management in poultry housesNov 11",
+    "titleZh": "家禽舍环境、饲料与饮水一体化管理的优势",
+    "summaryZh": "本文介绍了家禽养殖中气候、饲料和饮水系统整合管理的必要性与优势。通过集中控制平台（如Fortica MAX和iHotraco Farm Manager），养殖户可消除数据孤岛，实现环境与采食饮水的联动监控、早期异常检测、统一报警管理、远程监管及多场区对标，降低人工依赖与人为失误，提升动物性能与运营效率。",
+    "featuredReason": "本文系统阐述了家禽舍环境、饲料与饮水一体化管理的技术路径与运营价值，对智慧畜牧从业者理解多系统集成、远程监控和规模化管理的落地实践具有直接参考意义。",
+    "url": "https://www.foodagribusiness.world/poultry/the-benefits-of-integrating-climate-feed-and-water-management-in-poultry-houses",
+    "source": {
+      "name": "Poultry World",
+      "nameZh": "禽业世界",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "poultryworld",
+    "species": "poultry",
+    "category": "livestock",
+    "subcategory": "poultry",
+    "techTags": "",
+    "qualityScore": 62,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "publishedAt": "2026-11-11T07:00:00.000Z"
+  },
+  {
     "id": "cmw8v2tnt01i7jy1mmbitpdwp",
     "titleEn": "Poultry WorldIn-ovo sexing advances across the USNov 3Article",
     "titleZh": "美国蛋鸡行业加速应用蛋内性别鉴定技术",

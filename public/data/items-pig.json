@@ -1,5 +1,29 @@
 [
   {
+    "id": "cmwivcxka004b4qc75i42lcgk",
+    "titleEn": "Putting a price on pig health",
+    "titleZh": "为猪的健康定价：消费者愿为精准畜牧技术买单吗？",
+    "summaryZh": "密歇根州立大学研究调查了4004名美国猪肉消费者，量化了他们对精准畜牧技术（PLF）改善猪只福利的支付意愿。研究发现，消费者愿意为猪只物理健康、心理健康和自然行为的改善支付溢价，且改善程度越大溢价越高。其中物理健康的高改善获得最高溢价（每磅4.25美元）。研究建议养殖户和科技公司优先投资能早期发现疾病和跛行的物理健康工具，同时不应忽视心理健康和自然行为的显著改善。",
+    "featuredReason": "该研究首次量化了消费者对精准畜牧技术改善猪只福利的支付意愿，为智慧畜牧技术投资回报提供了市场端数据支撑，对养殖企业和技术供应商的产品定位与定价策略具有直接参考价值。",
+    "url": "https://www.nationalhogfarmer.com/livestock-management/putting-a-price-on-pig-health",
+    "source": {
+      "name": "National Hog Farmer",
+      "nameZh": "美国养猪人",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "nationalhogfarmer",
+    "species": "pig",
+    "category": "livestock",
+    "subcategory": "pig",
+    "techTags": "",
+    "qualityScore": 64,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "publishedAt": "2026-11-09T14:34:29.000Z"
+  },
+  {
     "id": "cmw8v2ot901gtjy1mem80y3k3",
     "titleEn": "Nov 4NewsPig ProgressWrapping up October 2026: What’s new in the world of pigs?October brought a wide range of developments across the global pig industry. Here is an update of the latest news and updates.",
     "titleZh": "2026年10月全球猪业动态汇总",
@@ -234,7 +258,7 @@
     "subcategory": "pig",
     "techTags": "",
     "qualityScore": 62,
-    "multiSourceCount": 12,
+    "multiSourceCount": 13,
     "isFeatured": false,
     "isHot": false,
     "publishedAt": "2026-09-27T23:00:00.000Z"
@@ -424,7 +448,7 @@
     "species": "pig",
     "category": "aggtech",
     "subcategory": "pig",
-    "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
+    "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
     "qualityScore": 71,
     "multiSourceCount": 3,
     "isFeatured": true,

@@ -1,0 +1,39 @@
+{
+  "id": "cmwivcpdy000t4qc7kd2glr5z",
+  "titleEn": "Naïo extends robot Oz with new plug-planting implement",
+  "titleZh": "Naïo为Oz机器人新增穴盘移栽插件，拓展果蔬种植全周期自动化",
+  "summaryZh": "法国Naïo公司为其农业机器人Oz新增穴盘移栽插件，使其从单一除草功能扩展为覆盖种植、播种、除草、割草和运输等多环节的自主多功能平台。该插件强调精准种植与行距一致性为后续机械除草奠定基础，配合RTK导航实现田间地图复用。Oz每天作业近1英亩、续航8小时，已兼容35种以上农具。此举反映农业机器人从专用设备向全周期自主助手演进的趋势，对果蔬种植自动化具有参考价值。",
+  "featuredReason": "该新闻展示了农业机器人从单一除草功能向覆盖种植全周期的多功能自主平台演进，其“精准建植支撑精准除草”的农艺逻辑和RTK地图复用思路，对智慧畜牧中种植环节的自动化集成与农机协同具有直接借鉴意义。",
+  "url": "https://www.futurefarming.com/tech-in-focus/field-robots/na-o-extends-robot-oz-with-new-plug-planting-implement/",
+  "source": {
+    "name": "Future Farming",
+    "nameZh": "未来农业",
+    "tier": "T1",
+    "sourceType": "行业新闻站"
+  },
+  "sourceId": "futurefarming",
+  "species": "fruit",
+  "category": "crop",
+  "subcategory": "fruit",
+  "techTags": "",
+  "qualityScore": 78,
+  "multiSourceCount": 1,
+  "isFeatured": true,
+  "isHot": true,
+  "publishedAt": "2026-11-10T07:00:00.000Z",
+  "contentFull": "Naïo extends robot Oz with new plug-planting implement\n\n 10-11 | Field robots | News\n\nLinkedInFacebookXWhatsAppPrint\n\nNaïo emphasises that precise planting, consistent spacing and well-defined rows are essential for effective mechanical weeding later in the season. Photos: Naïo\n\nFrench company Naïo has presented the latest evolution of its agricultural robot, Oz. Known for its mechanical weeding capabilities, Oz is now expanding further into the crop cycle with a new plug-planting solution for vegetable transplants.\n\nThe new implement increases the range of crops that can be established with Oz and strengthens its role as a versatile autonomous assistant – from planting to harvest. For Naïo, the new planter reflects the agronomic principle that successful weeding starts with successful crop establishment.\n\nGrowing number of operations\n\nNaïo emphasises that precise planting, consistent spacing and well-defined rows are essential for effective mechanical weeding later in the season. “If you want to weed precisely, you first need to establish the crop precisely”, says Matthias Carriere, General Manager of Naïo. “With Oz, we are connecting these 2 stages of the crop cycle. The robot can help establish the crop and then return to the same field to cultivate and weed it.” With more than 35 compatible implements, Oz can now support a growing number of operations, including plug planting, seeding, cultivation, mechanical weeding, mowing and crop transport. Its RTK navigation allows growers to create and reuse field maps, maintaining continuity between operations throughout the season. The compact electric robot offers up to eight hours of operation and almost 1 acre a day.\n\nThe company says it is moving towards a robot that can be useful throughout the season.\n\nMulti-purpose platform\n\nNaïo says the evolution of Oz responds to a simple challenge faced by vegetable growers: many operations are repetitive, physically demanding and difficult to staff. Naïo points out that it is building a multi-purpose autonomous platform that can take on different jobs according to the needs of farms, instead of a dedicated robot for a specific task. Carriere: “Oz started with weeding, but farmers quickly showed us that they needed help with many other operations. Today, we are moving toward a robot that can be useful throughout the season – not just for one job, but as an autonomous crop-cycle assistant.’\n\nEarlier this year, Naïo and KIOTI Europe, a global agricultural equipment brand of South Korea’s Daedong Group, announced the launch of a strategic and industrial partnership. This collaboration brings together KIOTI’s industrial expertise and international commercial network with NAÏO’s advanced know-how in agricultural robotics. Under this partnership, KIOTI and Naïo will cooperate on several strategic areas, including the industrialisation of robotic agricultural solutions, cost optimisation and commercial development across European and international markets.\n\nFounded in France in 2011, Naïo develops autonomous electric agricultural robots for vegetable, specialty crop, vineyard and nursery production. Its robots – Oz, Ted, Jo and Orio – operate across five continents.\n\nLinkedInFacebookXWhatsAppPrint\n\n \n\n René Groeneveld Correspondent for Australia\n\nMore about\n\nagricultural robots\n\nautonomous farm equipment\n\nmechanical weeding\n\nad\n\nLEARN MORE\n\nRelated articles\n\n12-11 | \n News\n\nBlitz Electric Weeder uses electricity and camera technology to control weeds\n\n11-11 | \n News\n\nEcorobotix introduces Ara spot sprayers with new working widths and tanks\n\n11-11 | \n News\n\nStudy: Small field robots could cut onion growing costs by 75%\n\n04-11 | \n News\n\nEarth Rover sells first 10 light-weeding robots\n\n \n\n Buyers guides & Catalogues\n\n \n\n Subscribe to our YouTube channel",
+  "translationZh": "法国公司Naïo展示了其农业机器人Oz的最新进化版本。Oz以机械除草能力著称，如今通过全新的穴盘移栽解决方案进一步拓展至作物生长周期，用于蔬菜移栽。\n\n这一新插件扩大了Oz可种植的作物范围，并强化了其作为多功能自主助手的角色——从种植到收获。对Naïo而言，新移栽机体现了“成功除草始于成功建植”的农艺原则。\n\n**作业种类不断增加**\n\nNaïo强调，精准种植、一致的株距和清晰的行距对于后期有效机械除草至关重要。“如果你想精准除草，首先需要精准建植作物”，Naïo总经理Matthias Carriere表示。“通过Oz，我们将作物周期的这两个阶段连接起来。机器人可以帮助建植作物，然后返回同一块田进行中耕和除草。”凭借超过35种兼容农具，Oz目前可支持越来越多的作业，包括穴盘移栽、播种、中耕、机械除草、割草和作物运输。其RTK导航允许种植者创建并重复使用田间地图，在整个季节保持各项作业之间的连续性。这款紧凑型电动机器人可连续作业长达8小时，每天作业近1英亩。\n\n该公司表示，其正朝着打造一款在整个季节都能发挥作用的机器人方向迈进。\n\n**多功能平台**\n\nNaïo称，Oz的进化回应了蔬菜种植者面临的一个简单挑战：许多作业重复性强、体力消耗大且难以配备人员。Naïo指出，其正在构建一个多用途自主平台，可根据农场需求承担不同工作，而非针对特定任务的专用机器人。Carriere表示：“Oz从除草起步，但农民很快向我们表明，他们需要许多其他作业的帮助。今天，我们正朝着一个在整个季节都有用的机器人迈进——不是只做一项工作，而是作为自主的作物周期助手。”\n\n今年早些时候，Naïo与韩国大东集团旗下全球农业设备品牌KIOTI Europe宣布启动战略与工业合作。这一合作将KIOTI的工业专长和国际商业网络与Naïo在农业机器人领域的先进技术相结合。根据合作协议，KIOTI和Naïo将在多个战略领域开展合作，包括农业机器人解决方案的工业化、成本优化以及欧洲和国际市场的商业开发。\n\nNaïo于2011年在法国成立，开发用于蔬菜、特种作物、葡萄园和苗圃生产的自主电动农业机器人。其机器人——Oz、Ted、Jo和Orio——在五大洲运行。",
+  "images": [
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_848,h_565/https://www.futurefarming.com/app/uploads/2026/11/1-Naio-resize-2000-848x565.jpeg",
+    "https://www.futurefarming.com/?attachment_id=32166",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_272,h_272/https://www.futurefarming.com/app/uploads/2021/02/foto-Rene-Groeneveld-vierkant.jpg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/11/Blitz-crop-resize-2000-1024x682-resize-2000-389x260.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/11/Ara-1200-crop-resize-2000-resize-2000-389x260.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/11/Farmrobo-resize-2000-389x260.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/11/Earth-ROver-resize-2000-389x260.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_818,h_619/https://www.futurefarming.com/app/uploads/2025/02/DG-Do-you-want-to-know-whats-happening-2.png"
+  ],
+  "author": "René Groeneveld",
+  "contentHtml": "French company Naïo has presented the latest evolution of its agricultural robot, Oz. Known for its mechanical weeding capabilities, Oz is now expanding further into the crop cycle with a new plug-planting solution for vegetable transplants.",
+  "scrapeMethod": "web_scrape"
+}

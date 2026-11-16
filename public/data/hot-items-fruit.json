@@ -1,5 +1,53 @@
 [
   {
+    "id": "cmwivcpdt000p4qc7lv0dfpkl",
+    "titleEn": "Spray Logics: how a wildlife saving innovation led to protecting crops and fruits",
+    "titleZh": "Spray Logics：从拯救野生动物到保护果蔬的传感器创新",
+    "summaryZh": "Spray Logics公司将其用于割草时探测幼鹿的红外传感器技术，拓展至大田和果园/葡萄园的精准喷雾。该系统通过NIR传感器识别树干、叶片、花朵和果实，实现变量喷洒，可减少70-80%的植保化学品使用和80%以上的飘移。文章介绍了技术原理、产品形态、成本及与Goldacres的合作，对智慧农业传感器应用有参考价值。",
+    "featuredReason": "该案例展示了红外传感器技术从野生动物保护跨界到精准植保的创新路径，其减少70-80%化学品使用的数据对智慧种植和畜牧场周边作物管理均有借鉴意义，且成本信息明确，便于评估落地可行性。",
+    "url": "https://www.futurefarming.com/smart-farming/spray-logics-how-a-wildlife-saving-innovation-led-to-protecting-crops-and-fruits/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "fruit",
+    "category": "crop",
+    "subcategory": "fruit",
+    "techTags": "",
+    "qualityScore": 79,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "publishedAt": "2026-11-10T11:00:00.000Z"
+  },
+  {
+    "id": "cmwivcpdy000t4qc7kd2glr5z",
+    "titleEn": "Naïo extends robot Oz with new plug-planting implement",
+    "titleZh": "Naïo为Oz机器人新增穴盘移栽插件，拓展果蔬种植全周期自动化",
+    "summaryZh": "法国Naïo公司为其农业机器人Oz新增穴盘移栽插件，使其从单一除草功能扩展为覆盖种植、播种、除草、割草和运输等多环节的自主多功能平台。该插件强调精准种植与行距一致性为后续机械除草奠定基础，配合RTK导航实现田间地图复用。Oz每天作业近1英亩、续航8小时，已兼容35种以上农具。此举反映农业机器人从专用设备向全周期自主助手演进的趋势，对果蔬种植自动化具有参考价值。",
+    "featuredReason": "该新闻展示了农业机器人从单一除草功能向覆盖种植全周期的多功能自主平台演进，其“精准建植支撑精准除草”的农艺逻辑和RTK地图复用思路，对智慧畜牧中种植环节的自动化集成与农机协同具有直接借鉴意义。",
+    "url": "https://www.futurefarming.com/tech-in-focus/field-robots/na-o-extends-robot-oz-with-new-plug-planting-implement/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "fruit",
+    "category": "crop",
+    "subcategory": "fruit",
+    "techTags": "",
+    "qualityScore": 78,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "publishedAt": "2026-11-10T07:00:00.000Z"
+  },
+  {
     "id": "cmvyufccl000lfwtranp4d4fd",
     "titleEn": "Kingman Ag autonomous tractors (also) for GNSS-denied environments",
     "titleZh": "Kingman Ag自主拖拉机：无GNSS环境也能作业",
@@ -18,7 +66,7 @@
     "subcategory": "fruit",
     "techTags": "",
     "qualityScore": 82,
-    "multiSourceCount": 2,
+    "multiSourceCount": 3,
     "isFeatured": true,
     "isHot": true,
     "publishedAt": "2026-10-28T07:00:00.000Z"
@@ -42,7 +90,7 @@
     "subcategory": "fruit",
     "techTags": "",
     "qualityScore": 78,
-    "multiSourceCount": 2,
+    "multiSourceCount": 3,
     "isFeatured": true,
     "isHot": true,
     "publishedAt": "2026-10-26T09:00:00.000Z"
@@ -66,57 +114,9 @@
     "subcategory": "fruit",
     "techTags": "",
     "qualityScore": 78,
-    "multiSourceCount": 3,
+    "multiSourceCount": 4,
     "isFeatured": false,
     "isHot": true,
     "publishedAt": "2026-10-19T19:34:43.000Z"
-  },
-  {
-    "id": "cmtqqpi7r000deil71t7iwclh",
-    "titleEn": "4 Autonomous systems tested: what do fruit growers think?",
-    "titleZh": "四种自主系统实地测试：果农的真实评价",
-    "summaryZh": "荷兰Randwijk水果研究中心组织果农实地测试了GOtrack、iQuus、AgXeed和AlgroUP四种果园自主作业系统。四位果农分享了各自的使用体验，讨论了这些系统在果园作业中的实际表现、应用潜力以及推广障碍。文章反映了自主农机从概念走向果园实践的真实反馈，对智慧农业装备的落地应用具有参考价值。",
-    "featuredReason": "本文通过果农实地测试的真实反馈，揭示了自主农机在果园场景中的实际表现与推广障碍，对智慧畜牧行业理解自动化技术落地路径具有跨领域借鉴意义。",
-    "url": "https://www.futurefarming.com/tech-in-focus/autonomous-semiauto-steering/autonomous-vehicles/4-autonomous-systems-tested-what-do-fruit-growers-think/",
-    "source": {
-      "name": "Future Farming",
-      "nameZh": "未来农业",
-      "tier": "T1",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "futurefarming",
-    "species": "fruit",
-    "category": "crop",
-    "subcategory": "fruit",
-    "techTags": "",
-    "qualityScore": 78,
-    "multiSourceCount": 4,
-    "isFeatured": false,
-    "isHot": true,
-    "publishedAt": "2026-09-02T10:00:00.000Z"
-  },
-  {
-    "id": "cmtgsnmst000h8ahsswpqwrru",
-    "titleEn": "GUSS to add native-color lidar to autonomous orchard sprayers",
-    "titleZh": "GUSS为自主果园喷雾机配备原生彩色激光雷达",
-    "summaryZh": "GUSS Automation（约翰迪尔子公司）计划为其下一代自主果园机械配备Ouster新型Rev8 OS0激光雷达。该传感器具有90度垂直视场角，每秒可生成1040万个3D测量点，能3D映射树干、作物行和地形，在GPS信号受限的果园和葡萄园环境中提升导航与障碍物检测能力。Rev8系列最大亮点是原生彩色激光雷达技术，可在同一传感器架构内同时捕获深度和颜色数据，简化感知系统。目前一名操作员可监控多达八台自主机器，新技术将进一步增强其感知能力。",
-    "featuredReason": "该新闻展示了激光雷达技术（尤其是原生彩色3D感知）在果园自主作业中的前沿应用，对智慧畜牧和精准农业领域的从业者了解自主机械感知技术发展趋势具有重要参考价值。",
-    "url": "https://www.futurefarming.com/tech-in-focus/guss-to-add-native-color-lidar-to-autonomous-orchard-sprayers/",
-    "source": {
-      "name": "Future Farming",
-      "nameZh": "未来农业",
-      "tier": "T1",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "futurefarming",
-    "species": "fruit",
-    "category": "crop",
-    "subcategory": "fruit",
-    "techTags": "",
-    "qualityScore": 77,
-    "multiSourceCount": 4,
-    "isFeatured": false,
-    "isHot": true,
-    "publishedAt": "2026-08-28T06:00:42.000Z"
   }
 ]

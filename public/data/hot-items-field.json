@@ -1,5 +1,53 @@
 [
   {
+    "id": "cmwivcpdv000r4qc7r1rws430",
+    "titleEn": "Europe’s soil health gets a boost with new digital tools for farmers",
+    "titleZh": "欧洲推出AI土壤健康数字工具，助力农民参与国家土壤监测",
+    "summaryZh": "欧盟资助的AI4SoilHealth项目开发了基于人工智能的土壤健康查看器平台和田间快速检测工具，帮助农民和土地管理者无需实验室即可评估土壤健康状况。该平台利用预测性AI和地球观测技术实时评估田块状况，并生成全田土壤健康地图，内置聊天机器人支持自然语言查询。项目还提供开放获取的培训资源，并计划于2026年12月举办Soil Health Now!会议，推动欧洲土壤监测框架落地。",
+    "featuredReason": "该报道展示了AI和数字工具在土壤健康监测领域的前沿应用，虽聚焦种植业土壤管理，但其“无实验室快速检测+AI预测建模+田间数字化决策”的模式对智慧畜牧中的牧场土壤管理、粪污还田监测和种养结合场景具有直接借鉴意义，值得行业人士关注。",
+    "url": "https://www.futurefarming.com/smart-farming/europe-s-soil-health-gets-a-boost-with-new-digital-tools-for-farmers/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 75,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": true,
+    "publishedAt": "2026-11-10T11:00:00.000Z"
+  },
+  {
+    "id": "cmwivcpe2000x4qc7qddqi44r",
+    "titleEn": "Who is to blame if an agricultural robot kills someone?",
+    "titleZh": "农业机器人致人死亡，责任该由谁承担？",
+    "summaryZh": "本文探讨了自主农业机械日益普及背景下的事故责任归属难题。通过荷兰一起GPS引导拖拉机致人死亡的真实判例，以及美国加州的历史案例，文章分析了农民、制造商、软件开发者及操作员之间复杂的责任划分。作者呼吁农业行业借鉴自动驾驶汽车领域的经验，尽快完善相关法规和操作规范，并强调机器人可以无人驾驶，但不能无人负责。",
+    "featuredReason": "智慧畜牧从业者常关注养殖端自动化，但大田农机自主化的事故责任判例与监管讨论同样具有前瞻参考价值——随着牧场无人设备增多，责任划分与安全监管将成为无法回避的行业议题。",
+    "url": "https://www.futurefarming.com/smart-farming/who-is-to-blame-if-an-agricultural-robot-kills-someone/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 79,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "publishedAt": "2026-11-09T07:00:00.000Z"
+  },
+  {
     "id": "cmw8v22jb000hjy1mco84jtdp",
     "titleEn": "Sabanto links autonomy to Precision Planting’s 20|20 for unmanned planting",
     "titleZh": "Sabanto将自动驾驶与Precision Planting 20|20系统集成，实现无人播种",
@@ -18,7 +66,7 @@
     "subcategory": "field",
     "techTags": "",
     "qualityScore": 78,
-    "multiSourceCount": 1,
+    "multiSourceCount": 2,
     "isFeatured": true,
     "isHot": true,
     "publishedAt": "2026-11-06T07:00:00.000Z"
@@ -42,7 +90,7 @@
     "subcategory": "field",
     "techTags": "",
     "qualityScore": 78,
-    "multiSourceCount": 1,
+    "multiSourceCount": 2,
     "isFeatured": true,
     "isHot": true,
     "publishedAt": "2026-11-02T08:00:00.000Z"
@@ -66,57 +114,9 @@
     "subcategory": "field",
     "techTags": "",
     "qualityScore": 80,
-    "multiSourceCount": 2,
+    "multiSourceCount": 3,
     "isFeatured": true,
     "isHot": true,
     "publishedAt": "2026-10-28T13:00:00.000Z"
-  },
-  {
-    "id": "cmvyufccp000pfwtr0yp7ga6u",
-    "titleEn": "Laser weeding and electrocution at the same time",
-    "titleZh": "Andela推出激光与电击联合除草机器人，产能翻倍并实现全田覆盖",
-    "summaryZh": "Andela发布第二代除草机器人，采用新型M-pede机械臂将行内间距从45厘米缩小至25厘米，实现全田覆盖，单臂除草速度从每秒3株提升至8株。机器人可同时搭载电击除草臂和激光除草模块，激光处理5毫米以下小杂草，电击应对大草，组合产能预计达每秒15株。新一代4.5米机型可匹配旧款9米机型产能，并计划下季实现全自主作业，旧机型有望改装升级。",
-    "featuredReason": "该报道展示了激光与电击联合除草的技术路线及模块化机械臂设计，对关注田间自动化除草、机器人产能提升和全自主作业的智慧农业从业者具有直接参考价值，尤其适合大田和有机农业场景。",
-    "url": "https://www.futurefarming.com/tech-in-focus/field-robots/laser-weeding-and-electrocution-at-the-same-time/",
-    "source": {
-      "name": "Future Farming",
-      "nameZh": "未来农业",
-      "tier": "T1",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "futurefarming",
-    "species": "field",
-    "category": "crop",
-    "subcategory": "field",
-    "techTags": "",
-    "qualityScore": 79,
-    "multiSourceCount": 2,
-    "isFeatured": true,
-    "isHot": true,
-    "publishedAt": "2026-10-27T14:30:00.000Z"
-  },
-  {
-    "id": "cmvorl263000h6bpndivx4lm0",
-    "titleEn": "FieldSense FSR500: lightweight spraying robot designed for easy farm repairs",
-    "titleZh": "FieldSense FSR500：轻量易维修的田间喷洒机器人",
-    "summaryZh": "澳大利亚初创公司FieldSense计划于2027年初推出600公斤电动田间机器人FSR500，载重500公斤、药箱300升，采用现成零部件便于农户自行维修。目前已完成约100公顷喷洒试验，续航6小时，支持RTK导航和远程监控。文章详细介绍了其技术参数、商业模式、试点农场及未来自动化补液和换电规划，对智慧农业机器人落地有较高参考价值。",
-    "featuredReason": "该文详细介绍了轻量化、易维修、低成本的电动田间喷洒机器人从原型到商业化的路径，包括技术参数、试验数据、商业模式和试点案例，对智慧畜牧中自动化喷洒、远程监控和机器人可维修性设计有直接参考价值，尤其适合关注牧场和饲料地植保自动化的从业者。",
-    "url": "https://www.futurefarming.com/smart-farming/fieldsense-fsr500-lightweight-spraying-robot-designed-for-easy-farm-repairs/",
-    "source": {
-      "name": "Future Farming",
-      "nameZh": "未来农业",
-      "tier": "T1",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "futurefarming",
-    "species": "field",
-    "category": "crop",
-    "subcategory": "field",
-    "techTags": "",
-    "qualityScore": 78,
-    "multiSourceCount": 3,
-    "isFeatured": false,
-    "isHot": true,
-    "publishedAt": "2026-10-22T08:00:00.000Z"
   }
 ]
