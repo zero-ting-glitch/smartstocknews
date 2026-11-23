@@ -1,5 +1,29 @@
 [
   {
+    "id": "cmwsxyjpv01iztmms30nox8u3",
+    "titleEn": "Poultry WorldTechnology reduces Salmonella on poultry carcasses by 99.8%Nov 18News",
+    "titleZh": "巴西新技术可将禽胴体沙门氏菌污染降低99.8%",
+    "summaryZh": "巴西Biopark研究人员开发出一种处理技术，在模拟工业加工条件下可将鸡胴体沙门氏菌污染降低99.8%，猪胴体降低95.4%。该技术成本极低（每吨鸡肉约0.52欧元），无化学残留，不影响肉质感官品质，且未发现细菌适应性。目前尚处于知识产权保护和监管审批阶段，未商业化。该技术为肉类加工环节的食品安全控制提供了新方案，对家禽和养猪行业具有重要参考价值。",
+    "featuredReason": "该技术以极低成本实现沙门氏菌大幅降低且无残留，直击家禽加工食品安全痛点，对关注减抗与出口合规的禽业从业者具有重要参考价值。",
+    "url": "https://www.foodagribusiness.world/poultry/technology-reduces-salmonella-on-poultry-carcasses-by-99-8",
+    "source": {
+      "name": "Poultry World",
+      "nameZh": "禽业世界",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "poultryworld",
+    "species": "poultry",
+    "category": "livestock",
+    "subcategory": "poultry",
+    "techTags": "",
+    "qualityScore": 48,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "publishedAt": "2026-11-18T09:00:00.000Z"
+  },
+  {
     "id": "cmwivdfwu01hr4qc7k81a53zr",
     "titleEn": "Poultry WorldData and artificial intelligence: The next revolutionNov 12News",
     "titleZh": "数据与人工智能：蛋鸡行业的下一场革命",
