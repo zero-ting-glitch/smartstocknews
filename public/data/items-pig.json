@@ -1,5 +1,29 @@
 [
   {
+    "id": "cmx2zb0vc01hhni8kg5x8nxvz",
+    "titleEn": "Nov 30InterviewPig ProgressMarianne Kaiser (Aarhus University): 'Sows are telling many  stories that go unnoticed'Targeted information can translate into targeted management and treatments of sows, to make sure the animals’ longevity can be sustainably supported.",
+    "titleZh": "奥胡斯大学Marianne Kaiser：母猪在诉说被忽视的故事",
+    "summaryZh": "丹麦奥胡斯大学助理教授Marianne Kaiser在专访中阐述母猪长寿的三大意义——动物福利、经济效益与环境 impact，并指出精准畜牧技术（PLF）通过唾液、血液生物标志物及行为监测等手段，可实现母猪健康的早期诊断与精准管理。她强调技术是补充而非替代人力，并展望大数据与算法在育种选择中的应用前景。",
+    "featuredReason": "该专访将精准畜牧技术与母猪长寿这一行业热点议题紧密结合，提供了生物标志物监测、大数据诊断等前沿思路，并深入剖析了动物福利、经济效益与环境影响的联动关系，对智慧畜牧从业者具有战略参考价值。",
+    "url": "https://www.foodagribusiness.world/pigs/sows-are-telling-so-many",
+    "source": {
+      "name": "Pig Progress",
+      "nameZh": "猪业进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "pigprogress",
+    "species": "pig",
+    "category": "livestock",
+    "subcategory": "pig",
+    "techTags": "",
+    "qualityScore": 59,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "publishedAt": "2026-11-30T06:00:00.068Z"
+  },
+  {
     "id": "cmwivcxka004b4qc75i42lcgk",
     "titleEn": "Putting a price on pig health",
     "titleZh": "为猪的健康定价：消费者愿为精准畜牧技术买单吗？",
@@ -258,7 +282,7 @@
     "subcategory": "pig",
     "techTags": "",
     "qualityScore": 62,
-    "multiSourceCount": 14,
+    "multiSourceCount": 15,
     "isFeatured": false,
     "isHot": false,
     "publishedAt": "2026-09-27T23:00:00.000Z"
@@ -448,7 +472,7 @@
     "species": "pig",
     "category": "aggtech",
     "subcategory": "pig",
-    "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
+    "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
     "qualityScore": 71,
     "multiSourceCount": 3,
     "isFeatured": true,

@@ -1,5 +1,29 @@
 [
   {
+    "id": "cmx2zav1t015rni8kwcb69jyg",
+    "titleEn": "Venezuela chicken output jumps 50% in 2025",
+    "titleZh": "委内瑞拉2025年鸡肉产量激增50%",
+    "summaryZh": "美国农业部海外农业局数据显示，委内瑞拉2025年鸡肉产量达824,825吨，同比增长50%，延续2023年以来的增长趋势。增长动力来自生产力提升、市场份额扩大以及过去十年对自动化高效禽舍等基础设施和技术的持续投资。2026年产量预计稳定在830,000吨。低生产成本和稳定的玉米、豆粕价格使禽肉更具价格竞争力，鸡肉消费达十年最高水平，但220%的通胀率可能抑制消费支出。",
+    "featuredReason": "该报道揭示了新兴市场家禽业通过自动化禽舍和技术升级实现产能跃升的路径，对关注智慧畜牧全球化机遇、尤其是拉美市场设备与技术输出的从业者具有参考价值。",
+    "url": "https://www.thepoultrysite.com/news/2026/11/venezuela-chicken-output-jumps-50-in-2025",
+    "source": {
+      "name": "The Poultry Site",
+      "nameZh": "禽业网",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "thepoultrysite",
+    "species": "poultry",
+    "category": "livestock",
+    "subcategory": "poultry",
+    "techTags": "",
+    "qualityScore": 41,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "publishedAt": "2026-11-24T00:00:00.000Z"
+  },
+  {
     "id": "cmwsxyjpv01iztmms30nox8u3",
     "titleEn": "Poultry WorldTechnology reduces Salmonella on poultry carcasses by 99.8%Nov 18News",
     "titleZh": "巴西新技术可将禽胴体沙门氏菌污染降低99.8%",
@@ -982,6 +1006,30 @@
     "isFeatured": false,
     "isHot": false,
     "publishedAt": "2026-06-01T14:33:00.000Z"
+  },
+  {
+    "id": "cmx2zavwd01h9ni8kh8lj4r29",
+    "titleEn": "VIV Select India debuts with global livestock focus",
+    "titleZh": "VIV Select India首秀，聚焦全球畜牧",
+    "summaryZh": "VIV Select India 2026将于4月22-24日在新德里首次举办，汇聚130余家国内外展商，覆盖欧洲、中东和亚洲。展会由VNU Exhibitions Europe与印度家禽联合会合作举办，聚焦饲料到食品链的技术转移、商业增长和国际合作，涵盖自动化、精准系统、动物健康、生物安全、加工和数字工具等解决方案，并设专家论坛探讨AI、营养、加工和疫苗等议题。",
+    "featuredReason": "印度动物蛋白市场快速扩张，VIV首次落地印度，汇聚全球130余家展商，自动化、AI和数字工具成为重点议题，是了解南亚智慧畜牧市场格局和出海机会的重要窗口。",
+    "url": "https://www.thepoultrysite.com/news/2026/04/viv-select-india-debuts-with-global-livestock-focus",
+    "source": {
+      "name": "The Poultry Site",
+      "nameZh": "禽业网",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "thepoultrysite",
+    "species": "poultry",
+    "category": "livestock",
+    "subcategory": "poultry",
+    "techTags": "",
+    "qualityScore": 54,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "publishedAt": "2026-04-16T23:00:00.000Z"
   },
   {
     "id": "cmt6p7n1u01bvbr17m2f9hxan",

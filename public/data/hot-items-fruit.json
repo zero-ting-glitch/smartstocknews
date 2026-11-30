@@ -1,5 +1,53 @@
 [
   {
+    "id": "cmx2zahka000jni8koi0bjccc",
+    "titleEn": "John Deere acquires US start-up Orchard Robotics and its crop cameras",
+    "titleZh": "约翰迪尔收购美国初创公司Orchard Robotics及其作物摄像头",
+    "summaryZh": "约翰迪尔宣布收购加州初创公司Orchard Robotics，后者开发了FruitScope Vision摄像头系统，可安装在四轮摩托或拖拉机上，以最高19.3公里/小时的速度扫描果园和葡萄园，记录树高、叶面积、开花、果实数量、颜色、成熟度和大小等数据，并通过AI助手Canary为种植者提供分析和农艺建议。这是约翰迪尔在水果种植领域一系列精准农业和机器人技术收购的最新动作，凸显了拖拉机制造商向高价值作物智能应用多元化发展的趋势。",
+    "featuredReason": "约翰迪尔收购Orchard Robotics反映了全球农机巨头向高价值作物（果蔬）精准农业和AI感知技术加速布局的趋势，其FruitScope摄像头系统在果园表型监测和产量预测方面的能力，对智慧畜牧行业拓展种植业感知技术应用、理解AI+传感器在农业全场景的落地路径具有重要参考价值。",
+    "url": "https://www.futurefarming.com/smart-farming/tools-data/john-deere-acquires-us-start-up-orchard-robotics-and-its-crop-cameras/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "fruit",
+    "category": "crop",
+    "subcategory": "fruit",
+    "techTags": "",
+    "qualityScore": 78,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "publishedAt": "2026-11-26T16:00:00.000Z"
+  },
+  {
+    "id": "cmx2zahld000lni8k6x41c2gh",
+    "titleEn": "Oregon blueberry grower Ellie Norris-Assmus: ‘Farmer first, nerd second’",
+    "titleZh": "俄勒冈蓝莓种植者：先做农民，再做技术迷",
+    "summaryZh": "俄勒冈州Norris蓝莓农场在采收季中途切换软件系统，通过Innov8.ag平台整合土壤扫描、产量预测、采收、分选、包装、订单和销售数据，并利用AI助手Claude自建数据分析仪表盘，挖掘十年数据中的趋势与盲点。农场主强调技术必须服务于节劳降本，建议农民从简单任务入手大胆尝试AI工具，对智慧农业从业者具有实践参考价值。",
+    "featuredReason": "该案例展示了果蔬种植场如何以务实态度推进软件自动化与AI数据分析，而非盲目投资硬件自动化，其季中切换系统的经验、AI仪表盘的自建方法及数据审核机制，对智慧畜牧从业者在数据整合与AI落地方面具有直接借鉴意义。",
+    "url": "https://www.futurefarming.com/smart-farming/tools-data/oregon-blueberry-grower-ellie-norris-assmus-farmer-first-nerd-second/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "fruit",
+    "category": "crop",
+    "subcategory": "fruit",
+    "techTags": "",
+    "qualityScore": 78,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "publishedAt": "2026-11-26T14:00:00.000Z"
+  },
+  {
     "id": "cmwivcpdt000p4qc7lv0dfpkl",
     "titleEn": "Spray Logics: how a wildlife saving innovation led to protecting crops and fruits",
     "titleZh": "Spray Logics：从拯救野生动物到保护果蔬的传感器创新",
@@ -18,7 +66,7 @@
     "subcategory": "fruit",
     "techTags": "",
     "qualityScore": 79,
-    "multiSourceCount": 2,
+    "multiSourceCount": 3,
     "isFeatured": true,
     "isHot": true,
     "publishedAt": "2026-11-10T11:00:00.000Z"
@@ -42,7 +90,7 @@
     "subcategory": "fruit",
     "techTags": "",
     "qualityScore": 78,
-    "multiSourceCount": 2,
+    "multiSourceCount": 3,
     "isFeatured": true,
     "isHot": true,
     "publishedAt": "2026-11-10T07:00:00.000Z"
@@ -70,53 +118,5 @@
     "isFeatured": true,
     "isHot": true,
     "publishedAt": "2026-10-28T07:00:00.000Z"
-  },
-  {
-    "id": "cmvyufccr000rfwtrxvtxofpn",
-    "titleEn": "EdenCore targets tree and bush fruit growers with its Viewer crop camera",
-    "titleZh": "EdenCore推出Viewer作物相机，瞄准果树与灌木果园",
-    "summaryZh": "EdenCore Technologies推出Viewer作物相机，采用双侧RGB摄像头与主动照明，可扫描高达4-5米的果树，通过算法提取立体深度图像，实现花芽、花朵和果实的自动计数，支持采收前2-3个月的产量预测。该系统兼容Isobus，可与喷雾机集成实现实时变量喷洒。目前已在15个国家部署80台设备，扫描面积超6000公顷，售价1.5-2万欧元，亦可租赁。",
-    "featuredReason": "该新闻展示了AI视觉与算法在果园精准管理中的落地应用，其产量预测和变量喷洒功能对种植业智能化具有直接参考价值，虽非畜牧直接相关，但技术路径可迁移至养殖场景的智能感知与精准作业。",
-    "url": "https://www.futurefarming.com/smart-farming/edencore-targets-tree-and-bush-fruit-growers-with-its-viewer-crop-camera/",
-    "source": {
-      "name": "Future Farming",
-      "nameZh": "未来农业",
-      "tier": "T1",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "futurefarming",
-    "species": "fruit",
-    "category": "crop",
-    "subcategory": "fruit",
-    "techTags": "",
-    "qualityScore": 78,
-    "multiSourceCount": 4,
-    "isFeatured": true,
-    "isHot": true,
-    "publishedAt": "2026-10-26T09:00:00.000Z"
-  },
-  {
-    "id": "cmvorl266000j6bpnhs4x0a17",
-    "titleEn": "BloomX raises $13 million to expand robotic pollination in fruit crops",
-    "titleZh": "BloomX获1300万美元融资，扩展果蔬机器人授粉业务",
-    "summaryZh": "以色列农业科技公司BloomX完成1300万美元A轮融资，将用于在拉美和南非扩展其机器人授粉技术，并筹备进入美国市场。该公司开发了两种模拟蜜蜂授粉的机器人系统，分别针对蓝莓和牛油果，声称可平均增产20%。其采用授粉即服务模式，降低种植者前期投入门槛。文章详细介绍了技术原理、商业进展及待验证的产量数据，对智慧农业从业者具有参考价值。",
-    "featuredReason": "机器人授粉是智慧农业中自动化与AI结合的典型应用，BloomX的电场授粉技术和授粉即服务模式对果蔬种植者及农业机器人从业者具有借鉴意义，其扩张计划和待验证的增产数据也值得关注。",
-    "url": "https://www.futurefarming.com/smart-farming/bloomx-raises-13-million-to-expand-robotic-pollination-in-fruit-crops/",
-    "source": {
-      "name": "Future Farming",
-      "nameZh": "未来农业",
-      "tier": "T1",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "futurefarming",
-    "species": "fruit",
-    "category": "crop",
-    "subcategory": "fruit",
-    "techTags": "",
-    "qualityScore": 78,
-    "multiSourceCount": 4,
-    "isFeatured": false,
-    "isHot": true,
-    "publishedAt": "2026-10-19T19:34:43.000Z"
   }
 ]

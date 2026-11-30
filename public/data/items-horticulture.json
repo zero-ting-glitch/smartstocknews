@@ -1,5 +1,29 @@
 [
   {
+    "id": "cmx2zahow0011ni8kts46ytfi",
+    "titleEn": "A Closer Look at Greenhouse Grower’s 2026 Technology of the Year",
+    "titleZh": "Bold Robotic Solutions 的 Pot-in-Tray 机器荣获2026年度温室种植技术奖",
+    "summaryZh": "本文介绍了加拿大Bold Robotic Solutions公司开发的Pot-in-Tray机器，该设备因满足种植者对灵活多功能盆栽系统的需求而荣获2026年温室种植者年度技术奖。机器设计紧凑、输出速度高达每分钟15盘、支持快速模块化换型，可显著减少人工干预并优化劳动力配置。文章通过早期用户的反馈展示了其实际价值，并展望了未来持续提升灵活性的方向。",
+    "featuredReason": "该案例展示了自动化设备如何通过灵活设计和快速换型解决园艺行业劳动力短缺问题，其模块化、紧凑型和劳动力优化思路对智慧畜牧领域的自动化设备研发与选型具有直接借鉴意义。",
+    "url": "https://www.greenhousegrower.com/technology/a-closer-look-at-greenhouse-growers-2026-technology-of-the-year/",
+    "source": {
+      "name": "Greenhouse Grower",
+      "nameZh": "温室种植者",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "greenhousegrower",
+    "species": "horticulture",
+    "category": "crop",
+    "subcategory": "horticulture",
+    "techTags": "",
+    "qualityScore": 56,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "publishedAt": "2026-11-24T00:00:00.000Z"
+  },
+  {
     "id": "cmwsxxpk00011tmms7kqlli36",
     "titleEn": "Growing the CEA Workforce: Why Community Colleges and Industry Need Each Other",
     "titleZh": "培育CEA劳动力：社区学院与产业为何需要彼此",
@@ -66,7 +90,7 @@
     "subcategory": "horticulture",
     "techTags": "",
     "qualityScore": 67,
-    "multiSourceCount": 3,
+    "multiSourceCount": 4,
     "isFeatured": false,
     "isHot": false,
     "publishedAt": "2026-11-04T15:02:43.000Z"
@@ -448,7 +472,7 @@
     "species": "horticulture",
     "category": "aggtech",
     "subcategory": "horticulture",
-    "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
+    "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
     "qualityScore": 66,
     "multiSourceCount": 1,
     "isFeatured": false,
@@ -472,7 +496,7 @@
     "species": "horticulture",
     "category": "aggtech",
     "subcategory": "horticulture",
-    "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
+    "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
     "qualityScore": 66,
     "multiSourceCount": 1,
     "isFeatured": false,
