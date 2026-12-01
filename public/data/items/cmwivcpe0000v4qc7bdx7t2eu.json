@@ -1,0 +1,39 @@
+{
+  "id": "cmwivcpe0000v4qc7bdx7t2eu",
+  "titleEn": "Finite Robotics to solve labour and knowledge gap in apple thinning",
+  "titleZh": "Finite Robotics 以机器人疏果方案应对苹果园劳动力与知识缺口",
+  "summaryZh": "Finite Robotics 开发了一款面向苹果园的机器人疏果平台 Robothinner，作为化学疏果和人工疏果之间的补充手段。该公司2024年成立，源自加拿大安大略省 Kitchener 的 Finite Farms 家庭果园，2026年已建造并部署三台平台。该方案旨在缓解苹果种植中劳动力短缺和技术知识不足的问题，并在 FIRA USA 展会上首次亮相。",
+  "featuredReason": "该新闻展示了农业机器人从家庭果园痛点出发、针对疏果这一劳动密集型环节的实用化探索，对智慧畜牧及种植业自动化从业者了解机器人落地路径和劳动力替代方案具有参考价值。",
+  "url": "https://www.futurefarming.com/tech-in-focus/field-robots/finite-robotics-to-solve-labour-and-knowledge-gap-in-apple-thinning/",
+  "source": {
+    "name": "Future Farming",
+    "nameZh": "未来农业",
+    "tier": "T1",
+    "sourceType": "行业新闻站"
+  },
+  "sourceId": "futurefarming",
+  "species": "fruit",
+  "category": "crop",
+  "subcategory": "fruit",
+  "techTags": "",
+  "qualityScore": 72.4,
+  "multiSourceCount": 3,
+  "isFeatured": false,
+  "isHot": false,
+  "heatScore": 0,
+  "publishedAt": "2026-11-09T08:00:00.000Z",
+  "contentFull": "Finite Robotics to solve labour and knowledge gap in apple thinning\n\n 09-11 | Field robots | Article\n\nLinkedInFacebookXWhatsAppPrint\n\nThe Finite Robotics Robothinner is intended to assist apple growers with a thinning service to help thin apples after chemical and beforehand hand thinning. In 2026, three of these platforms were built and deployed. Photos: Finite Robotics, René Koerhuis\n\n Finite Robotics is developing a robotic thinning solution for apple orchards in particular. Their Robothinner is intended to be used in addition to common thinning methods. Finite Robotics was one of the surprising appearances during FIRA USA recently. The company, founded in 2024, originates from Finite Farms in Kitchener, Ontario (Canada), where Amanda and Matt Stevens planted a small hobby orchard in 2020. As their apple orchard grew, they started to face challenges such as the labour- a\n\nLinkedInFacebookXWhatsAppPrint\n\n \n\n René Koerhuis Precision Farming Specialist\n\nMore about\n\nautomation\n\ncrop scouting\n\nfruit\n\nrobotic harvesting\n\nad\n\nLEARN MORE\n\nRelated articles\n\n04-11 | \n News\n\nEarth Rover sells first 10 light-weeding robots\n\n30-10 | \n News\n\nEcorobotix adds potato model and targets yellow nutsedge with AI spot spraying\n\n26-10 | \n News\n\nEdenCore targets tree and bush fruit growers with its Viewer crop camera\n\n22-10 | \n Article\n\nFieldSense FSR500: lightweight spraying robot designed for easy farm repairs\n\n \n\n Buyers guides & Catalogues\n\n \n\n Subscribe to our YouTube channel",
+  "translationZh": "Finite Robotics 正在开发一种专门面向苹果园的机器人疏果解决方案。其 Robothinner 旨在作为常见疏果方法的补充手段使用。Finite Robotics 是近期 FIRA USA 展会上令人意外的亮相之一。该公司成立于2024年，源自加拿大安大略省 Kitchener 的 Finite Farms，Amanda 和 Matt Stevens 于2020年在那里种植了一个小型业余果园。随着苹果园不断扩大，他们开始面临劳动力等方面的挑战。",
+  "images": [
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_848,h_565/https://www.futurefarming.com/app/uploads/2026/11/01-Finite-Robotics-2_1.27.1-resize-2000-848x565.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_300,h_300/https://www.futurefarming.com/app/uploads/2024/05/Rene-Koerhuis_web-300x300.jpg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/11/Earth-ROver-resize-2000-389x260.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/10/image_processing20261029-9-y9j95m-resize-2000-389x260.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/10/01-IMG_9910-resize-2000-389x260.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/10/1-FieldSense-resize-2000-389x260.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_818,h_619/https://www.futurefarming.com/app/uploads/2025/02/DG-Do-you-want-to-know-whats-happening-2.png"
+  ],
+  "author": "René Koerhuis",
+  "contentHtml": "Finite Robotics is developing a robotic thinning solution for apple orchards in particular. Their Robothinner is intended to be used in addition to common thinning methods.",
+  "scrapeMethod": "web_scrape"
+}

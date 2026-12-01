@@ -1,80 +1,30 @@
 {
-  "date": "2026-08-21",
+  "date": "2026-11-30",
   "items": [
     {
-      "id": "cmt6p89lf01mrbr17kauxkqgy",
-      "titleEn": "Smart drainage tech helps farmers control water table remotely",
-      "titleZh": "智能排水技术助力农户远程调控地下水位",
-      "summaryZh": "Agri Drain公司推出智能排水系统，通过地下闸门和手机远程控制农田水位，帮助农户在干旱时保水、雨涝时排水，降低极端天气风险。该系统适用于坡度小于2%的田地，可减少硝酸盐淋溶约40%，兼具经济效益与环保价值。文章介绍了系统原理、应用场景及田间试验效果，对智慧农业中的精准水分管理具有参考意义。",
-      "featuredReason": "该新闻展示了智能排水技术在精准水分管理中的创新应用，对智慧农业中的资源高效利用和风险缓解具有实践参考价值，值得关注。",
-      "url": "https://www.farmprogress.com/technology/smart-drainage-tech-helps-farmers-control-water-table-remotely",
+      "id": "cmx2zb0vc01hhni8kg5x8nxvz",
+      "titleEn": "Nov 30InterviewPig ProgressMarianne Kaiser (Aarhus University): 'Sows are telling many  stories that go unnoticed'Targeted information can translate into targeted management and treatments of sows, to make sure the animals’ longevity can be sustainably supported.",
+      "titleZh": "奥胡斯大学Marianne Kaiser：母猪在诉说被忽视的故事",
+      "summaryZh": "丹麦奥胡斯大学助理教授Marianne Kaiser在专访中阐述母猪长寿的三大意义——动物福利、经济效益与环境 impact，并指出精准畜牧技术（PLF）通过唾液、血液生物标志物及行为监测等手段，可实现母猪健康的早期诊断与精准管理。她强调技术是补充而非替代人力，并展望大数据与算法在育种选择中的应用前景。",
+      "featuredReason": "该专访将精准畜牧技术与母猪长寿这一行业热点议题紧密结合，提供了生物标志物监测、大数据诊断等前沿思路，并深入剖析了动物福利、经济效益与环境影响的联动关系，对智慧畜牧从业者具有战略参考价值。",
+      "url": "https://www.foodagribusiness.world/pigs/sows-are-telling-so-many",
       "source": {
-        "name": "Farm Progress",
-        "nameZh": "农业进展",
-        "tier": "T2",
-        "sourceType": "行业新闻站"
-      },
-      "sourceId": "farmprogress",
-      "species": "field",
-      "category": "crop",
-      "subcategory": "field",
-      "techTags": "",
-      "qualityScore": 74,
-      "multiSourceCount": 3,
-      "isFeatured": false,
-      "isHot": false,
-      "heatScore": 0,
-      "publishedAt": "2026-08-21T14:35:05.000Z"
-    },
-    {
-      "id": "cmt6p743u000hbr17he0iijvj",
-      "titleEn": "Agtonomy adds autonomous multi-point turning and expands data capabilities",
-      "titleZh": "Agtonomy新增自主多点转向功能并扩展数据能力",
-      "summaryZh": "美国公司Agtonomy为其自主驾驶系统新增多点转向功能，使配备该系统的拖拉机能在狭窄地头精确完成复杂倒车操作，无需人工干预。同时，每台运营车辆每小时被动收集超2TB数据，用于系统迭代和未来农艺分析服务。目前平台支持500多种农具，合作品牌包括久保田和山猫。该技术主要应用于果园、葡萄园等特种作物，对智慧农业自动化具有参考价值。",
-      "featuredReason": "该新闻展示了自主驾驶技术在特种作物（如果园、葡萄园）中的最新进展，包括狭窄地头处理和大量数据收集，对智慧畜牧行业了解跨领域自动化技术趋势具有参考价值。",
-      "url": "https://www.futurefarming.com/tech-in-focus/autonomous-semi-autosteering-systems/agtonomy-adds-autonomous-multi-point-turning-and-expands-data-capabilities/",
-      "source": {
-        "name": "Future Farming",
-        "nameZh": "未来农业",
-        "tier": "T1",
-        "sourceType": "行业新闻站"
-      },
-      "sourceId": "futurefarming",
-      "species": "general",
-      "category": "aggtech",
-      "subcategory": "general",
-      "techTags": "",
-      "qualityScore": 68,
-      "multiSourceCount": 3,
-      "isFeatured": false,
-      "isHot": false,
-      "heatScore": 0,
-      "publishedAt": "2026-08-21T09:09:22.000Z"
-    },
-    {
-      "id": "cmt6p88vy01ldbr17dif3sjif",
-      "titleEn": "Sommet de l’Élevage 2026: 4 days at heart of Europe’s livestock industry",
-      "titleZh": "2026年法国畜牧业展：四天聚焦欧洲畜牧业主流趋势",
-      "summaryZh": "2026年10月6日至9日，第35届法国畜牧业展（Sommet de l'Élevage）将在克莱蒙费朗举办，预计吸引1800家展商和12万名专业观众。展会恰逢国际牧场与牧民年，将设立动物健康中心、新增1万平方米农机展区，并展示70多个品种的遗传资源。利木赞牛将成为2026年焦点品种。展会还将举办140多场会议，并为国际观众安排30场牧场参观。",
-      "featuredReason": "该展会集中展示畜牧业在遗传育种、动物健康、精准农业和数字技术方面的最新进展，是了解欧洲畜牧业技术趋势和可持续转型方向的重要窗口，适合智慧畜牧从业者关注行业前沿动态。",
-      "url": "https://www.agriland.ie/farming-news/sommet-de-lelevage-2026-4-days-at-heart-of-europes-livestock-industry/",
-      "source": {
-        "name": "Agriland",
-        "nameZh": "爱尔兰农业新闻",
+        "name": "Pig Progress",
+        "nameZh": "猪业进展",
         "tier": "T1.5",
         "sourceType": "行业新闻站"
       },
-      "sourceId": "agriland",
-      "species": "general",
-      "category": "aggtech",
-      "subcategory": "general",
+      "sourceId": "pigprogress",
+      "species": "pig",
+      "category": "livestock",
+      "subcategory": "pig",
       "techTags": "",
-      "qualityScore": 61,
-      "multiSourceCount": 3,
+      "qualityScore": 79.4,
+      "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 0,
-      "publishedAt": "2026-08-21T05:00:00.000Z"
+      "heatScore": 48.8,
+      "publishedAt": "2026-11-30T06:00:00.068Z"
     }
   ]
 }

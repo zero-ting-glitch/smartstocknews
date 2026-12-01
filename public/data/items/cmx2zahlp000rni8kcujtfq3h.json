@@ -1,0 +1,39 @@
+{
+  "id": "cmx2zahlp000rni8kcujtfq3h",
+  "titleEn": "Pixelfarming declared bankrupt, website immediately taken offline",
+  "titleZh": "荷兰除草机器人制造商Pixelfarming宣告破产",
+  "summaryZh": "荷兰法院于11月18日裁定除草机器人制造商Pixelfarming破产，该公司官网随即下线。Pixelfarming成立于2019年，其核心产品Robot One是一款工作宽度达3.5米的自主除草机器人，可配备激光或锄头进行除草，采用电力驱动并搭载太阳能板。公司尚未就破产或可能的重启发表评论。该事件反映了农业机器人赛道中初创企业面临的商业化与资金挑战，对智慧农业从业者具有警示与参考价值。",
+  "featuredReason": "农业机器人明星初创企业破产，为智慧农业从业者敲响商业化落地与资金链管理的警钟，值得关注其失败教训与行业启示。",
+  "url": "https://www.futurefarming.com/tech-in-focus/field-robots/pixelfarming-declared-bankrupt-website-immediately-taken-offline/",
+  "source": {
+    "name": "Future Farming",
+    "nameZh": "未来农业",
+    "tier": "T1",
+    "sourceType": "行业新闻站"
+  },
+  "sourceId": "futurefarming",
+  "species": "field",
+  "category": "crop",
+  "subcategory": "field",
+  "techTags": "",
+  "qualityScore": 56,
+  "multiSourceCount": 1,
+  "isFeatured": false,
+  "isHot": false,
+  "heatScore": 0,
+  "publishedAt": "2026-11-24T07:00:00.000Z",
+  "contentFull": "Pixelfarming declared bankrupt, website immediately taken offline\n\n 24-11 | Field robots | News\n\nLinkedInFacebookXWhatsAppPrint\n\nPixelfarming’s Robot One. The robot manufacturer was declared bankrupt by the court in Breda, the Netherlands, on 18 November. The company has yet to comment on the bankruptcy. Photo: Peter Roek\n\nRobot manufacturer Pixelfarming was declared bankrupt by the court in Breda, the Netherlands, on 18 November. Its website has since been taken offline.\n\nPixelfarming has yet to release any information regarding the bankruptcy or a possible restart of operations. Notably, the company’s website was taken offline immediately after the robot manufacturer was declared bankrupt.\n\nFounded in 2019\n\nPixelfarming was founded in 2019 and developed the Robot One, an autonomous weeding robot with a working width of up to 3.5 metres. The field robot is equipped with either a laser or a hoe to control weeds. It is electrically powered and features solar panels to recharge the battery during the day.\n\nLinkedInFacebookXWhatsAppPrint\n\n \n\n Lucas van de Weijer Future Farming robot expert\n\nMore about\n\nautonomous farm equipment\n\nelectric tractors\n\nrobotics\n\nweed control\n\nad\n\nLEARN MORE\n\nRelated articles\n\n16-11 | \n News\n\nNaio Sanka: new electric field robot\n\n12-11 | \n News\n\nBlitz Electric Weeder uses electricity and camera technology to control weeds\n\n11-11 | \n News\n\nEcorobotix introduces Ara spot sprayers with new working widths and tanks\n\n11-11 | \n News\n\nStudy: Small field robots could cut onion growing costs by 75%\n\n \n\n Buyers guides & Catalogues\n\n \n\n Subscribe to our YouTube channel",
+  "translationZh": "荷兰布雷达法院于11月18日裁定机器人制造商Pixelfarming破产。该公司官网随后已下线。\n\nPixelfarming尚未就破产或可能的重启运营发布任何信息。值得注意的是，这家机器人制造商被宣告破产后，其官网立即被下线。\n\n**成立于2019年**\n\nPixelfarming成立于2019年，开发了Robot One——一款工作宽度可达3.5米的自主除草机器人。该田间机器人配备激光或锄头以控制杂草。它采用电力驱动，并配有太阳能板以便在白天为电池充电。",
+  "images": [
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_848,h_565/https://www.futurefarming.com/app/uploads/2026/11/roe415163_16-resize-2000-1024x683-resize-2000-848x565.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_225,h_300/https://www.futurefarming.com/app/uploads/2025/05/Lucas-van-de-Weijer-225x300-1.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/11/01_IMG_3241-resize-2000-389x260.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/11/Blitz-crop-resize-2000-1024x682-resize-2000-389x260.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/11/Ara-1200-crop-resize-2000-resize-2000-389x260.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/11/Farmrobo-resize-2000-389x260.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_818,h_619/https://www.futurefarming.com/app/uploads/2025/02/DG-Do-you-want-to-know-whats-happening-2.png"
+  ],
+  "author": "Lucas van de Weijer",
+  "contentHtml": "Robot manufacturer Pixelfarming was declared bankrupt by the court in Breda, the Netherlands, on 18 November. Its website has since been taken offline.",
+  "scrapeMethod": "web_scrape"
+}

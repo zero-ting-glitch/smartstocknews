@@ -1,0 +1,36 @@
+{
+  "id": "cmwsxxpbk000jtmmszukjdy8x",
+  "titleEn": "Faresin unveils electric Eramix feeding robot at Eima",
+  "titleZh": "Faresin在Eima展发布电动Eramix饲喂机器人",
+  "summaryZh": "意大利制造商Faresin在Eima展会上展示了一款名为Eramix的自主电动饲喂机器人原型。该机器人可自行前往青贮窖，用铣削臂取料、混合饲料并分发给奶牛，全程电力驱动，并采用无线感应充电技术。目前该产品仍在农场测试阶段，尚未上市，预计2028-2029年率先在荷兰推出。该产品代表了畜牧饲喂自动化与电动化的新方向。",
+  "featuredReason": "该新闻展示了饲喂机器人电动化与无线充电的创新结合，对关注牧场自动化升级的智慧畜牧从业者具有前瞻参考价值。",
+  "url": "https://www.futurefarming.com/smart-farming/faresin-unveils-electric-eramix-feeding-robot-at-eima/",
+  "source": {
+    "name": "Future Farming",
+    "nameZh": "未来农业",
+    "tier": "T1",
+    "sourceType": "行业新闻站"
+  },
+  "sourceId": "futurefarming",
+  "species": "cattle",
+  "category": "livestock",
+  "subcategory": "cattle",
+  "techTags": "",
+  "qualityScore": 87,
+  "multiSourceCount": 2,
+  "isFeatured": true,
+  "isHot": false,
+  "heatScore": 0,
+  "publishedAt": "2026-11-17T15:00:00.000Z",
+  "contentFull": "Faresin unveils electric Eramix feeding robot at Eima\n\n 17-11 | Smart farming | News\n\nLinkedInFacebookXWhatsAppPrint\n\nItalian manufacturer Faresin presents an autonomous feeding robot called Eramix at the Eima trade fair in Bologna, Italy. Photos: Bob Karsten\n\nItalian machinery manufacturer Faresin is using the Eima trade fair in Bologna, Italy, to unveil an autonomous, electric feeding robot that can also remove silage from the clamp.\n\nFaresin is presenting a prototype of an autonomous feeding robot at the Eima trade fair, held from 10 to 14 November in Bologna, Italy. The robot drives itself to the silage clamp, removes silage using a milling arm, mixes the feed and distributes it to the cows. The robot, called Eramix, operates entirely on electricity.\n\nWireless charging\n\nThe Eramix feeding robot features a milling arm at the front, a 9 m³ mixing tub with twin vertical augers in the centre, and a battery at the rear. What makes it unusual is that Faresin is developing a wireless charging solution, eliminating the need to plug in the robot manually. The system uses induction technology. The robot parks in the designated position and charges automatically.\n\nThe Eramix feed mixer operates entirely on electricity and charges via a wireless induction system.Not yet on the market\n\nFaresin is remaining tight-lipped about the technology the robot uses to navigate around the farmyard. According to the manufacturer, one Eramix unit is currently undergoing on-farm testing. The eventual market launch will take place in phases, country by country. According to a company representative, Dutch farmers can expect the robot to be introduced in 2028 or 2029.\n\nLinkedInFacebookXWhatsAppPrint\n\n \n\n Bob Karsten Editor for TREKKER magazine\n\nMore about\n\nfeeding robot\n\nad\n\nLEARN MORE\n\n \n\n Buyers guides & Catalogues\n\n \n\n Subscribe to our YouTube channel",
+  "translationZh": "意大利机械制造商Faresin在意大利博洛尼亚举行的Eima展会上，发布了一款自主电动饲喂机器人，该机器人还能从青贮窖中取走青贮饲料。\n\nFaresin在11月10日至14日于意大利博洛尼亚举行的Eima展会上展示了一款自主饲喂机器人原型。该机器人自行驶向青贮窖，利用铣削臂取下青贮饲料，混合饲料并将其分发给奶牛。这款名为Eramix的机器人完全依靠电力运行。\n\n**无线充电**\n\nEramix饲喂机器人前部配有铣削臂，中部是一个9立方米的混合料箱，内装双垂直绞龙，后部装有电池。其不同寻常之处在于，Faresin正在开发一种无线充电解决方案，无需人工插电。该系统采用感应技术。机器人停放在指定位置即可自动充电。\n\n**尚未上市**\n\nFaresin对机器人农场导航所用技术守口如瓶。据制造商称，目前有一台Eramix设备正在进行农场测试。最终的市场推出将分阶段、按国家逐步进行。据公司代表称，荷兰农民有望在2028年或2029年迎来该机器人的上市。",
+  "images": [
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_848,h_565/https://www.futurefarming.com/app/uploads/2026/11/BOBK6890-resize-2000-1024x682-resize-2000-848x565.jpeg",
+    "https://www.futurefarming.com/?attachment_id=32267",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_300,h_300/https://www.futurefarming.com/app/uploads/2021/08/bob-karsten-300x300.jpg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_818,h_619/https://www.futurefarming.com/app/uploads/2025/02/DG-Do-you-want-to-know-whats-happening-2.png"
+  ],
+  "author": "Bob Karsten",
+  "contentHtml": "Faresin unveils electric Eramix feeding robot at Eima Italian machinery manufacturer Faresin is",
+  "scrapeMethod": "web_scrape"
+}

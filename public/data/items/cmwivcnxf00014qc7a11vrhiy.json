@@ -1,0 +1,39 @@
+{
+  "id": "cmwivcnxf00014qc7a11vrhiy",
+  "titleEn": "Building a Common Language for Agricultural Data",
+  "titleZh": "为农业数据构建通用语言",
+  "summaryZh": "本文探讨农业数字化中数据互操作性的挑战，专访Compass Regulatory产品数据负责人Samantha Murray，讨论不同平台间数据定义不一致、历史数据迁移成本高、农药标签数据准确性及EPA濒危物种法案合规复杂性等问题，并展望数字标签和互联监管数据对作物保护企业、零售商、施药者和种植者的潜在价值。",
+  "featuredReason": "虽然本文聚焦种植业作物保护数据，但其关于数据互操作性、通用语言标准和监管数据互联的讨论，对智慧畜牧行业在传感器数据、养殖记录和溯源体系标准化方面具有直接借鉴意义。",
+  "url": "https://www.globalagtechinitiative.com/digital-farming/data-management/building-a-common-language-for-agricultural-data/",
+  "source": {
+    "name": "PrecisionAg",
+    "nameZh": "精准农业",
+    "tier": "T1.5",
+    "sourceType": "行业新闻站"
+  },
+  "sourceId": "precisionag",
+  "species": "field",
+  "category": "crop",
+  "subcategory": "field",
+  "techTags": "",
+  "qualityScore": 57,
+  "multiSourceCount": 4,
+  "isFeatured": false,
+  "isHot": false,
+  "heatScore": 0,
+  "publishedAt": "2026-10-23T00:00:00.000Z",
+  "contentFull": "By AgriBusiness Global \n\n \n\n Share\n\n \n\n \n\n \n\n \n\n \n\n Agriculture’s growing reliance on digital tools has made data interoperability an increasingly important industry challenge. In this episode of Ag Tech Talk, Samantha Murray, Head of Product Data at Compass Regulatory, discusses how disconnected platforms and inconsistent data can create inefficiencies and complicate regulatory compliance. Murray explores the need for a common language across agricultural technology platforms, the challenges of maintaining accurate crop protection label data, and the added complexity of EPA Endangered Species Act requirements — and how better-connected regulatory information can streamline compliance and support more informed decisions across the ag value chain.\n\n \n\n \n\n Podcast Transcript:\n\n *This is an edited and partial transcript.\n\n MORE BY AGRIBUSINESS GLOBAL\n\n Digital Farming October 23, 2026 PTx on Precision Ag Retrofits, Targeted Spraying, and Autonomy\n\n By AgriBusiness Global|October 23, 2026 \n\n \n\n \n\n Robotics | Automation October 9, 2026 Ag Tech Talk Podcast: The Practical Path to Farm Automation, with Burro’s Charlie Andersen\n\n By AgriBusiness Global|October 9, 2026 \n\n \n\n \n\n Digital Farming September 11, 2026 Ag Tech Talk Podcast: Smart Seeding and the Future of AI on the Farm\n\n By AgriBusiness Global|September 11, 2026 \n\n \n\n \n\n \n\n \n\n AgriBusiness Global: What are the biggest barriers to creating a common language that allows different agricultural companies and technology platforms to work together, and what needs to change for the industry to make better use of existing data?\n\n \n\n Top Articles\n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n Read More \n\n \n\n Read More \n\n \n\n Read More \n\n \n\n Read More \n\n \n\n Read More \n\n \n\n Ecorobotix Launches 10 New Plant Detection Models\n\n \n\n \n\n Samantha Murray: I think the biggest challenge is agreeing on common language and definitions. Two organizations may use the same word to describe slightly different things, or use different words to describe the same thing. Without agreement on what those definitions mean across organizations, it becomes difficult to share and interpret data consistently.\n\n Another barrier is investment. Retailers and software companies have years of records built around the information already available in their systems. Implementing a new standard means mapping all that historical data to a new standard, which requires time and resources.\n\n ABG: Looking ahead three to five years, what could better-connected regulatory data mean for crop protection companies, retailers, applicators and growers? What improvements would you like to see in how the industry accesses and uses this information?\n\n SM: I think there are a variety of benefits. We’re already seeing an example with AgroGuide and its digital label initiative in the EU. Here in the U.S., crop protection companies working with federal and state agencies to move toward digital labels could help expedite the review and approval process, bringing important products to those who need them in the field more quickly.\n\n For retailers, applicators and growers, better-connected data could mean spending less time reconciling information across systems and more time in the field advising customers. At the organizational level, having access to the most current information can also help reduce operational risk.\n\n Some of the building blocks already exist, but the opportunity lies in broader adoption, stronger connections and better communication around data changes. Ultimately, dependable foundational data and a common language would allow organizations to spend less time maintaining information and more time developing useful tools that deliver greater value to their users.\n\n \n\n \n\n \n\n \n\n \n\n \n\n \n\n 0 1 5 Building a Common Language for Agricultural Data \n\n \n\n Subscribe Today For\n\n \n\n \n\n \n\n Subscribe \n\n \n\n \n\n \n\n \n\n \n\n \n\n AgriBusiness Global, a sister publication to PrecisionAg at Meister Media Worldwide, connects the crop input value chain from raw material manufacturers down to distributors and trading partners around the world. See all author stories here. \n\n \n\n Topics: featured-home",
+  "translationZh": "农业对数字工具的日益依赖，使数据互操作性成为越来越重要的行业挑战。在本期Ag Tech Talk节目中，Compass Regulatory产品数据负责人Samantha Murray讨论了孤立的平台和不一致的数据如何造成效率低下并使监管合规复杂化。Murray探讨了跨农业技术平台建立通用语言的需求、维护准确作物保护标签数据的挑战、EPA濒危物种法案要求的额外复杂性，以及更好连接的监管信息如何简化合规并支持整个农业价值链做出更明智的决策。\n\n**播客文字记录：**\n\n*此为经过编辑的部分文字记录。*\n\n**AgriBusiness Global：创建一种让不同农业公司和科技平台能够协同工作的通用语言，最大的障碍是什么？行业需要做出哪些改变才能更好地利用现有数据？**\n\nSamantha Murray：我认为最大的挑战在于就通用语言和定义达成一致。两个组织可能用同一个词描述略有不同的事物，或者用不同的词描述同一事物。如果各组织之间对这些定义的含义没有共识，就很难一致地共享和解读数据。\n\n另一个障碍是投资。零售商和软件公司围绕其系统中已有信息积累了多年的记录。实施新标准意味着要将所有历史数据映射到新标准，这需要时间和资源。\n\n**ABG：展望未来三到五年，更好连接的监管数据对作物保护公司、零售商、施药者和种植者意味着什么？您希望行业在获取和使用这些信息方面看到哪些改进？**\n\nSM：我认为有多方面的好处。我们已经在AgroGuide及其欧盟数字标签倡议中看到了一个例子。在美国，作物保护公司与联邦和州机构合作推进数字标签，可能有助于加快审查和批准流程，使重要产品更快地到达田间需要它们的人手中。\n\n对于零售商、施药者和种植者来说，更好连接的数据可能意味着花更少时间在系统间核对信息，花更多时间在田间为客户提供建议。在组织层面，获取最新信息也有助于降低运营风险。\n\n一些构建模块已经存在，但机会在于更广泛的采用、更强的连接以及围绕数据变化的更好沟通。最终，可靠的基础数据和通用语言将使各组织能够花更少时间维护信息，花更多时间开发为用户带来更大价值的有用工具。",
+  "images": [
+    "https://d6kq167ddwbdq.cloudfront.net/farmchemint/wp-content/uploads/2023/02/apple-50px.png",
+    "https://d3hid44mqnfbhw.cloudfront.net/precisagms/wp-content/uploads/2026/11/CNH.jpg",
+    "https://d3hid44mqnfbhw.cloudfront.net/precisagms/wp-content/uploads/2021/08/New_apple_pruning_system-for-field-Tests.jpg",
+    "https://d3hid44mqnfbhw.cloudfront.net/precisagms/wp-content/uploads/2018/12/DuroInertial-300x1691.jpg",
+    "https://d3hid44mqnfbhw.cloudfront.net/precisagms/wp-content/uploads/2025/12/5-Technologies-That-Are-Making-Farms-Smarter-%E2%80%93-Worldwide.jpg",
+    "https://d3hid44mqnfbhw.cloudfront.net/precisagms/wp-content/uploads/2026/10/ecorobotix-yellow-nutsedge-cabbage-field.jpg",
+    "https://www.precisionag.com/wp-content/themes/PrecisionAgTheme/images/the-signal.png"
+  ],
+  "author": "Matt Hopkins",
+  "contentHtml": "Discover how data interoperability is transforming agricultural technology, simplifying regulatory compliance, and enabling smarter decisions across the agricultural value chain.\nThe post Building a Common Language for Agricultural Data appeared first on Global Ag Tech Initiative.",
+  "scrapeMethod": "web_scrape"
+}
