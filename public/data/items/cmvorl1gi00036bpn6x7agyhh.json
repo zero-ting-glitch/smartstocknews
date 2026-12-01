@@ -8,7 +8,7 @@
   "source": {
     "name": "PrecisionAg",
     "nameZh": "精准农业",
-    "tier": "T1.5",
+    "tier": "T1",
     "sourceType": "行业新闻站"
   },
   "sourceId": "precisionag",
@@ -16,8 +16,8 @@
   "category": "crop",
   "subcategory": "fruit",
   "techTags": "",
-  "qualityScore": 71,
-  "multiSourceCount": 7,
+  "qualityScore": 67,
+  "multiSourceCount": 1,
   "isFeatured": false,
   "isHot": false,
   "heatScore": 0,
@@ -33,6 +33,6 @@
     "https://www.precisionag.com/wp-content/themes/PrecisionAgTheme/images/the-signal.png"
   ],
   "author": "Matt Hopkins",
-  "contentHtml": "Kubota North America has announced the next phase of its strategic collaboration with Agtonomy, an award-winning agricultural autonomy […]\nThe post Kubota Expands Autonomous Solutions and Introduces the M5L Tractor for Specialty Crops appeared first on Global Ag Tech Initiative.",
+  "contentHtml": "Kubota North America has announced the next phase of its strategic collaboration with Agtonomy, an award-winning agricultural autonomy […] The post Kubota Expands Autonomous Solutions and Introduces the M5L Tractor for Specialty Crops appeared first on Global Ag Tech Initiative.",
   "scrapeMethod": "web_scrape"
 }

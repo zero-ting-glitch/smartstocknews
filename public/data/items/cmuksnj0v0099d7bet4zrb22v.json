@@ -16,8 +16,8 @@
   "category": "livestock",
   "subcategory": "pig",
   "techTags": "",
-  "qualityScore": 82,
-  "multiSourceCount": 15,
+  "qualityScore": 76,
+  "multiSourceCount": 1,
   "isFeatured": false,
   "isHot": false,
   "heatScore": 0,
@@ -33,6 +33,6 @@
     "https://cdn1.globalagmedia.com/pig/articles/general-pigs/_articleCard/lean-hogs_2025-06-24-090013_tetn.jpg"
   ],
   "author": "",
-  "contentHtml": "Olymel opens $142 million integrated plant in Quebec \nNew facility quadruples production capacity for pork and poultry",
+  "contentHtml": "Olymel opens $142 million integrated plant in Quebec New facility quadruples production capacity for pork and poultry",
   "scrapeMethod": "web_scrape"
 }

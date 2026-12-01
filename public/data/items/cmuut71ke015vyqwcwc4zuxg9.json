@@ -16,8 +16,8 @@
   "category": "livestock",
   "subcategory": "poultry",
   "techTags": "",
-  "qualityScore": 93,
-  "multiSourceCount": 4,
+  "qualityScore": 87,
+  "multiSourceCount": 1,
   "isFeatured": true,
   "isHot": false,
   "heatScore": 0,
@@ -33,6 +33,6 @@
     "https://cdn1.globalagmedia.com/Flags/_articleCard/Argentina-arrow-up.jpg"
   ],
   "author": "",
-  "contentHtml": "Sanovo, CET to unveil D4 egg-sexing system at IPPE 2027 \nTechnology to advance toward pre-incubation sexing",
+  "contentHtml": "Sanovo, CET to unveil D4 egg-sexing system at IPPE 2027 Technology to advance toward pre-incubation sexing",
   "scrapeMethod": "web_scrape"
 }

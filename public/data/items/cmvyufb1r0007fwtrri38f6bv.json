@@ -8,7 +8,7 @@
   "source": {
     "name": "PrecisionAg",
     "nameZh": "精准农业",
-    "tier": "T1.5",
+    "tier": "T1",
     "sourceType": "行业新闻站"
   },
   "sourceId": "precisionag",
@@ -16,8 +16,8 @@
   "category": "aggtech",
   "subcategory": "general",
   "techTags": "",
-  "qualityScore": 75.4,
-  "multiSourceCount": 6,
+  "qualityScore": 71.4,
+  "multiSourceCount": 1,
   "isFeatured": false,
   "isHot": false,
   "heatScore": 0,
@@ -33,6 +33,6 @@
     "https://www.precisionag.com/wp-content/themes/PrecisionAgTheme/images/the-signal.png"
   ],
   "author": "Matt Hopkins",
-  "contentHtml": "The 2026 edition of the traveling AgTech event brought live demonstrations, qualified matchmaking, and on-farm tours to the heart of PNW's specialty crop region.\nThe post From Demo to Deal: FIRA USA Connects Pacific Northwest Growers With Ag Robotics and Tech appeared first on Global Ag Tech Initiative.",
+  "contentHtml": "The 2026 edition of the traveling AgTech event brought live demonstrations, qualified matchmaking, and on-farm tours to the heart of PNW's specialty crop region. The post From Demo to Deal: FIRA USA Connects Pacific Northwest Growers With Ag Robotics and Tech appeared first on Global Ag Tech Initiative.",
   "scrapeMethod": "web_scrape"
 }

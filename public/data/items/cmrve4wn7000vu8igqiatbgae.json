@@ -8,7 +8,7 @@
   "source": {
     "name": "Fresh Plaza",
     "nameZh": "新鲜广场",
-    "tier": "T1.5",
+    "tier": "T2",
     "sourceType": "行业新闻站"
   },
   "sourceId": "freshplaza",
@@ -16,8 +16,8 @@
   "category": "crop",
   "subcategory": "field",
   "techTags": "",
-  "qualityScore": 84,
-  "multiSourceCount": 2,
+  "qualityScore": 80,
+  "multiSourceCount": 1,
   "isFeatured": true,
   "isHot": false,
   "heatScore": 0,

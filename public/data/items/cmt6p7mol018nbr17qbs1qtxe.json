@@ -18,7 +18,7 @@
   "techTags": "",
   "qualityScore": 82,
   "multiSourceCount": 1,
-  "isFeatured": false,
+  "isFeatured": true,
   "isHot": false,
   "heatScore": 0,
   "publishedAt": "2026-06-15T12:15:00.000Z",
@@ -36,6 +36,6 @@
     "https://cdn1.globalagmedia.com/sponsors/Targan_SidebySideCombo_MultiColor_Positive.png"
   ],
   "author": "",
-  "contentHtml": "Targan announces sale to Merck Animal Health \nTargan’s innovative high-speed biodevice technology, including its gender identification product WingScan™, delivers enhanced poultry performance",
+  "contentHtml": "Targan announces sale to Merck Animal Health Targan’s innovative high-speed biodevice technology, including its gender identification product WingScan™, delivers enhanced poultry performance",
   "scrapeMethod": "web_scrape"
 }

@@ -16,8 +16,8 @@
   "category": "aggtech",
   "subcategory": "general",
   "techTags": "",
-  "qualityScore": 57,
-  "multiSourceCount": 18,
+  "qualityScore": 51,
+  "multiSourceCount": 1,
   "isFeatured": false,
   "isHot": false,
   "heatScore": 0,
@@ -33,6 +33,6 @@
     "https://cdn1.globalagmedia.com/pig/articles/general-pigs/_articleCard/pig-farm_2026-08-21-081104_hqar.jpg"
   ],
   "author": "",
-  "contentHtml": "Genetics to take centre stage at SIAVS 2026 in São Paulo \nPoultry, swine breeders to showcase advances in productivity",
+  "contentHtml": "Genetics to take centre stage at SIAVS 2026 in São Paulo Poultry, swine breeders to showcase advances in productivity",
   "scrapeMethod": "web_scrape"
 }

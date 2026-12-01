@@ -8,7 +8,7 @@
   "source": {
     "name": "PrecisionAg",
     "nameZh": "精准农业",
-    "tier": "T1.5",
+    "tier": "T1",
     "sourceType": "行业新闻站"
   },
   "sourceId": "precisionag",
@@ -16,8 +16,8 @@
   "category": "crop",
   "subcategory": "field",
   "techTags": "",
-  "qualityScore": 77.4,
-  "multiSourceCount": 9,
+  "qualityScore": 73.4,
+  "multiSourceCount": 1,
   "isFeatured": false,
   "isHot": false,
   "heatScore": 0,
@@ -33,6 +33,6 @@
     "https://www.precisionag.com/wp-content/themes/PrecisionAgTheme/images/the-signal.png"
   ],
   "author": "Matt Hopkins",
-  "contentHtml": "AI-powered drones are transforming field monitoring, turning aerial data into actionable intelligence that helps agribusinesses prioritize inspections and improve efficiency.\nThe post Beyond Crop Scouting: How AI-Powered Drones Could Reshape Precision Agriculture appeared first on Global Ag Tech Initiative.",
+  "contentHtml": "AI-powered drones are transforming field monitoring, turning aerial data into actionable intelligence that helps agribusinesses prioritize inspections and improve efficiency. The post Beyond Crop Scouting: How AI-Powered Drones Could Reshape Precision Agriculture appeared first on Global Ag Tech Initiative.",
   "scrapeMethod": "web_scrape"
 }

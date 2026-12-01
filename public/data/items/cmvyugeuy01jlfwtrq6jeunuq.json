@@ -16,9 +16,9 @@
   "category": "livestock",
   "subcategory": "cattle",
   "techTags": "",
-  "qualityScore": 82.4,
-  "multiSourceCount": 4,
-  "isFeatured": true,
+  "qualityScore": 76.4,
+  "multiSourceCount": 1,
+  "isFeatured": false,
   "isHot": false,
   "heatScore": 0,
   "publishedAt": "2026-10-28T00:56:26.000Z",
@@ -28,6 +28,6 @@
     "https://agritechnz.org.nz/wp-content/uploads/sites/45/2026/09/AgriTech-Website-Banner-1200x533.png"
   ],
   "author": "Aimee Jones",
-  "contentHtml": "In September and October, agritech leaders from New Zealand, Australia, Colorado, and Wyoming came together for a three-part webinar series exploring how complementary agricultural ecosystems are tackling the same challenges. … Continue reading \"International Webinar Series: Global Innovation in Pasture and Rangeland Systems\"\nThe post International Webinar Series: Global Innovation in Pasture and Rangeland Systems appeared first on AgriTech New Zealand.",
+  "contentHtml": "In September and October, agritech leaders from New Zealand, Australia, Colorado, and Wyoming came together for a three-part webinar series exploring how complementary agricultural ecosystems are tackling the same challenges. … Continue reading \"International Webinar Series: Global Innovation in Pasture and Rangeland Systems\" The post International Webinar Series: Global Innovation in Pasture and Rangeland Systems appeared first on AgriTech New Zealand.",
   "scrapeMethod": "web_scrape"
 }

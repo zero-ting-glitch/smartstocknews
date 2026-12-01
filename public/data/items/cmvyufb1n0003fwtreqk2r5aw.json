@@ -8,7 +8,7 @@
   "source": {
     "name": "PrecisionAg",
     "nameZh": "精准农业",
-    "tier": "T1.5",
+    "tier": "T1",
     "sourceType": "行业新闻站"
   },
   "sourceId": "precisionag",
@@ -16,8 +16,8 @@
   "category": "crop",
   "subcategory": "field",
   "techTags": "",
-  "qualityScore": 87.4,
-  "multiSourceCount": 6,
+  "qualityScore": 83.4,
+  "multiSourceCount": 1,
   "isFeatured": true,
   "isHot": false,
   "heatScore": 0,
@@ -36,6 +36,6 @@
     "https://www.precisionag.com/wp-content/themes/PrecisionAgTheme/images/the-signal.png"
   ],
   "author": "Matt Hopkins",
-  "contentHtml": "Ecorobotix announces its 2027 plant detection model lineup: from March, growers will have access to 10 new commercial […]\nThe post Ecorobotix Launches 10 New Plant Detection Models appeared first on Global Ag Tech Initiative.",
+  "contentHtml": "Ecorobotix announces its 2027 plant detection model lineup: from March, growers will have access to 10 new commercial […] The post Ecorobotix Launches 10 New Plant Detection Models appeared first on Global Ag Tech Initiative.",
   "scrapeMethod": "web_scrape"
 }

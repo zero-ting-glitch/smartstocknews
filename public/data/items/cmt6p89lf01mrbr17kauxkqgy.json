@@ -7,8 +7,8 @@
   "url": "https://www.farmprogress.com/technology/smart-drainage-tech-helps-farmers-control-water-table-remotely",
   "source": {
     "name": "Farm Progress",
-    "nameZh": "农业进展",
-    "tier": "T2",
+    "nameZh": "农场进展",
+    "tier": "T1.5",
     "sourceType": "行业新闻站"
   },
   "sourceId": "farmprogress",
@@ -16,8 +16,8 @@
   "category": "crop",
   "subcategory": "field",
   "techTags": "",
-  "qualityScore": 74,
-  "multiSourceCount": 3,
+  "qualityScore": 72,
+  "multiSourceCount": 1,
   "isFeatured": false,
   "isHot": false,
   "heatScore": 0,

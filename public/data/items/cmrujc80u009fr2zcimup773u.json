@@ -18,7 +18,7 @@
   "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
   "qualityScore": 78,
   "multiSourceCount": 1,
-  "isFeatured": false,
+  "isFeatured": true,
   "isHot": false,
   "heatScore": 0,
   "publishedAt": "2026-04-10T08:36:00.000Z",

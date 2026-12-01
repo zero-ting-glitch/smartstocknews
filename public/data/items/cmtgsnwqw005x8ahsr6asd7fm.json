@@ -8,7 +8,7 @@
   "source": {
     "name": "Beef Magazine",
     "nameZh": "肉牛杂志",
-    "tier": "T2",
+    "tier": "T1.5",
     "sourceType": "行业新闻站"
   },
   "sourceId": "beefmagazine",
@@ -16,9 +16,9 @@
   "category": "livestock",
   "subcategory": "cattle",
   "techTags": "",
-  "qualityScore": 79,
-  "multiSourceCount": 3,
-  "isFeatured": true,
+  "qualityScore": 77,
+  "multiSourceCount": 1,
+  "isFeatured": false,
   "isHot": false,
   "heatScore": 0,
   "publishedAt": "2026-08-26T12:07:07.000Z",

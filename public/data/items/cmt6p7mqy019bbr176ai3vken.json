@@ -18,7 +18,7 @@
   "techTags": "",
   "qualityScore": 82,
   "multiSourceCount": 1,
-  "isFeatured": false,
+  "isFeatured": true,
   "isHot": false,
   "heatScore": 0,
   "publishedAt": "2026-06-01T14:33:00.000Z",
@@ -34,6 +34,6 @@
     "https://cdn1.globalagmedia.com/Global_News/_articleCard/Deforestation-in-Brazil.jpg"
   ],
   "author": "",
-  "contentHtml": "Targan and Vetiplus partner to accelerate advanced automation in Colombia’s poultry industry \nThe two companies plan to strengthen long-term Comombia's competitiveness as an important player in regional consumption and export markets.",
+  "contentHtml": "Targan and Vetiplus partner to accelerate advanced automation in Colombia’s poultry industry The two companies plan to strengthen long-term Comombia's competitiveness as an important player in regional consumption and export markets.",
   "scrapeMethod": "web_scrape"
 }

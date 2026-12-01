@@ -16,8 +16,8 @@
   "category": "livestock",
   "subcategory": "poultry",
   "techTags": "",
-  "qualityScore": 93,
-  "multiSourceCount": 4,
+  "qualityScore": 87,
+  "multiSourceCount": 1,
   "isFeatured": true,
   "isHot": false,
   "heatScore": 0,
@@ -34,6 +34,6 @@
     "https://cdn1.globalagmedia.com/misc/_articleCard/VIV-China-Select-2026.png"
   ],
   "author": "",
-  "contentHtml": "UK egg producer trials acoustic technology to monitor hen welfare \nNoble Foods and AgriSound test sound-based system on free-range farms",
+  "contentHtml": "UK egg producer trials acoustic technology to monitor hen welfare Noble Foods and AgriSound test sound-based system on free-range farms",
   "scrapeMethod": "web_scrape"
 }
