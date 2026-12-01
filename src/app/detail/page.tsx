@@ -118,12 +118,6 @@ function DetailContent() {
   const [imgFailed, setImgFailed] = useState<Record<string, boolean>>({});
   const [lightbox, setLightbox] = useState<string | null>(null);
 
-  useEffect(() => {
-    setImgDims({});
-    setImgFailed({});
-    setLightbox(null);
-  }, [item?.id]);
-
   // lightbox：ESC 关闭 + 锁定滚动
   useEffect(() => {
     if (!lightbox) return;
@@ -139,21 +133,26 @@ function DetailContent() {
   }, [lightbox]);
 
   useEffect(() => {
-    if (!id || !/^[a-zA-Z0-9_-]+$/.test(id)) {
-      setLoading(false);
-      return;
-    }
+    if (!id || !/^[a-zA-Z0-9_-]+$/.test(id)) return;
+    let active = true;
     fetch(`${BASE_PATH}/data/items/${encodeURIComponent(id)}.json`)
-      .then((r) => {
-        if (!r.ok) throw new Error('Not found');
-        return r.json();
+      .then((response) => {
+        if (!response.ok) throw new Error('Not found');
+        return response.json() as Promise<ItemDetail>;
       })
-      .then(setItem)
-      .catch(() => setItem(null))
-      .finally(() => setLoading(false));
+      .then(data => {
+        if (!active) return;
+        setImgDims({});
+        setImgFailed({});
+        setLightbox(null);
+        setItem(data);
+      })
+      .catch(() => { if (active) setItem(null); })
+      .finally(() => { if (active) setLoading(false); });
+    return () => { active = false; };
   }, [id]);
 
-  if (!id) {
+  if (!id || !/^[a-zA-Z0-9_-]+$/.test(id)) {
     return (
       <>
         <Sidebar />
@@ -450,16 +449,13 @@ function DetailContent() {
           )}
 
           {/* 阅读原文 */}
-          <div className="detail-actions">
-            <a
-              href={item.url.startsWith('http') ? item.url : '#'}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="detail-read-original"
-            >
-              阅读原文 →
-            </a>
-          </div>
+          {item.url.startsWith('http') && (
+            <div className="detail-actions">
+              <a href={item.url} target="_blank" rel="noopener noreferrer" className="detail-read-original">
+                阅读原文 →
+              </a>
+            </div>
+          )}
         </div>
 
         {/* Lightbox */}

@@ -1,6 +1,6 @@
 'use client';
 
-import { formatTime, speciesNames, speciesColors, sourceTypeEmoji } from '@/lib/utils';
+import { formatTime, speciesNames, sourceTypeEmoji } from '@/lib/utils';
 import { NewsItem } from './Timeline';
 import { BASE_PATH } from '@/lib/config';
 
@@ -10,7 +10,7 @@ interface NewsCardProps {
 
 export function NewsCard({ item }: NewsCardProps) {
   const species = item.species.split(',').filter(Boolean);
-  const isFeatured = item.isFeatured || item.qualityScore >= 55;
+  const isFeatured = item.isFeatured;
 
   return (
     <a

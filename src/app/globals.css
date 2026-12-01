@@ -1301,3 +1301,59 @@ body {
   }
 }
 
+
+
+/* 2026-11 可用性与移动端导航 */
+:root {
+  --font-body: "Plus Jakarta Sans", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+}
+
+body { min-height: 100dvh; font-size: 16px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.mobile-nav { display: none; }
+.filter-panel { border-bottom: 1px solid var(--m-border); }
+.filter-panel .m-chips { padding-bottom: 4px; }
+.filter-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; padding: 4px var(--m-gutter) 12px; }
+.filter-field { display: flex; }
+.m-search { margin-left: 0; }
+.m-search-input { width: min(280px, 100%); min-height: 44px; font-size: 14px; }
+.m-source-select { min-height: 44px; max-width: 240px; border: 1px solid var(--m-chip-border); border-radius: var(--m-radius-sm); padding: 6px 32px 6px 12px; color: var(--m-ink); background: var(--m-surface); font: inherit; font-size: 14px; }
+.filter-count { margin-left: auto; color: var(--m-ink-muted); font-size: 13px; }
+.empty-state { padding: 48px 20px; text-align: center; color: var(--m-ink-muted); }
+.m-chip { min-height: 44px; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid rgba(14, 116, 144, .35); outline-offset: 3px; }
+.detail-title-en { font-style: normal; }
+.detail-toggle-btn, .detail-back { min-height: 44px; }
+
+@media (max-width: 960px) {
+  body { display: block; }
+  .mobile-nav { display: block; position: sticky; top: 0; z-index: 40; background: var(--m-surface); border-bottom: 1px solid var(--m-border); }
+  .mobile-nav-head { min-height: 56px; display: flex; align-items: center; justify-content: space-between; padding: 0 16px; }
+  .mobile-brand { color: var(--m-ink); text-decoration: none; font-family: 'Outfit', var(--font-body); font-size: 22px; font-weight: 800; }
+  .mobile-brand span { color: var(--m-brand); }
+  .mobile-about { min-width: 44px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; color: var(--m-ink-muted); text-decoration: none; }
+  .mobile-about.is-active { color: var(--m-brand); }
+  .mobile-nav-links { display: flex; overflow-x: auto; padding: 0 12px 8px; gap: 4px; scrollbar-width: none; }
+  .mobile-nav-links::-webkit-scrollbar { display: none; }
+  .mobile-nav-links a { flex: 0 0 auto; min-height: 44px; display: inline-flex; align-items: center; padding: 0 13px; border-radius: 8px; color: var(--m-ink-muted); text-decoration: none; font-size: 14px; }
+  .mobile-nav-links a.is-active { color: var(--m-brand); background: var(--m-brand-weak); font-weight: 600; }
+  main { min-height: calc(100dvh - 108px); }
+}
+
+@media (max-width: 640px) {
+  .page-header { padding: 20px 14px 0; }
+  .page-title { font-size: 24px; }
+  .page-subtitle { font-size: 14px; }
+  .filter-tools { padding: 4px 14px 12px; }
+  .filter-field, .m-source-select, .m-search-input { width: 100%; max-width: none; }
+  .filter-count { margin-left: 0; }
+  .m-row-title-zh { font-size: 17px; }
+  .m-row-title-en, .m-row-reason, .m-recommend-box { font-size: 14px; }
+  .detail-nav { position: static; height: auto; margin-bottom: 16px; }
+  .detail-back { position: static; }
+  .back-to-top { bottom: calc(20px + env(safe-area-inset-bottom)); right: 16px; width: 44px; height: 44px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

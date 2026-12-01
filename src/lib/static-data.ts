@@ -34,6 +34,10 @@ function slim(item: any) {
     techTags: item.techTags ?? '',
     qualityScore: item.qualityScore,
     isFeatured: item.isFeatured ?? false,
+    sourceId: item.sourceId ?? '',
+    isHot: item.isHot ?? false,
+    heatScore: item.heatScore ?? 0,
+    multiSourceCount: item.multiSourceCount ?? 1,
   };
 }
 

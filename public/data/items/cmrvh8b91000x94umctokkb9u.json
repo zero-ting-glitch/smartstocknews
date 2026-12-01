@@ -16,15 +16,16 @@
   "category": "livestock",
   "subcategory": "poultry",
   "techTags": "",
-  "qualityScore": 64,
+  "qualityScore": 86,
   "multiSourceCount": 1,
-  "isFeatured": false,
+  "isFeatured": true,
   "isHot": false,
+  "heatScore": 0,
   "publishedAt": "2026-06-03T13:00:51.000Z",
   "contentFull": "",
   "translationZh": "",
   "images": [],
   "author": "",
   "contentHtml": "",
-  "scrapeMethod": "wechat_api"
+  "scrapeMethod": "metadata_only"
 }

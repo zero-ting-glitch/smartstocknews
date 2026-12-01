@@ -17,10 +17,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 33,
+    "qualityScore": 74,
     "multiSourceCount": 3,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-08-21T14:35:05.000Z"
   },
   {
@@ -41,10 +42,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 33,
+    "qualityScore": 73,
     "multiSourceCount": 3,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-08-20T06:40:00.000Z"
   },
   {
@@ -65,10 +67,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 75,
+    "qualityScore": 78,
     "multiSourceCount": 3,
     "isFeatured": false,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-08-20T06:30:00.000Z"
   },
   {
@@ -89,10 +92,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 39,
+    "qualityScore": 88,
     "multiSourceCount": 3,
-    "isFeatured": false,
+    "isFeatured": true,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-08-19T11:00:00.000Z"
   },
   {
@@ -113,10 +117,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 70,
+    "qualityScore": 73,
     "multiSourceCount": 3,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-08-13T07:00:00.000Z"
   },
   {
@@ -137,10 +142,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 72,
+    "qualityScore": 75,
     "multiSourceCount": 3,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-08-13T05:00:00.000Z"
   },
   {
@@ -161,10 +167,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 85,
+    "qualityScore": 88,
     "multiSourceCount": 3,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-08-07T01:25:30.000Z"
   },
   {
@@ -185,10 +192,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 72,
+    "qualityScore": 75,
     "multiSourceCount": 3,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-08-03T14:00:00.000Z"
   },
   {
@@ -209,10 +217,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 88,
+    "qualityScore": 91,
     "multiSourceCount": 3,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-08-03T08:00:00.000Z"
   },
   {
@@ -233,10 +242,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 80,
+    "qualityScore": 83,
     "multiSourceCount": 3,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-08-03T06:00:00.000Z"
   },
   {
@@ -257,10 +267,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 66,
+    "qualityScore": 69,
     "multiSourceCount": 3,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-27T08:15:00.000Z"
   },
   {
@@ -281,10 +292,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 80,
+    "qualityScore": 79,
     "multiSourceCount": 1,
-    "isFeatured": true,
-    "isHot": true,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-22T06:00:00.000Z"
   },
   {
@@ -305,10 +317,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 61,
+    "qualityScore": 84,
     "multiSourceCount": 2,
-    "isFeatured": false,
+    "isFeatured": true,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-21T11:45:00.000Z"
   },
   {
@@ -329,10 +342,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 44,
+    "qualityScore": 52,
     "multiSourceCount": 2,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-20T11:53:00.000Z"
   },
   {
@@ -353,10 +367,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 102,
+    "qualityScore": 97,
     "multiSourceCount": 4,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-20T06:00:00.000Z"
   },
   {
@@ -377,10 +392,11 @@
     "category": "aggtech",
     "subcategory": "field",
     "techTags": "needs_full_scrape,needs_full_scrape",
-    "qualityScore": 78,
+    "qualityScore": 77,
     "multiSourceCount": 3,
     "isFeatured": false,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-17T11:44:45.000Z"
   },
   {
@@ -401,10 +417,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 85,
+    "qualityScore": 80,
     "multiSourceCount": 4,
-    "isFeatured": true,
-    "isHot": true,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-16T14:00:00.000Z"
   },
   {
@@ -425,10 +442,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 79,
+    "qualityScore": 74,
     "multiSourceCount": 4,
     "isFeatured": false,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-16T08:00:00.000Z"
   },
   {
@@ -449,10 +467,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 35,
+    "qualityScore": 77,
     "multiSourceCount": 2,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-16T07:00:00.000Z"
   },
   {
@@ -473,10 +492,11 @@
     "category": "aggtech",
     "subcategory": "field",
     "techTags": "needs_full_scrape,needs_full_scrape",
-    "qualityScore": 60,
+    "qualityScore": 78,
     "multiSourceCount": 3,
     "isFeatured": false,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-15T23:30:00.000Z"
   },
   {
@@ -497,10 +517,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 86,
+    "qualityScore": 81,
     "multiSourceCount": 4,
-    "isFeatured": true,
-    "isHot": true,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-15T19:55:25.000Z"
   },
   {
@@ -521,10 +542,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 77,
+    "qualityScore": 72,
     "multiSourceCount": 4,
     "isFeatured": false,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-15T07:00:00.000Z"
   },
   {
@@ -545,10 +567,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 77,
+    "qualityScore": 72,
     "multiSourceCount": 4,
     "isFeatured": false,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-14T15:18:06.000Z"
   },
   {
@@ -569,10 +592,11 @@
     "category": "aggtech",
     "subcategory": "field",
     "techTags": "needs_full_scrape,needs_full_scrape",
-    "qualityScore": 47,
+    "qualityScore": 63,
     "multiSourceCount": 3,
     "isFeatured": false,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-13T23:30:00.000Z"
   },
   {
@@ -593,10 +617,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 100,
+    "qualityScore": 95,
     "multiSourceCount": 4,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-13T09:00:00.000Z"
   },
   {
@@ -617,10 +642,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 79,
+    "qualityScore": 74,
     "multiSourceCount": 4,
     "isFeatured": false,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-13T06:00:00.000Z"
   },
   {
@@ -641,10 +667,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 80,
+    "qualityScore": 75,
     "multiSourceCount": 4,
-    "isFeatured": true,
-    "isHot": true,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-09T06:30:00.000Z"
   },
   {
@@ -665,10 +692,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 84,
+    "qualityScore": 79,
     "multiSourceCount": 4,
-    "isFeatured": true,
-    "isHot": true,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-07T13:30:00.000Z"
   },
   {
@@ -689,10 +717,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 80,
+    "qualityScore": 85,
     "multiSourceCount": 5,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-02T12:39:28.000Z"
   },
   {
@@ -713,10 +742,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 55,
+    "qualityScore": 79,
     "multiSourceCount": 9,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-29T16:00:00.000Z"
   },
   {
@@ -737,10 +767,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 76,
+    "qualityScore": 81,
     "multiSourceCount": 5,
     "isFeatured": false,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-29T07:00:00.000Z"
   },
   {
@@ -761,10 +792,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 35,
+    "qualityScore": 74,
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-29T06:30:00.000Z"
   },
   {
@@ -785,10 +817,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 80,
+    "qualityScore": 85,
     "multiSourceCount": 5,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-24T13:19:17.000Z"
   },
   {
@@ -809,10 +842,11 @@
     "category": "aggtech",
     "subcategory": "field",
     "techTags": "needs_full_scrape,needs_full_scrape",
-    "qualityScore": 85,
+    "qualityScore": 84,
     "multiSourceCount": 3,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-24T10:01:00.000Z"
   },
   {
@@ -833,10 +867,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 50,
+    "qualityScore": 55,
     "multiSourceCount": 5,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-23T07:00:00.000Z"
   },
   {
@@ -857,10 +892,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 70,
+    "qualityScore": 75,
     "multiSourceCount": 5,
     "isFeatured": false,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-23T06:00:00.000Z"
   },
   {
@@ -881,10 +917,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 80,
+    "qualityScore": 85,
     "multiSourceCount": 5,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-22T06:00:00.000Z"
   },
   {
@@ -905,10 +942,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 80,
+    "qualityScore": 79,
     "multiSourceCount": 1,
-    "isFeatured": true,
-    "isHot": true,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-18T07:00:00.000Z"
   },
   {
@@ -929,10 +967,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 79,
+    "qualityScore": 78,
     "multiSourceCount": 1,
     "isFeatured": false,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-17T07:00:00.000Z"
   },
   {
@@ -953,10 +992,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 67,
+    "qualityScore": 66,
     "multiSourceCount": 1,
     "isFeatured": false,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-12T10:00:41.000Z"
   },
   {
@@ -977,10 +1017,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 79,
+    "qualityScore": 78,
     "multiSourceCount": 1,
     "isFeatured": false,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-10T07:00:00.000Z"
   },
   {
@@ -1001,10 +1042,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 60,
+    "qualityScore": 80,
     "multiSourceCount": 1,
-    "isFeatured": false,
-    "isHot": true,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-01T16:00:00.000Z"
   },
   {
@@ -1025,10 +1067,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 68,
+    "qualityScore": 83,
     "multiSourceCount": 5,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-01T16:00:00.000Z"
   },
   {
@@ -1049,10 +1092,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 73,
+    "qualityScore": 72,
     "multiSourceCount": 1,
     "isFeatured": false,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-01T09:00:00.000Z"
   },
   {
@@ -1073,10 +1117,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 85,
+    "qualityScore": 84,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-05-28T07:00:00.000Z"
   },
   {
@@ -1097,10 +1142,11 @@
     "category": "aggtech",
     "subcategory": "field",
     "techTags": "needs_full_scrape",
-    "qualityScore": 33,
+    "qualityScore": 39,
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-05-20T06:05:53.000Z"
   },
   {
@@ -1121,10 +1167,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 44,
+    "qualityScore": 58,
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-05-09T16:16:20.000Z"
   },
   {
@@ -1145,10 +1192,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 52,
+    "qualityScore": 69,
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-05-05T12:50:14.000Z"
   },
   {
@@ -1169,10 +1217,11 @@
     "category": "aggtech",
     "subcategory": "field",
     "techTags": "needs_full_scrape,needs_full_scrape",
-    "qualityScore": 55,
+    "qualityScore": 62,
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-04-28T06:30:37.000Z"
   },
   {
@@ -1193,10 +1242,11 @@
     "category": "aggtech",
     "subcategory": "field",
     "techTags": "needs_full_scrape,needs_full_scrape",
-    "qualityScore": 46,
+    "qualityScore": 54,
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-04-20T02:19:54.000Z"
   },
   {
@@ -1217,10 +1267,11 @@
     "category": "aggtech",
     "subcategory": "field",
     "techTags": "needs_full_scrape,needs_full_scrape",
-    "qualityScore": 31,
+    "qualityScore": 36,
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-04-19T05:26:05.000Z"
   },
   {
@@ -1241,10 +1292,11 @@
     "category": "aggtech",
     "subcategory": "field",
     "techTags": "needs_full_scrape,needs_full_scrape",
-    "qualityScore": 75,
+    "qualityScore": 78,
     "multiSourceCount": 1,
     "isFeatured": false,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-04-10T08:36:00.000Z"
   },
   {
@@ -1265,10 +1317,11 @@
     "category": "aggtech",
     "subcategory": "field",
     "techTags": "needs_full_scrape,needs_full_scrape",
-    "qualityScore": 57,
+    "qualityScore": 65,
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-04-08T06:56:23.000Z"
   },
   {
@@ -1289,10 +1342,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 68,
+    "qualityScore": 83,
     "multiSourceCount": 5,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2025-11-04T16:00:00.000Z"
   },
   {
@@ -1313,10 +1367,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 53,
+    "qualityScore": 70,
     "multiSourceCount": 4,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2025-09-24T00:00:00.000Z"
   },
   {
@@ -1337,10 +1392,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 66,
+    "qualityScore": 88,
     "multiSourceCount": 4,
     "isFeatured": true,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2025-03-05T00:00:00.000Z"
   },
   {
@@ -1361,10 +1417,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 59,
+    "qualityScore": 78,
     "multiSourceCount": 4,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2025-01-22T00:00:00.000Z"
   },
   {
@@ -1385,10 +1442,11 @@
     "category": "crop",
     "subcategory": "field",
     "techTags": "",
-    "qualityScore": 65,
+    "qualityScore": 93,
     "multiSourceCount": 5,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2024-10-22T16:00:00.000Z"
   }
 ]

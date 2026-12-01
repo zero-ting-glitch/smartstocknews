@@ -16,15 +16,16 @@
   "category": "aggtech",
   "subcategory": "general",
   "techTags": "",
-  "qualityScore": 55,
+  "qualityScore": 73,
   "multiSourceCount": 1,
   "isFeatured": false,
   "isHot": false,
+  "heatScore": 0,
   "publishedAt": "2026-06-12T02:54:19.000Z",
   "contentFull": "",
   "translationZh": "",
   "images": [],
   "author": "",
-  "contentHtml": "循环水养殖实战技术栏目",
-  "scrapeMethod": "wechat_api"
+  "contentHtml": "",
+  "scrapeMethod": "metadata_only"
 }

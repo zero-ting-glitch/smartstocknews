@@ -16,15 +16,16 @@
   "category": "aggtech",
   "subcategory": "general",
   "techTags": "",
-  "qualityScore": 46,
+  "qualityScore": 60,
   "multiSourceCount": 1,
   "isFeatured": false,
   "isHot": false,
+  "heatScore": 0,
   "publishedAt": "2026-07-03T07:12:34.000Z",
   "contentFull": "",
   "translationZh": "",
   "images": [],
   "author": "",
-  "contentHtml": "在线水质监测仪帮邦魔盒24小时实时监测溶氧、水温、pH指标;\n\n溶氧低于设置下限自动电话报警;\n\n每天根据水质指标生成大数据分析报告！\n\n了解水质监测设备，请添加微信沟通 15965423396！",
-  "scrapeMethod": "wechat_api"
+  "contentHtml": "",
+  "scrapeMethod": "metadata_only"
 }

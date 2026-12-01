@@ -16,15 +16,16 @@
   "category": "aggtech",
   "subcategory": "general",
   "techTags": "",
-  "qualityScore": 48,
+  "qualityScore": 64,
   "multiSourceCount": 1,
   "isFeatured": false,
   "isHot": false,
+  "heatScore": 0,
   "publishedAt": "2026-06-10T09:04:01.000Z",
   "contentFull": "",
   "translationZh": "",
   "images": [],
   "author": "",
   "contentHtml": "",
-  "scrapeMethod": "wechat_api"
+  "scrapeMethod": "metadata_only"
 }

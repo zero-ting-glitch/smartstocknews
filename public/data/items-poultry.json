@@ -17,10 +17,11 @@
     "category": "livestock",
     "subcategory": "poultry",
     "techTags": "",
-    "qualityScore": 59,
+    "qualityScore": 83,
     "multiSourceCount": 3,
-    "isFeatured": false,
+    "isFeatured": true,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-08-20T09:27:24.279Z"
   },
   {
@@ -41,10 +42,11 @@
     "category": "livestock",
     "subcategory": "poultry",
     "techTags": "",
-    "qualityScore": 63,
+    "qualityScore": 89,
     "multiSourceCount": 3,
-    "isFeatured": false,
+    "isFeatured": true,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-08-19T07:00:00.000Z"
   },
   {
@@ -65,10 +67,11 @@
     "category": "livestock",
     "subcategory": "poultry",
     "techTags": "",
-    "qualityScore": 63,
+    "qualityScore": 89,
     "multiSourceCount": 3,
-    "isFeatured": false,
+    "isFeatured": true,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-08-10T16:30:57.000Z"
   },
   {
@@ -89,10 +92,11 @@
     "category": "livestock",
     "subcategory": "poultry",
     "techTags": "",
-    "qualityScore": 70,
+    "qualityScore": 89,
     "multiSourceCount": 2,
     "isFeatured": true,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-14T15:45:25.000Z"
   },
   {
@@ -113,10 +117,11 @@
     "category": "livestock",
     "subcategory": "poultry",
     "techTags": "",
-    "qualityScore": 75,
+    "qualityScore": 91,
     "multiSourceCount": 3,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-14T08:01:05.857Z"
   },
   {
@@ -137,10 +142,11 @@
     "category": "livestock",
     "subcategory": "poultry",
     "techTags": "",
-    "qualityScore": 76,
+    "qualityScore": 93,
     "multiSourceCount": 3,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-07T06:30:00.000Z"
   },
   {
@@ -161,10 +167,11 @@
     "category": "livestock",
     "subcategory": "poultry",
     "techTags": "",
-    "qualityScore": 68,
+    "qualityScore": 91.6,
     "multiSourceCount": 1,
     "isFeatured": true,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-01T14:59:00.000Z"
   },
   {
@@ -185,10 +192,11 @@
     "category": "livestock",
     "subcategory": "poultry",
     "techTags": "",
-    "qualityScore": 67,
+    "qualityScore": 80,
     "multiSourceCount": 3,
-    "isFeatured": true,
-    "isHot": true,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-23T08:00:00.000Z"
   },
   {
@@ -209,10 +217,11 @@
     "category": "livestock",
     "subcategory": "poultry",
     "techTags": "",
-    "qualityScore": 56,
+    "qualityScore": 65,
     "multiSourceCount": 3,
     "isFeatured": false,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-22T11:48:59.915Z"
   },
   {
@@ -233,10 +242,11 @@
     "category": "livestock",
     "subcategory": "poultry",
     "techTags": "",
-    "qualityScore": 61,
+    "qualityScore": 82,
     "multiSourceCount": 1,
-    "isFeatured": false,
+    "isFeatured": true,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-15T12:15:00.000Z"
   },
   {
@@ -257,10 +267,11 @@
     "category": "livestock",
     "subcategory": "poultry",
     "techTags": "",
-    "qualityScore": 65,
+    "qualityScore": 87,
     "multiSourceCount": 1,
     "isFeatured": true,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-14T23:00:00.000Z"
   },
   {
@@ -281,10 +292,11 @@
     "category": "livestock",
     "subcategory": "poultry",
     "techTags": "",
-    "qualityScore": 58,
+    "qualityScore": 77,
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-12T07:00:00.000Z"
   },
   {
@@ -305,10 +317,11 @@
     "category": "livestock",
     "subcategory": "poultry",
     "techTags": "",
-    "qualityScore": 58,
+    "qualityScore": 77,
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-09T08:00:00.000Z"
   },
   {
@@ -329,10 +342,11 @@
     "category": "livestock",
     "subcategory": "poultry",
     "techTags": "",
-    "qualityScore": 64,
+    "qualityScore": 86,
     "multiSourceCount": 1,
-    "isFeatured": false,
+    "isFeatured": true,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-03T13:00:51.000Z"
   },
   {
@@ -353,10 +367,11 @@
     "category": "livestock",
     "subcategory": "poultry",
     "techTags": "",
-    "qualityScore": 61,
+    "qualityScore": 82,
     "multiSourceCount": 1,
-    "isFeatured": false,
+    "isFeatured": true,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-01T14:33:00.000Z"
   },
   {
@@ -377,10 +392,11 @@
     "category": "livestock",
     "subcategory": "poultry",
     "techTags": "",
-    "qualityScore": 58,
+    "qualityScore": 77,
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-03-23T00:00:00.000Z"
   },
   {
@@ -401,10 +417,11 @@
     "category": "livestock",
     "subcategory": "poultry",
     "techTags": "",
-    "qualityScore": 65,
+    "qualityScore": 87,
     "multiSourceCount": 1,
     "isFeatured": true,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-03-12T11:42:00.000Z"
   }
 ]

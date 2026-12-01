@@ -19,6 +19,8 @@ export interface SourceConfig {
    * 用于微信公众号等"只要标题不要正文"的源：入库时直接标记 scrapedAt，Step 3 跳过
    */
   skipContentScrape?: boolean;
+  /** 仅在开发机可访问，CI 自动跳过。localhost 地址也会自动识别。 */
+  localOnly?: boolean;
   coreKeywords: string;
   excludeKeywords: string;
   sourceType: string; // 微信公众号 | 行业新闻站 | 技术博客 | 厂商官网 | 政府/协会/政策公告 | X/Twitter

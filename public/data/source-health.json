@@ -1,0 +1,335 @@
+[
+  {
+    "id": "precisionag",
+    "name": "PrecisionAg",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "futurefarming",
+    "name": "Future Farming",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "greenhousegrower",
+    "name": "Greenhouse Grower",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "freshplaza",
+    "name": "Fresh Plaza",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "agfundernews",
+    "name": "AgFunderNews",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "agrinet",
+    "name": "中国农业农村信息网-智慧农业",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "agrinet_xxh",
+    "name": "中国农业农村信息网-信息化",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "gati",
+    "name": "Global Ag Tech Initiative",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "agripulse",
+    "name": "Agri-Pulse",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "nationalhogfarmer",
+    "name": "National Hog Farmer",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "porkorg",
+    "name": "Pork.org",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "beefmagazine",
+    "name": "Beef Magazine",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "poultrytimes",
+    "name": "Poultry Times",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "meatpoultry",
+    "name": "MEAT+POULTRY",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "feedstuffs",
+    "name": "Feedstuffs",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "thepigsite",
+    "name": "The Pig Site",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "thecattlesite",
+    "name": "The Cattle Site",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "thepoultrysite",
+    "name": "The Poultry Site",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "pigprogress",
+    "name": "Pig Progress",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "poultryworld",
+    "name": "Poultry World",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "nedap",
+    "name": "Nedap Livestock Management",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "lely",
+    "name": "Lely",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "delaval",
+    "name": "DeLaval",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "caaa",
+    "name": "中国畜牧业协会",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "zkzhimu",
+    "name": "中科智牧",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "jxct",
+    "name": "精讯畅通",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "agrivi",
+    "name": "AGRIVI",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "agritechnz",
+    "name": "AgriTech New Zealand",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "agriland",
+    "name": "Agriland",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "farmprogress",
+    "name": "Farm Progress",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "verticalfarmdaily",
+    "name": "Vertical Farm Daily",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "hortidaily",
+    "name": "HortiDaily",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "wx_lvshui",
+    "name": "绿水智慧农业",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "wx_dji",
+    "name": "DJI大疆农业",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "wx_zhonghuanyida",
+    "name": "中环易达",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "wx_digits_agri",
+    "name": "数字农业 Insights",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "wx_shuichan",
+    "name": "智慧水产",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  }
+]

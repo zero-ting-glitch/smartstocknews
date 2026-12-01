@@ -36,14 +36,11 @@ export function HotCard({ items = [] }: HotCardProps) {
               <span className={`m-hotcard-rank ${index === 0 ? 'm-hotcard-rank-1' : ''}`}>
                 {index + 1}
               </span>
-              <a
-                href={item.url.startsWith('http') ? item.url : '#'}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="m-hotcard-link"
-              >
-                {item.titleZh || item.titleEn}
-              </a>
+              {item.url.startsWith('http') ? (
+                <a href={item.url} target="_blank" rel="noopener noreferrer" className="m-hotcard-link">
+                  {item.titleZh || item.titleEn}
+                </a>
+              ) : <span className="m-hotcard-link">{item.titleZh || item.titleEn}</span>}
               <span className="m-hotcard-count">
                 {item.multiSourceCount} 信源 · {timeAgo(item.publishedAt)}
               </span>

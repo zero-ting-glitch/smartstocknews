@@ -16,15 +16,16 @@
   "category": "aggtech",
   "subcategory": "general",
   "techTags": "needs_full_scrape,needs_full_scrape",
-  "qualityScore": 46,
+  "qualityScore": 56,
   "multiSourceCount": 3,
   "isFeatured": false,
-  "isHot": true,
+  "isHot": false,
+  "heatScore": 0,
   "publishedAt": "2026-07-18T10:00:00.000Z",
-  "contentFull": "当前环境异常，完成验证后即可继续访问。 去验证 : ，.Video Mini Program Like，轻点两下取消赞 Wow，轻点两下取消在看",
+  "contentFull": "",
   "translationZh": "",
   "images": [],
   "author": "",
-  "contentHtml": "4 images\n#新疆和田智慧渔业#水产科研基地介绍\n青岛帮邦智能科技有限公司，致力于为工厂化、无人化、智慧化水产养殖提供一站式解决方案，业务覆盖工厂化循环水养殖装备生产、水产物联网设备生产和信息化技术开发。\n提供规划设计、建设安装、技术咨询、改造升级、养殖运营等服务。\n请添加微信沟通 15965423396！免费领取循环水养殖系统工艺流程图。",
-  "scrapeMethod": "rss"
+  "contentHtml": "",
+  "scrapeMethod": "metadata_only"
 }

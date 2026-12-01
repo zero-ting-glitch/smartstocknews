@@ -38,7 +38,7 @@ export async function processItems(): Promise<{ processed: number; featured: num
 
       // 判断是否精选/热点
       const featured_ = isFeatured(qualityScore, item.source.tier);
-      const hot = isHot(qualityScore, item.multiSourceCount);
+      const hot = isHot(qualityScore, item.multiSourceCount, item.publishedAt);
 
       // 更新数据库
       await db.item.update({

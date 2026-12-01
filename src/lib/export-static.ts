@@ -1,0 +1,202 @@
+import { mkdirSync, writeFileSync, readFileSync, existsSync, readdirSync, unlinkSync } from 'fs';
+import { join } from 'path';
+import type { Prisma, PrismaClient } from '@prisma/client';
+import { calculateQualityScore, getHeatScore, isHot, selectFeaturedIds } from './processor/calculator';
+import { isMetadataOnlySource } from './pipeline/content';
+import { loadSources } from './sources';
+import type { SourceHealth } from './pipeline/source-health';
+
+type DbItem = Prisma.ItemGetPayload<{ include: { source: true } }>;
+
+export interface StaticExportOptions {
+  now?: Date;
+  health?: SourceHealth[];
+  outputDir?: string;
+}
+
+export interface ExportItem {
+  id: string;
+  titleEn: string;
+  titleZh: string;
+  summaryZh: string;
+  featuredReason: string;
+  url: string;
+  source: { name: string; nameZh: string; tier: string; sourceType: string };
+  sourceId: string;
+  species: string;
+  category: string;
+  subcategory: string;
+  techTags: string;
+  qualityScore: number;
+  multiSourceCount: number;
+  isFeatured: boolean;
+  isHot: boolean;
+  heatScore: number;
+  publishedAt: string;
+}
+
+function parseScores(raw: string | null) {
+  if (!raw) return null;
+  try {
+    const value = JSON.parse(raw);
+    if (['relevance', 'importance', 'novelty', 'readability', 'actionability'].every(key => Number.isFinite(Number(value[key])))) return value;
+  } catch { /* 保留数据库原分数 */ }
+  return null;
+}
+
+function sanitizeHtml(html: string): string {
+  return html
+    .replace(/<(script|style|iframe|embed|object|form)[\s\S]*?<\/\1>/gi, '')
+    .replace(/\son\w+\s*=\s*(["']).*?\1/gi, '')
+    .replace(/\son\w+\s*=\s*[^\s>]+/gi, '')
+    .replace(/javascript\s*:/gi, '')
+    .replace(/data:\s*text\/html/gi, '');
+}
+
+function xml(value: string): string {
+  return value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+function toListItem(item: DbItem, qualityScore: number, hot: boolean, heatScore: number): ExportItem {
+  return {
+    id: item.id,
+    titleEn: item.titleEn,
+    titleZh: item.titleZh || '',
+    summaryZh: item.summaryZh || '',
+    featuredReason: item.featuredReason || '',
+    url: item.url,
+    source: { name: item.source.name, nameZh: item.source.nameZh, tier: item.source.tier, sourceType: item.source.sourceType },
+    sourceId: item.sourceId,
+    species: item.species,
+    category: item.category || 'aggtech',
+    subcategory: item.subcategory || 'general',
+    techTags: item.techTags || '',
+    qualityScore,
+    multiSourceCount: item.multiSourceCount,
+    isFeatured: false,
+    isHot: hot,
+    heatScore,
+    publishedAt: item.publishedAt?.toISOString() || '',
+  };
+}
+
+/** 网页、RSS、JSON API 都从这次计算读取，避免规则漂移。 */
+export async function exportStaticData(prisma: PrismaClient, options: StaticExportOptions = {}) {
+  const now = options.now ?? new Date();
+  const outDir = options.outputDir ?? join(process.cwd(), 'public', 'data');
+  mkdirSync(outDir, { recursive: true });
+  const config = loadSources();
+  const metadataSourceIds = new Set(config.sources.filter(isMetadataOnlySource).map(source => source.id));
+  const allItems = await prisma.item.findMany({
+    where: { isRelevant: true },
+    include: { source: true },
+    orderBy: { publishedAt: 'desc' },
+  });
+
+  const normalized = allItems.map(item => {
+    const scores = parseScores(item.aiScores);
+    const qualityScore = scores ? calculateQualityScore(scores, item.source.tier, item.multiSourceCount) : item.qualityScore;
+    const heatScore = getHeatScore(qualityScore, item.multiSourceCount, item.publishedAt, now);
+    const hot = isHot(qualityScore, item.multiSourceCount, item.publishedAt, now);
+    return { item, qualityScore, hot, heatScore };
+  });
+  await Promise.all(normalized.filter(({ item, qualityScore, hot }) => item.qualityScore !== qualityScore || item.isHot !== hot).map(({ item, qualityScore, hot }) =>
+    prisma.item.update({ where: { id: item.id }, data: { qualityScore, isHot: hot } }),
+  ));
+
+  const items = normalized.map(({ item, qualityScore, hot, heatScore }) => toListItem(item, qualityScore, hot, heatScore));
+  const featuredIds = selectFeaturedIds(items);
+  for (const item of items) item.isFeatured = featuredIds.has(item.id);
+  const itemMap = new Map(items.map(item => [item.id, item]));
+
+  writeFileSync(join(outDir, 'items.json'), JSON.stringify(items, null, 2));
+  writeFileSync(join(outDir, 'item-ids.json'), JSON.stringify(items.map(item => item.id)));
+
+  const detailDir = join(outDir, 'items');
+  mkdirSync(detailDir, { recursive: true });
+  const validIds = new Set(items.map(item => item.id));
+  if (existsSync(detailDir)) {
+    for (const file of readdirSync(detailDir)) {
+      if (file.endsWith('.json') && !validIds.has(file.slice(0, -5))) unlinkSync(join(detailDir, file));
+    }
+  }
+  for (const item of allItems) {
+    const metadataOnly = metadataSourceIds.has(item.sourceId);
+    const detail = {
+      ...itemMap.get(item.id),
+      // 公众号只导出标题、AI 摘要和原文链接；历史正文也不重新公开。
+      contentFull: metadataOnly ? '' : item.contentFull || '',
+      translationZh: metadataOnly ? '' : item.translationZh || '',
+      images: metadataOnly ? [] : (() => { try { return item.images ? JSON.parse(item.images) : []; } catch { return []; } })(),
+      author: metadataOnly ? '' : item.author || '',
+      contentHtml: metadataOnly ? '' : item.contentHtml ? sanitizeHtml(item.contentHtml) : '',
+      scrapeMethod: metadataOnly ? 'metadata_only' : item.scrapeMethod || 'rss',
+    };
+    writeFileSync(join(detailDir, `${item.id}.json`), JSON.stringify(detail, null, 2));
+  }
+
+  const hotItems = items.filter(item => item.isHot).sort((a, b) => b.heatScore - a.heatScore || b.qualityScore - a.qualityScore).slice(0, 5);
+  writeFileSync(join(outDir, 'hot-items.json'), JSON.stringify(hotItems, null, 2));
+  const stats = {
+    sources: config.sources.length,
+    items: items.length,
+    featured: items.filter(item => item.isFeatured).length,
+    hot: hotItems.length,
+    lastUpdated: now.toISOString(),
+  };
+  writeFileSync(join(outDir, 'stats.json'), JSON.stringify(stats, null, 2));
+
+  for (const species of ['pig', 'poultry', 'cattle', 'sheep', 'field', 'fruit', 'horticulture', 'general']) {
+    const matches = (item: ExportItem) => species === 'general'
+      ? item.subcategory === 'general'
+      : item.subcategory === species || item.species.split(',').includes(species);
+    const subset = items.filter(matches);
+    writeFileSync(join(outDir, `items-${species}.json`), JSON.stringify(subset, null, 2));
+    writeFileSync(join(outDir, `hot-items-${species}.json`), JSON.stringify(hotItems.filter(matches), null, 2));
+  }
+
+  const apiDir = join(outDir, 'api', 'v1');
+  mkdirSync(apiDir, { recursive: true });
+  writeFileSync(join(apiDir, 'items.json'), JSON.stringify({ version: 1, generatedAt: now.toISOString(), items }, null, 2));
+  writeFileSync(join(apiDir, 'stats.json'), JSON.stringify(stats, null, 2));
+  writeFileSync(join(apiDir, 'sources.json'), JSON.stringify({ version: 1, sources: config.sources.map(source => ({
+    id: source.id, name: source.name, nameZh: source.nameZh, tier: source.tier,
+    sourceType: source.sourceType, category: source.defaultCategory,
+  })) }, null, 2));
+
+  const previousHealth = new Map<string, SourceHealth>();
+  const healthPath = join(outDir, 'source-health.json');
+  if (existsSync(healthPath)) {
+    try {
+      for (const entry of JSON.parse(readFileSync(healthPath, 'utf-8')) as SourceHealth[]) previousHealth.set(entry.id, entry);
+    } catch { /* 损坏的健康文件由本轮状态替换 */ }
+  }
+  const currentHealth = new Map((options.health ?? []).map(entry => [entry.id, entry]));
+  const health = config.sources.map(source => {
+    const current = currentHealth.get(source.id);
+    const previous = previousHealth.get(source.id);
+    if (current?.status === 'skipped' && previous) {
+      return { ...current, lastAttemptAt: previous.lastAttemptAt, lastSuccessAt: previous.lastSuccessAt };
+    }
+    return current ?? previous ?? {
+      id: source.id, name: source.name, status: 'empty' as const, itemCount: 0,
+      lastAttemptAt: null, lastSuccessAt: null, error: null,
+    };
+  });
+  writeFileSync(healthPath, JSON.stringify(health, null, 2));
+
+  const latestDate = items.find(item => item.publishedAt)?.publishedAt.slice(0, 10);
+  const daily = {
+    date: latestDate ?? now.toISOString().slice(0, 10),
+    items: items.filter(item => item.publishedAt.startsWith(latestDate ?? ''))
+      .sort((a, b) => Number(b.isFeatured) - Number(a.isFeatured) || b.qualityScore - a.qualityScore).slice(0, 10),
+  };
+  writeFileSync(join(outDir, 'daily-brief.json'), JSON.stringify(daily, null, 2));
+
+  const siteUrl = (process.env.SITE_URL || 'https://zero-ting-glitch.github.io/smartstocknews').replace(/\/$/, '');
+  const feedItems = items.filter(item => item.publishedAt).slice(0, 50);
+  const feed = `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>SmartStock 智慧农业</title><link>${xml(siteUrl)}</link><description>智慧农业资讯与 AI 摘要</description><lastBuildDate>${now.toUTCString()}</lastBuildDate>${feedItems.map(item => `<item><title>${xml(item.titleZh || item.titleEn)}</title><link>${xml(item.url)}</link><guid isPermaLink="false">${xml(item.id)}</guid><pubDate>${new Date(item.publishedAt).toUTCString()}</pubDate><description>${xml(item.summaryZh)}</description></item>`).join('')}</channel></rss>`;
+  writeFileSync(join(outDir, 'feed.xml'), feed);
+
+  return { items: items.length, featured: featuredIds.size, hot: hotItems.length, health };
+}

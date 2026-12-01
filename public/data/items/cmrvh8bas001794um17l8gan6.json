@@ -16,15 +16,16 @@
   "category": "aggtech",
   "subcategory": "general",
   "techTags": "",
-  "qualityScore": 44,
+  "qualityScore": 57,
   "multiSourceCount": 1,
   "isFeatured": false,
   "isHot": false,
+  "heatScore": 0,
   "publishedAt": "2026-06-01T14:18:28.000Z",
   "contentFull": "",
   "translationZh": "",
   "images": [],
   "author": "",
-  "contentHtml": "5月29日，农业大模型“稷安智算”在陕西杨凌发布。",
-  "scrapeMethod": "wechat_api"
+  "contentHtml": "",
+  "scrapeMethod": "metadata_only"
 }

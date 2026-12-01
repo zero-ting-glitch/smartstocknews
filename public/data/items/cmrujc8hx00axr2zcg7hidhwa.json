@@ -16,15 +16,16 @@
   "category": "aggtech",
   "subcategory": "general",
   "techTags": "needs_full_scrape,needs_full_scrape",
-  "qualityScore": 53,
+  "qualityScore": 64,
   "multiSourceCount": 3,
   "isFeatured": false,
-  "isHot": true,
+  "isHot": false,
+  "heatScore": 0,
   "publishedAt": "2026-07-20T06:18:18.000Z",
-  "contentFull": "当前环境异常，完成验证后即可继续访问。 去验证 : ，.Video Mini Program Like，轻点两下取消赞 Wow，轻点两下取消在看",
+  "contentFull": "",
   "translationZh": "",
   "images": [],
   "author": "",
-  "contentHtml": "5 images\n帮邦智能风送投饵机是一款专为智慧渔业设计的先进投喂设备。\n它采用了智能控制系统，能够根据用户设定的参数，实现精准投喂。其独特的风送技术，能够将饲料均匀地投放到池塘中，避免了饲料的浪费和对水体的污染。\n设备的故障报警功能和完善的状态监测机制，确保了设备的稳定运行，为养殖生产提供了可靠的保障。\n了解智能投饵机添加微信沟通 15965423396！",
-  "scrapeMethod": "rss"
+  "contentHtml": "",
+  "scrapeMethod": "metadata_only"
 }

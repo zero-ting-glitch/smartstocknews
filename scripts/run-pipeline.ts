@@ -2,12 +2,17 @@
  * 一键运行完整数据管线：采集 → 全文爬取 → AI处理 → 导出JSON
  * 用法: npx tsx scripts/run-pipeline.ts
  */
+import 'dotenv/config';
 import { PrismaClient } from '@prisma/client';
-import { mkdirSync, writeFileSync, readdirSync, unlinkSync, existsSync } from 'fs';
 import { join } from 'path';
 import { readFileSync } from 'fs';
 import { scrapeArticle, scrapeListingPage, fetchWithBrowserRss, closeBrowser } from '../src/lib/collector/scraper';
-import { TIER_PERCENTILE } from '../src/lib/processor/calculator';
+import { calculateQualityScore, isHot } from '../src/lib/processor/calculator';
+import { callDeepSeek, parseJson } from '../src/lib/ai/deepseek';
+import { exportStaticData } from '../src/lib/export-static';
+import { feedMetadata, isMetadataOnlySource, needsAiAnalysis, parsePublishedAt, shouldCollectSource } from '../src/lib/pipeline/content';
+import { initialSourceHealth, type SourceHealth } from '../src/lib/pipeline/source-health';
+import { recordSourceEvidence } from '../src/lib/pipeline/evidence';
 
 const prisma = new PrismaClient();
 const CONCURRENCY = 5;
@@ -62,8 +67,8 @@ async function fetchRss(source: any): Promise<any[]> {
         items.push({
           title: entry.title.trim(),
           url: entry.link.trim(),
-          publishedAt: entry.pubDate ? new Date(entry.pubDate) : null,
-          contentHtml: entry.contentSnippet || entry.content || '',
+          publishedAt: parsePublishedAt(entry.pubDate),
+          contentHtml: feedMetadata(entry, isMetadataOnlySource(source)),
         });
       }
     }
@@ -82,15 +87,15 @@ async function fetchRss(source: any): Promise<any[]> {
             items.push({
               title: entry.title.trim(),
               url: entry.link.trim(),
-              publishedAt: entry.pubDate ? new Date(entry.pubDate) : null,
-              contentHtml: entry.contentSnippet || entry.content || '',
+              publishedAt: parsePublishedAt(entry.pubDate),
+              contentHtml: feedMetadata(entry, isMetadataOnlySource(source)),
             });
           }
         }
         console.log(`  [RSS] ${source.name} 浏览器回退成功: ${items.length} 条`);
       }
     } catch (e2: any) {
-      console.error(`  [RSS] ${source.name} 浏览器回退也失败: ${e2.message}`);
+      throw new Error(`RSS 与浏览器回退均失败: ${e2.message}`);
     }
   }
   return items;
@@ -364,97 +369,62 @@ async function scrapeArticlesBatch(items: any[]): Promise<{ scraped: number; fai
 }
 
 // ========== AI 处理（统一提示词） ==========
-async function callDeepSeek(prompt: string, maxTokens = 16000): Promise<string> {
-  const apiKey = process.env.DEEPSEEK_API_KEY;
-  const baseUrl = process.env.DEEPSEEK_BASE_URL || 'https://api.deepseek.com';
-  if (!apiKey) throw new Error('DEEPSEEK_API_KEY not set');
-
-  const res = await fetch(`${baseUrl}/chat/completions`, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      Authorization: `Bearer ${apiKey}`,
-    },
-    body: JSON.stringify({
-      model: 'deepseek-chat',
-      messages: [{ role: 'user', content: prompt }],
-      temperature: 0.3,
-      max_tokens: maxTokens,
-    }),
-  });
-  const data = await res.json() as any;
-  return data.choices?.[0]?.message?.content || '';
-}
-
-function cleanJson(raw: string): string {
-  let s = raw.trim();
-  if (s.startsWith('```')) {
-    s = s.replace(/^```(?:json)?\s*\n?/, '').replace(/\n?```\s*$/, '');
-  }
-  return s;
-}
-
 /** 检测文本是否含中文（CJK 统一表意文字） */
 function hasChinese(text: string): boolean {
   return /[一-鿿㐀-䶿]/.test(text);
 }
 
-async function analyzeItem(titleEn: string, content?: string) {
-  const contentSnippet = content ? content.slice(0, 10000) : '';
-  // 判断内容/标题是否中文：中文不翻译（省 token），英文全流程
+interface AnalysisResult {
+  relevance: number;
+  importance: number;
+  novelty: number;
+  readability: number;
+  actionability: number;
+  subcategory?: string;
+  titleZh?: string;
+  summaryZh: string;
+  translationZh?: string;
+  featuredReason: string;
+}
+
+async function analyzeItem(titleEn: string, content?: string, metadataOnly = false): Promise<AnalysisResult> {
+  const contentSnippet = content ? content.slice(0, metadataOnly ? 500 : 10000) : '';
   const isChinese = hasChinese(contentSnippet || titleEn);
-  const fullTranslationSection = isChinese ? '' : `
-同时提供中文翻译和推荐理由。全文翻译要求：
-- 只翻译文章正文内容，**不要翻译以下杂项**：标题、日期、作者署名、来源标签/category tags、图片说明（如"图片来源：xxx"）、byline、share buttons文字
-- 忠实原文，完整翻译所有段落，不要遗漏，不要截断
-- 保留原文的段落结构，段落之间用两个换行符(\\n\\n)分隔
-- 文章中的小标题（如独立成行的短句标题）保留并加粗，格式为：**小标题**
-- 如果原文很长，也必须翻译完整，不得在中间停止`;
-  const translationField = isChinese ? '' : `  "translationZh": "全文中文翻译(只翻译正文，去掉标题/日期/作者/标签/图片来源等杂项，段落用\\n\\n分隔，小标题加粗)",
-`;
-  // 中文内容不需要 AI 翻译标题，直接取原标题
-  const titleZhField = isChinese ? '' : `  "titleZh": "中文标题(简短准确)",
-`;
-  const prompt = `你是智慧畜牧行业资深编辑。对以下新闻进行全面分析。
+  const wantsTranslation = !isChinese && !metadataOnly && contentSnippet.length >= 100;
+  const fullTranslationSection = wantsTranslation ? `
+同时提供中文全文翻译：
+- 只翻译正文，去掉标题、日期、作者、标签、图片说明和分享按钮
+- 保留段落结构，使用两个换行符分隔；小标题用 **小标题**
+- 不得遗漏或编造内容` : '';
+  const translationField = wantsTranslation ? '  "translationZh": "全文中文翻译",\n' : '';
+  const titleZhField = isChinese ? '' : '  "titleZh": "中文标题(简短准确)",\n';
+  const metadataGuard = metadataOnly ? `
+材料限制：只有标题和来源摘要。不得补写材料中不存在的数据、结论、引语或事件细节。
+摘要应忠实概括已有材料；材料不足时明确写“现有摘要未说明”，不要推测。` : '';
+  const prompt = `你是智慧农业行业资深编辑。对以下新闻进行分析。
 
 标题: ${titleEn}
-${contentSnippet ? `内容: ${contentSnippet}` : ''}
+${contentSnippet ? `来源材料: ${contentSnippet}` : '来源材料: 仅有标题'}
+${metadataGuard}
+评分维度（每项0-100）：relevance 相关性、importance 重要性、novelty 新颖性、readability 信息质量、actionability 实践价值。
+材料越少，readability 和 actionability 越应保守，不得因标题夸张而给高分。
 
-评分维度（每项0-100）:
-- relevance: 与智慧畜牧（IoT/AI/自动化/机器人/传感器在养殖业/种植业的应用）的相关性
-- importance: 行业影响力和重要程度
-- novelty: 技术新颖性和创新程度
-- readability: 内容可读性和信息密度
-- actionability: 可操作性和实践参考价值
-
-分类（选一个最匹配的 subcategory，除非确实无法归类，否则不要轻易选 general）:
-- pig: 猪业（养猪、猪场管理、猪病防控、猪肉加工、饲料营养、育种等）
-- poultry: 禽业（肉鸡/蛋鸡、鸭、禽舍管理、禽病、禽肉蛋品加工等）
-- cattle: 牛业（肉牛/奶牛养殖、牧场管理、乳品、牛肉加工、牛病防治等）
-- sheep: 羊业（肉羊/毛用羊养殖、牧场管理、羊毛加工等）
-- field: 大田作物（小麦/玉米/水稻/大豆等、田间管理、植保、农机等）
-- fruit: 果蔬（水果/蔬菜种植、采摘、采后处理、冷链物流等）
-- horticulture: 园艺（温室、花卉、苗圃、观赏植物、设施园艺等）
-- general: 综合/跨领域（仅当文章明显涉及多个品类或完全无法归入以上任何一类时选此项）
+subcategory 只能是 pig|poultry|cattle|sheep|field|fruit|horticulture|general。
 ${fullTranslationSection}
-请直接返回JSON（不要markdown包裹）:
+返回 JSON：
 {
-  "relevance": 数,
-  "importance": 数,
-  "novelty": 数,
-  "readability": 数,
-  "actionability": 数,
-  "subcategory": "pig|poultry|cattle|sheep|field|fruit|horticulture|general",
-${titleZhField}  "summaryZh": "中文摘要(100-150字，说明核心内容和价值)",
-${translationField}  "featuredReason": "推荐理由(1-2句话，说明为什么值得智慧畜牧行业人士阅读)"
+  "relevance": 0, "importance": 0, "novelty": 0, "readability": 0, "actionability": 0,
+  "subcategory": "general",
+${titleZhField}  "summaryZh": "中文摘要，忠实于所给材料，通常80-150字",
+${translationField}  "featuredReason": "推荐理由；材料不足时说明适合跟踪的原因"
 }`;
 
-  const raw = await callDeepSeek(prompt);
+  const raw = await callDeepSeek(prompt, { maxTokens: wantsTranslation ? 16000 : 1800 });
   try {
-    return JSON.parse(cleanJson(raw));
-  } catch (e) {
+    return parseJson<AnalysisResult>(raw);
+  } catch (error) {
     console.error(`  [AI] JSON 解析失败: ${raw.slice(0, 200)}`);
-    throw e;
+    throw error;
   }
 }
 
@@ -481,8 +451,8 @@ ${snippet ? `内容: ${snippet}` : ''}
 {"shouldInclude": true} 或 {"shouldInclude": false}`;
 
   try {
-    const raw = await callDeepSeek(prompt, 200);
-    const parsed = JSON.parse(cleanJson(raw));
+    const raw = await callDeepSeek(prompt, { maxTokens: 200 });
+    const parsed = parseJson<{ shouldInclude?: boolean }>(raw);
     return parsed.shouldInclude === true;
   } catch (e: any) {
     console.error(`  [AI] 语义筛选失败 "${titleEn.slice(0, 40)}": ${e.message}，默认通过`);
@@ -490,61 +460,22 @@ ${snippet ? `内容: ${snippet}` : ''}
   }
 }
 
-/**
- * 续翻：翻译被截断时，把剩余原文再翻一次拼上去
- * 策略：用最后几段已翻译内容定位原文断点，翻译剩余部分
- */
+/** 翻译截断时只续翻剩余段落，最多由调用方重试三次。 */
 async function continueTranslation(
-  titleEn: string,
+  _titleEn: string,
   fullContent: string,
   partialTranslation: string
 ): Promise<string> {
-  // 已翻译文本去掉末尾省略号
   const cleanPartial = partialTranslation.replace(/[.……]+$/, '').trim();
-
-  // 用已翻译的最后一段在原文中搜索断点
-  // 取已翻译最后 200 字符作为锚点
-  const anchor = cleanPartial.slice(-200);
-
-  // 简单策略：按段落估算已翻译比例，取剩余内容
   const originalParagraphs = fullContent.split(/\n+/).filter(p => p.trim().length > 20);
-  const translatedChars = cleanPartial.length;
-  const totalChars = fullContent.length;
-  const ratio = Math.min(translatedChars / totalChars, 0.95);
-
-  // 从断点后的段落开始翻译
+  const ratio = Math.min(cleanPartial.length / fullContent.length, 0.95);
   const startIdx = Math.floor(originalParagraphs.length * ratio);
   const remaining = originalParagraphs.slice(startIdx).join('\n\n');
-
   if (!remaining.trim()) return partialTranslation;
 
-  const prompt = `请将以下英文文章片段翻译成中文。只输出翻译结果，不要任何解释、标题、前缀。
-
-要求：
-- 忠实原文，完整翻译所有段落，不要遗漏
-- 保留段落结构，段落之间用两个换行符(\\n\\n)分隔
-- 小标题保留并加粗：**小标题**
-- 不要重复以下已翻译的内容，只翻译剩余部分
-
-原文剩余部分:
-${remaining.slice(0, 6000)}`;
-
-  const continuation = await callDeepSeek(prompt);
-  if (!continuation.trim()) return partialTranslation;
-
-  return cleanPartial + '\n\n' + continuation.trim();
-}
-
-function calculateQualityScore(
-  scores: any,
-  tier: string,
-  multiSourceCount: number
-): number {
-  const tierWeights: Record<string, number> = { T1: 1.0, 'T1.5': 0.7, T2: 0.4 };
-  const avg = (scores.relevance + scores.importance + scores.novelty + scores.readability + scores.actionability) / 5;
-  const tierWeight = tierWeights[tier] || 0.4;
-  const multiBonus = Math.min(multiSourceCount, 3) * 5;
-  return Math.round(avg * tierWeight + multiBonus);
+  const prompt = `请将以下英文文章片段完整翻译成中文，只输出译文。保留段落结构，小标题加粗，不要重复已翻译内容：\n\n${remaining.slice(0, 6000)}`;
+  const continuation = await callDeepSeek(prompt, { maxTokens: 8000, json: false });
+  return continuation.trim() ? `${cleanPartial}\n\n${continuation.trim()}` : partialTranslation;
 }
 
 const VALID_SUBCATEGORIES = ['pig', 'poultry', 'cattle', 'sheep', 'field', 'fruit', 'horticulture', 'general'];
@@ -601,154 +532,153 @@ async function main() {
   console.log('=== SmartStock 数据管线 v2 ===\n');
   const startTime = Date.now();
 
-  // Step 1: 同步信源
+  // Step 1: 同步信源，并为历史文章补齐可追溯证据。
   console.log('[1/5] 同步信源...');
   const config = loadSources();
-  // 公众号等 skipContentScrape 源：只有标题没有正文是设计如此（正文爬不了），
-  // 不参与 Step 3 的"无正文重置"和 Step 3.5 的"相关性再评估"，
-  // 否则在 CI（访问不到本地微信服务）会被误判成"爬取失败"→ 重爬无果 → 误降级
+  const isCI = process.env.GITHUB_ACTIONS === 'true';
+  const sourceHealth: SourceHealth[] = [];
   const skipScrapeSourceIds = new Set<string>(
-    config.sources.filter((s: any) => s.skipContentScrape === true).map((s: any) => s.id)
+    config.sources.filter(isMetadataOnlySource).map((source: any) => source.id),
   );
   for (const source of config.sources) {
     await prisma.source.upsert({
       where: { id: source.id },
       update: {
+        name: source.name, nameZh: source.nameZh, url: source.url, rssUrl: source.rssUrl, tier: source.tier,
         sourceType: source.sourceType || '行业新闻站',
         category: source.defaultCategory || 'aggtech',
         defaultSubcategory: source.defaultSubcategory || 'general',
       },
       create: {
-        id: source.id,
-        name: source.name,
-        nameZh: source.nameZh,
-        url: source.url,
-        rssUrl: source.rssUrl,
-        tier: source.tier,
+        id: source.id, name: source.name, nameZh: source.nameZh, url: source.url, rssUrl: source.rssUrl, tier: source.tier,
         sourceType: source.sourceType || '行业新闻站',
         category: source.defaultCategory || 'aggtech',
         defaultSubcategory: source.defaultSubcategory || 'general',
       },
     });
   }
-  console.log(`  ${config.sources.length} 个信源就绪\n`);
 
-  // Step 2: 采集 URL（RSS + 列表页）
+  const identityItems = await prisma.item.findMany({ select: { id: true, sourceId: true, url: true, titleEn: true } });
+  for (const item of identityItems) {
+    await prisma.$executeRaw`
+      INSERT OR IGNORE INTO "ItemSourceEvidence" ("itemId", "sourceId", "url", "title", "firstSeenAt")
+      VALUES (${item.id}, ${item.sourceId}, ${item.url}, ${item.titleEn}, CURRENT_TIMESTAMP)
+    `;
+  }
+  const evidenceCounts = await prisma.itemSourceEvidence.groupBy({ by: ['itemId'], _count: { sourceId: true } });
+  for (const item of identityItems) {
+    const count = Math.max(1, evidenceCounts.find(entry => entry.itemId === item.id)?._count.sourceId ?? 1);
+    await prisma.item.update({ where: { id: item.id }, data: { multiSourceCount: count } });
+  }
+  console.log(`  ${config.sources.length} 个信源、${identityItems.length} 条证据化文章就绪\n`);
+
+  const recordEvidence = (itemId: string, source: { id: string }, article: { url: string; title: string }) =>
+    recordSourceEvidence(prisma, itemId, source.id, article);
+
+  // Step 2: 采集 URL。精确 URL 和跨源标题匹配最终都写入同一证据表。
   console.log('[2/5] 采集 URL...');
   let totalRaw = 0;
   let totalSaved = 0;
   let totalDedup = 0;
   let totalMultiSource = 0;
-
-  // 跨源去重：预加载近 30 天已入库文章，让新文章能与历史文章比对（不漏跨周多源报道）
   const recentItems = await prisma.item.findMany({
-    where: {
-      isRelevant: true,
-      publishedAt: { gte: new Date(Date.now() - 30 * 24 * 3600 * 1000) },
-    },
+    where: { isRelevant: true, publishedAt: { gte: new Date(Date.now() - 30 * 24 * 3600 * 1000) } },
     select: { id: true, titleEn: true },
   });
-  const seenTitles: SeenTitle[] = recentItems.map(i => ({
-    norm: normalizeTitle(i.titleEn),
-    id: i.id,
-  }));
-  console.log(`  预加载 ${seenTitles.length} 条历史标题用于跨源去重`);
+  const seenTitles: SeenTitle[] = recentItems.map(item => ({ norm: normalizeTitle(item.titleEn), id: item.id }));
 
   for (const source of config.sources) {
+    const health = initialSourceHealth(source.id, source.name);
+    if (!shouldCollectSource(source, isCI)) {
+      health.status = 'skipped';
+      health.error = 'CI 不访问仅本机可用的信源';
+      sourceHealth.push(health);
+      console.log(`  ${source.name}: 跳过本机信源`);
+      continue;
+    }
+
+    const attemptedAt = new Date().toISOString();
+    health.lastAttemptAt = attemptedAt;
     let raw: any[] = [];
-
-    // RSS 采集
-    if (source.rssUrl) {
-      raw = await fetchRss(source);
-    }
-
-    // 列表页爬取
-    if (source.scrapeType === 'listing_page' && source.listUrl && source.scrapeConfig) {
-      const listings = await scrapeListingPage(source.listUrl, source.scrapeConfig);
-      for (const listing of listings) {
-        raw.push({
-          title: listing.title,
-          url: listing.url,
-          publishedAt: listing.publishedAt || null,
-          contentHtml: '',
-        });
+    try {
+      if (source.rssUrl) raw = await fetchRss(source);
+      if (source.scrapeType === 'listing_page' && source.listUrl && source.scrapeConfig) {
+        const listings = await scrapeListingPage(source.listUrl, source.scrapeConfig);
+        raw.push(...listings.map(listing => ({
+          title: listing.title, url: listing.url, publishedAt: listing.publishedAt || null, contentHtml: '',
+        })));
       }
+    } catch (error: any) {
+      health.status = 'error';
+      health.error = error.message.slice(0, 300);
+      sourceHealth.push(health);
+      console.error(`  ${source.name}: 采集失败，保留上次成功时间: ${error.message}`);
+      continue;
     }
 
+    health.itemCount = raw.length;
+    health.status = raw.length > 0 ? 'ok' : 'empty';
+    health.lastSuccessAt = attemptedAt;
+    sourceHealth.push(health);
     totalRaw += raw.length;
     const filtered = relevanceFilter(raw, source);
     let saved = 0;
     let dedup = 0;
     let multiSource = 0;
-    for (const item of filtered) {
-      // 跨源去重：发现相似标题时，给已存在记录 multiSourceCount + 1（而非直接跳过）
-      const dupId = findDuplicateId(item.title, seenTitles);
-      if (dupId) {
-        dedup++;
-        try {
-          await prisma.item.update({
-            where: { id: dupId },
-            data: { multiSourceCount: { increment: 1 } },
-          });
-          multiSource++;
-        } catch { /* 记录可能已被删除，静默跳过 */ }
-        continue;
-      }
+
+    for (const article of filtered) {
       try {
-        // 公众号等"只要标题不要正文"的源：入库时直接标记 scrapedAt，Step 3 跳过全文爬取
-        const skipScrape = (source as any).skipContentScrape === true;
-        const upserted = await prisma.item.upsert({
-          where: { url: item.url },
-          update: {
-            // 补充 RSS snippet（首次采集时可能为空）
-            ...(item.contentHtml ? { contentHtml: item.contentHtml } : {}),
-          },
-          create: {
-            sourceId: source.id,
-            titleEn: item.title,
-            url: item.url,
-            publishedAt: item.publishedAt,
-            contentHtml: item.contentHtml,
-            species: source.defaultCategory || 'aggtech',
-            techTags: '',
-            isRelevant: true,
-            ...(skipScrape ? { scrapedAt: new Date(), scrapeMethod: 'rss' } : {}),
+        const exact = await prisma.item.findUnique({ where: { url: article.url }, select: { id: true, sourceId: true } });
+        const duplicateId = exact?.id ?? findDuplicateId(article.title, seenTitles);
+        if (duplicateId) {
+          dedup++;
+          const evidence = await recordEvidence(duplicateId, source, article);
+          if (evidence.created && evidence.count > 1) multiSource++;
+          if (exact && exact.sourceId === source.id && article.contentHtml) {
+            await prisma.item.update({ where: { id: exact.id }, data: { contentHtml: article.contentHtml } });
+          }
+          continue;
+        }
+
+        const metadataOnly = isMetadataOnlySource(source);
+        const created = await prisma.item.create({
+          data: {
+            sourceId: source.id, titleEn: article.title, url: article.url, publishedAt: article.publishedAt,
+            contentHtml: article.contentHtml, species: source.defaultCategory || 'aggtech', techTags: '', isRelevant: true,
+            ...(metadataOnly ? { scrapedAt: new Date(), scrapeMethod: 'metadata_only', contentFull: null, translationZh: null } : {}),
           },
         });
+        await recordEvidence(created.id, source, article);
+        seenTitles.push({ norm: normalizeTitle(article.title), id: created.id });
         saved++;
-        seenTitles.push({ norm: normalizeTitle(item.title), id: upserted.id });
-      } catch (e: any) {
-        // URL 重复或其他 DB 错误，静默跳过
+      } catch (error: any) {
+        console.error(`    入库失败 ${article.url}: ${error.message}`);
       }
     }
     totalSaved += saved;
     totalDedup += dedup;
     totalMultiSource += multiSource;
-    console.log(`  ${source.name}: ${raw.length} raw → ${filtered.length} filtered → ${saved} saved${dedup > 0 ? ` (${dedup} 重复, ${multiSource} 多源+1)` : ''}`);
-    await prisma.source.update({ where: { id: source.id }, data: { lastFetched: new Date() } });
+    console.log(`  ${source.name}: ${raw.length} raw → ${filtered.length} filtered → ${saved} saved${dedup > 0 ? ` (${dedup} 已见, ${multiSource} 个新独立信源)` : ''}`);
+    await prisma.source.update({ where: { id: source.id }, data: { lastFetched: new Date(attemptedAt) } });
   }
-  console.log(`  总计: ${totalRaw} raw → ${totalSaved} saved (${totalDedup} 重复, ${totalMultiSource} 多源累加)\n`);
+  console.log(`  总计: ${totalRaw} raw → ${totalSaved} saved (${totalDedup} 已见, ${totalMultiSource} 个新独立信源)\n`);
 
   // Step 2.5: 修正错误的 publishedAt（以管线运行时间作为发表时间的文章）
   // 检测条件：已爬取 + publishedAt 与 scrapedAt 相差 < 5 分钟（说明日期是 new Date() fallback）
   const suspiciousItems = await prisma.$queryRaw`
-    SELECT id, titleEn, publishedAt, scrapedAt
+    SELECT id, sourceId, titleEn, publishedAt, scrapedAt
     FROM Item
     WHERE isRelevant = 1
       AND scrapedAt IS NOT NULL
       AND publishedAt IS NOT NULL
       AND ABS(CAST(julianday(publishedAt) - julianday(scrapedAt) AS REAL)) * 86400 < 300
-  ` as { id: string; titleEn: string; publishedAt: Date; scrapedAt: Date }[];
-
-  if (suspiciousItems.length > 0) {
-    console.log(`  修正 ${suspiciousItems.length} 条日期可疑的文章（重置爬取状态）`);
-    for (const item of suspiciousItems) {
-      await prisma.item.update({
-        where: { id: item.id },
-        data: { scrapedAt: null },
-      });
+  ` as { id: string; sourceId: string; titleEn: string; publishedAt: Date; scrapedAt: Date }[];
+  const rescrapable = suspiciousItems.filter(item => !skipScrapeSourceIds.has(item.sourceId));
+  if (rescrapable.length > 0) {
+    console.log(`  修正 ${rescrapable.length} 条日期可疑的普通源文章（重置爬取状态）`);
+    for (const item of rescrapable) {
+      await prisma.item.update({ where: { id: item.id }, data: { scrapedAt: null } });
     }
-    console.log(`  已重置，将在 Step 3 重新爬取\n`);
   }
 
   // Step 3: 全文爬取
@@ -847,136 +777,94 @@ async function main() {
     console.log('  本次无新爬文章，跳过\n');
   }
 
-  // Step 4 前置：清除明显过短的截断翻译（<200字且以省略号结尾），让管线重新生成
-  // 长翻译即使截断也接受，避免无限重试烧 token
+  // 仅普通源需要截断续翻；公众号不允许通过翻译字段重新抓全文。
+  const retranslateIds = new Set<string>();
   const withTranslation = await prisma.item.findMany({
-    where: { isRelevant: true, translationZh: { not: null } },
+    where: {
+      isRelevant: true, translationZh: { not: null },
+      ...(skipScrapeSourceIds.size ? { sourceId: { notIn: [...skipScrapeSourceIds] } } : {}),
+    },
     select: { id: true, translationZh: true },
   });
-  let clearedTruncated = 0;
   for (const item of withTranslation) {
-    const t = item.translationZh || '';
-    if ((t.endsWith('......') || t.endsWith('……')) && t.length < 200) {
-      await prisma.item.update({
-        where: { id: item.id },
-        data: { translationZh: null },
-      });
-      clearedTruncated++;
-    }
-  }
-  if (clearedTruncated > 0) {
-    console.log(`  清除 ${clearedTruncated} 条过短的截断翻译，将重新生成\n`);
+    const translation = item.translationZh || '';
+    if ((translation.endsWith('......') || translation.endsWith('……')) && translation.length < 200) retranslateIds.add(item.id);
   }
 
-  // Step 4: AI 处理（统一提示词，循环处理所有待处理 item）
   console.log('[4/5] AI 处理（统一分析）...');
-  const pending = await prisma.item.findMany({
-    where: { OR: [{ aiScores: null }, { category: null }, { translationZh: null }], isRelevant: true },
-    include: { source: true },
-  });
-  console.log(`  待处理: ${pending.length} 条`);
+  const relevantItems = await prisma.item.findMany({ where: { isRelevant: true }, include: { source: true } });
+  const pending = relevantItems.filter(item => needsAiAnalysis(item) || retranslateIds.has(item.id));
+  console.log(`  待处理: ${pending.length} 条（中文无全文翻译不再视为待处理）`);
 
-  // 🛡️ 内容完整性守卫：没有正文（contentFull）且 RSS 摘要太短的跳过 AI
-  // 避免只有标题的条目（如产品列表页）浪费 token 且产出低质量评分
   const MIN_CONTENT_LEN = 100;
   const needsRescrape = pending.filter(item => {
-    const c = item.contentFull || item.contentHtml || '';
-    return c.length < MIN_CONTENT_LEN;
+    if (skipScrapeSourceIds.has(item.sourceId)) return false;
+    return (item.contentFull || item.contentHtml || '').length < MIN_CONTENT_LEN;
   });
-  // 标记为需补爬，等下次管线 Step 3 处理
   for (const item of needsRescrape) {
     await prisma.item.update({
       where: { id: item.id },
       data: {
         techTags: item.techTags ? `${item.techTags},needs_full_scrape` : 'needs_full_scrape',
-        // 重置爬取状态，让 Step 3 可以重新爬
         ...(item.scrapedAt ? { scrapedAt: null, scrapeMethod: null } : {}),
       },
     });
   }
-  const validForAI = pending.filter(item => {
-    const c = item.contentFull || item.contentHtml || '';
-    return c.length >= MIN_CONTENT_LEN;
-  });
-  if (needsRescrape.length > 0) {
-    console.log(`  ⏭ 内容不足跳过 AI（标记 needs_full_scrape 待补爬）: ${needsRescrape.length} 条`);
-  }
-  console.log(`  → 实际进入 AI 处理: ${validForAI.length} 条\n`);
+  const validForAI = pending.filter(item => skipScrapeSourceIds.has(item.sourceId) || (item.contentFull || item.contentHtml || '').length >= MIN_CONTENT_LEN);
+  console.log(`  → 实际进入 AI: ${validForAI.length} 条；等待普通源正文: ${needsRescrape.length} 条\n`);
 
   let processed = 0;
   let rejected = 0;
   for (const item of validForAI) {
     try {
-      // 公众号等无正文源：contentFull/contentHtml 都为空时，用标题兜底参与 AI 筛选与摘要
-      const contentForAI = item.contentFull || item.contentHtml || item.titleEn;
-
-      // Stage 1: 语义筛选（轻量 AI 调用，判断是否与智慧畜牧相关）
+      const metadataOnly = skipScrapeSourceIds.has(item.sourceId);
+      // 元数据源明确忽略数据库里的历史全文，不让旧数据改变新策略。
+      const contentForAI = metadataOnly ? item.contentHtml || item.titleEn : item.contentFull || item.contentHtml || item.titleEn;
       const shouldInclude = await screeningEvaluate(item.titleEn, contentForAI);
       if (!shouldInclude) {
-        await prisma.item.update({
-          where: { id: item.id },
-          data: { isRelevant: false, techTags: 'ai_rejected' },
-        });
+        await prisma.item.update({ where: { id: item.id }, data: { isRelevant: false, techTags: 'ai_rejected' } });
         rejected++;
         console.log(`  ✗ [AI_REJECTED] ${item.titleEn.slice(0, 40)}`);
         continue;
       }
 
-      // Stage 2: 完整分析（现有逻辑）
-      const result = await analyzeItem(item.titleEn, contentForAI);
-
-      // 检测翻译是否被截断，循环续翻直到翻完或达到上限
-      let translation = result.translationZh || '';
+      const result = await analyzeItem(item.titleEn, contentForAI, metadataOnly);
+      let translation = metadataOnly ? '' : result.translationZh || '';
       const isContentChinese = hasChinese(contentForAI || item.titleEn);
-      if (!isContentChinese) {
+      if (!metadataOnly && !isContentChinese) {
         let continuationAttempts = 0;
-        const MAX_CONTINUATIONS = 3;
-        while (contentForAI && translation && (translation.endsWith('……') || translation.endsWith('......')) && continuationAttempts < MAX_CONTINUATIONS) {
+        while (translation && (translation.endsWith('……') || translation.endsWith('......')) && continuationAttempts < 3) {
           continuationAttempts++;
-          console.log(`    ⚠ 翻译截断（第 ${continuationAttempts} 次续翻）...`);
           try {
             translation = await continueTranslation(item.titleEn, contentForAI, translation);
-            console.log(`    ✓ 续翻完成 (${translation.length} 字)`);
-          } catch (e: any) {
-            console.error(`    ✗ 续翻失败: ${e.message}，使用原截断翻译`);
+          } catch (error: any) {
+            console.error(`    ✗ 续翻失败: ${error.message}，保留已生成内容`);
             break;
           }
         }
       }
 
-      // 中文内容未要求 AI 翻译标题，直接用原标题
       const titleZh = result.titleZh || (isContentChinese ? item.titleEn : '');
-
       const scores = {
-        relevance: result.relevance,
-        importance: result.importance,
-        novelty: result.novelty,
-        readability: result.readability,
-        actionability: result.actionability,
+        relevance: result.relevance, importance: result.importance, novelty: result.novelty,
+        readability: result.readability, actionability: result.actionability,
       };
       const qualityScore = calculateQualityScore(scores, item.source.tier, item.multiSourceCount);
       const { category, subcategory } = classifyItem(item, item.source, result.subcategory);
-      const species = subcategory || item.species;
-
       await prisma.item.update({
         where: { id: item.id },
         data: {
-          aiScores: JSON.stringify(scores),
-          titleZh,
-          summaryZh: result.summaryZh,
-          translationZh: translation,
-          featuredReason: result.featuredReason,
-          qualityScore,
-          isHot: qualityScore >= 75 || item.multiSourceCount >= 3,
-          category,
-          subcategory,
-          species,
+          aiScores: JSON.stringify(scores), titleZh, summaryZh: result.summaryZh,
+          translationZh: metadataOnly ? null : translation || null,
+          featuredReason: result.featuredReason, qualityScore,
+          isHot: isHot(qualityScore, item.multiSourceCount, item.publishedAt),
+          category, subcategory, species: subcategory || item.species,
         },
       });
       processed++;
-      console.log(`  ✓ [${qualityScore}] ${result.titleZh || item.titleEn.slice(0, 40)}`);
-    } catch (e: any) {
-      console.error(`  ✗ ${item.titleEn.slice(0, 40)}: ${e.message}`);
+      console.log(`  ✓ [${qualityScore}] ${titleZh || item.titleEn.slice(0, 40)}`);
+    } catch (error: any) {
+      console.error(`  ✗ ${item.titleEn.slice(0, 40)}: ${error.message}`);
     }
   }
   console.log(`  处理完成: ${processed} 篇通过, ${rejected} 篇被 AI 拒稿\n`);
@@ -1006,171 +894,20 @@ async function main() {
   }
   if (fixedCount > 0) console.log(`  修复 ${fixedCount} 条 item 的 species 字段`);
 
-  // Step 5: 导出 JSON
-  console.log('[5/5] 导出静态 JSON...');
-  const outDir = join(process.cwd(), 'public', 'data');
-  mkdirSync(outDir, { recursive: true });
-
-  const allItems = await prisma.item.findMany({
-    where: { isRelevant: true },
-    include: { source: true },
-    orderBy: { publishedAt: 'desc' },
-  });
-
-  // 列表格式（不含全文，保持轻量）
-  const formatListItem = (item: any) => ({
-    id: item.id,
-    titleEn: item.titleEn,
-    titleZh: item.titleZh || '',
-    summaryZh: item.summaryZh || '',
-    featuredReason: item.featuredReason || '',
-    url: item.url,
-    source: { name: item.source.name, nameZh: item.source.nameZh, tier: item.source.tier, sourceType: item.source.sourceType },
-    sourceId: item.sourceId,
-    species: item.species,
-    category: item.category || 'aggtech',
-    subcategory: item.subcategory || 'general',
-    techTags: item.techTags || '',
-    qualityScore: item.qualityScore || 0,
-    multiSourceCount: item.multiSourceCount || 1,
-    isFeatured: false, // 占位：合并后在下方按"阈值 + tier 内百分位"统一重算（与 export-static.ts 一致）
-    isHot: item.isHot,
-    publishedAt: item.publishedAt ? item.publishedAt.toISOString() : '',
-  });
-
-  // 详情格式（含全文、图片等）
-  // contentHtml 在导出前净化：移除危险标签/属性/协议，防止存储型 XSS
-  const sanitizeHtml = (html: string): string =>
-    html
-      .replace(/<script[\s\S]*?<\/script>/gi, '')
-      .replace(/<style[\s\S]*?<\/style>/gi, '')
-      .replace(/<iframe[\s\S]*?<\/iframe>/gi, '')
-      .replace(/<embed[\s\S]*?<\/embed>/gi, '')
-      .replace(/<object[\s\S]*?<\/object>/gi, '')
-      .replace(/<svg[\s\S]*?on\w+\s*=[\s\S]*?>/gi, '')
-      .replace(/\son\w+\s*=\s*["'][^"']*["']/gi, '')
-      .replace(/\son\w+\s*=\s*\S+/gi, '')
-      .replace(/javascript\s*:/gi, '')
-      .replace(/data:\s*text\/html/gi, '')
-      .replace(/<form[\s\S]*?<\/form>/gi, '');
-
-  const formatDetailItem = (item: any) => ({
-    ...formatListItem(item),
-    contentFull: item.contentFull || '',
-    translationZh: item.translationZh || '',
-    images: item.images ? (() => { try { return JSON.parse(item.images); } catch { return []; } })() : [],
-    author: item.author || '',
-    contentHtml: item.contentHtml ? sanitizeHtml(item.contentHtml) : '',
-    scrapeMethod: item.scrapeMethod || 'rss',
-  });
-
-  const freshFormatted = allItems.map(formatListItem);
-
-  // 增量合并：读取旧 items.json，新数据按 ID 覆盖，旧数据保留
-  // 注意：旧数据中未出现在 DB 查询结果中的 ID 不再保留
-  const existingPath = join(outDir, 'items.json');
-  let existingFormatted: any[] = [];
-  if (existsSync(existingPath)) {
-    try { existingFormatted = JSON.parse(readFileSync(existingPath, 'utf-8')); } catch {}
-  }
-  const freshIds = new Set(freshFormatted.map((i: any) => i.id));
-  const existingMap = new Map(existingFormatted.filter((i: any) => freshIds.has(i.id)).map((i: any) => [i.id, i]));
-  for (const item of freshFormatted) existingMap.set(item.id, item);
-  const formatted = Array.from(existingMap.values())
-    .sort((a: any, b: any) => (b.publishedAt || '').localeCompare(a.publishedAt || ''));
-  const preserved = formatted.length - freshFormatted.length;
-
-  // 精选重算（与 export-static.ts 同一规则：质量分阈值 + tier 内百分位，双条件同时满足）
-  // 阈值：T1>=75 / T1.5>=65 / T2>=80；百分位见 calculator.ts TIER_PERCENTILE
-  const FEATURED_THRESHOLDS: Record<string, number> = { T1: 75, 'T1.5': 65, T2: 80 };
-  const featuredIds = new Set<string>();
-  const byTier = new Map<string, any[]>();
-  for (const item of formatted) {
-    const tier = item.source?.tier || 'T2';
-    if (!byTier.has(tier)) byTier.set(tier, []);
-    byTier.get(tier)!.push(item);
-  }
-  for (const [tier, group] of byTier) {
-    const threshold = FEATURED_THRESHOLDS[tier] ?? 80;
-    const percentile = TIER_PERCENTILE[tier] ?? 0.15;
-    const sorted = [...group].sort((a, b) => (b.qualityScore || 0) - (a.qualityScore || 0));
-    const quota = Math.max(1, Math.floor(sorted.length * percentile));
-    let picked = 0;
-    for (const item of sorted) {
-      if (picked >= quota) break;
-      if ((item.qualityScore || 0) < threshold) break;
-      featuredIds.add(item.id);
-      picked++;
-    }
-  }
-  for (const item of formatted) item.isFeatured = featuredIds.has(item.id);
-
-  // 列表 JSON
-  writeFileSync(join(outDir, 'items.json'), JSON.stringify(formatted, null, 2));
-  console.log(`  items.json: ${formatted.length} 条 (${freshFormatted.length} new + ${preserved} preserved)`);
-
-  // Item IDs 列表（供 generateStaticParams 使用）
-  const itemIds = formatted.map((item: any) => item.id);
-  writeFileSync(join(outDir, 'item-ids.json'), JSON.stringify(itemIds));
-
-  // 详情 JSON（每条一个文件）
-  const detailDir = join(outDir, 'items');
-  mkdirSync(detailDir, { recursive: true });
-
-  // 清理孤立 detail 文件（不在合并后导出列表中的旧文件）
-  const validIds = new Set(formatted.map((item: any) => item.id));
-  const existingDetailFiles = readdirSync(detailDir);
-  let cleanedFiles = 0;
-  for (const file of existingDetailFiles) {
-    if (file.endsWith('.json')) {
-      const id = file.replace('.json', '');
-      if (!validIds.has(id)) {
-        unlinkSync(join(detailDir, file));
-        cleanedFiles++;
-      }
-    }
-  }
-  if (cleanedFiles > 0) console.log(`  清理 ${cleanedFiles} 个孤立 detail 文件`);
-  for (const item of allItems) {
-    const detail = formatDetailItem(item);
-    detail.isFeatured = featuredIds.has(item.id); // 与列表页重算结果保持一致
-    writeFileSync(join(detailDir, `${item.id}.json`), JSON.stringify(detail, null, 2));
-  }
-  console.log(`  items/*.json: ${allItems.length} 个详情文件`);
-
-  // 热点
-  const hot = formatted.filter((i) => i.isHot).sort((a, b) => b.qualityScore - a.qualityScore).slice(0, 5);
-  writeFileSync(join(outDir, 'hot-items.json'), JSON.stringify(hot, null, 2));
-
-  // 统计
-  const stats = {
-    sources: config.sources.length,
-    items: formatted.length,
-    featured: formatted.filter((i) => i.isFeatured).length,
-    lastUpdated: new Date().toISOString(),
-  };
-  writeFileSync(join(outDir, 'stats.json'), JSON.stringify(stats, null, 2));
-
-  // 按物种（含种植业 + 综合）
-  for (const sp of ['pig', 'poultry', 'cattle', 'sheep', 'field', 'fruit', 'horticulture', 'general']) {
-    const spItems = sp === 'general'
-      ? formatted.filter((i) => i.subcategory === 'general')
-      : formatted.filter((i) => i.subcategory === sp || i.species.includes(sp));
-    writeFileSync(join(outDir, `items-${sp}.json`), JSON.stringify(spItems, null, 2));
-    const spHot = spItems.filter((i) => i.isHot).slice(0, 5);
-    writeFileSync(join(outDir, `hot-items-${sp}.json`), JSON.stringify(spHot, null, 2));
-  }
-
+  // Step 5: 网页、RSS、JSON API 共用唯一导出口径。
+  console.log('[5/5] 导出静态数据、RSS 与信源健康状态...');
+  const stats = await exportStaticData(prisma, { health: sourceHealth });
   const elapsed = ((Date.now() - startTime) / 1000).toFixed(0);
-  console.log(`  stats.json: ${stats.items} items, ${stats.featured} featured`);
+  console.log(`  stats.json: ${stats.items} items, ${stats.featured} featured, ${stats.hot} hot`);
   console.log(`\n=== 管线完成 (${elapsed}s) ===`);
 }
 
 main()
-  .catch(console.error)
+  .catch(error => {
+    console.error(error);
+    process.exitCode = 1;
+  })
   .finally(async () => {
     await closeBrowser().catch(() => {});
-    prisma.$disconnect().catch(() => {});
-    // 防止 prisma disconnect 卡住导致进程不退出
-    setTimeout(() => process.exit(0), 5000);
+    await prisma.$disconnect().catch(() => {});
   });

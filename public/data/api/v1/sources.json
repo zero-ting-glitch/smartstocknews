@@ -1,0 +1,301 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "precisionag",
+      "name": "PrecisionAg",
+      "nameZh": "精准农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站",
+      "category": "aggtech"
+    },
+    {
+      "id": "futurefarming",
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站",
+      "category": "aggtech"
+    },
+    {
+      "id": "greenhousegrower",
+      "name": "Greenhouse Grower",
+      "nameZh": "温室种植者",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站",
+      "category": "crop"
+    },
+    {
+      "id": "freshplaza",
+      "name": "Fresh Plaza",
+      "nameZh": "新鲜广场",
+      "tier": "T2",
+      "sourceType": "行业新闻站",
+      "category": "crop"
+    },
+    {
+      "id": "agfundernews",
+      "name": "AgFunderNews",
+      "nameZh": "农业科技投",
+      "tier": "T1",
+      "sourceType": "行业新闻站",
+      "category": "aggtech"
+    },
+    {
+      "id": "agrinet",
+      "name": "中国农业农村信息网-智慧农业",
+      "nameZh": "中国农业农村信息网",
+      "tier": "T1",
+      "sourceType": "政府/协会/政策公告",
+      "category": "aggtech"
+    },
+    {
+      "id": "agrinet_xxh",
+      "name": "中国农业农村信息网-信息化",
+      "nameZh": "中国农业农村信息网",
+      "tier": "T1",
+      "sourceType": "政府/协会/政策公告",
+      "category": "aggtech"
+    },
+    {
+      "id": "gati",
+      "name": "Global Ag Tech Initiative",
+      "nameZh": "全球农业技术倡议",
+      "tier": "T1",
+      "sourceType": "行业新闻站",
+      "category": "aggtech"
+    },
+    {
+      "id": "agripulse",
+      "name": "Agri-Pulse",
+      "nameZh": "农业脉搏",
+      "tier": "T1",
+      "sourceType": "行业新闻站",
+      "category": "aggtech"
+    },
+    {
+      "id": "nationalhogfarmer",
+      "name": "National Hog Farmer",
+      "nameZh": "美国养猪人",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站",
+      "category": "livestock"
+    },
+    {
+      "id": "porkorg",
+      "name": "Pork.org",
+      "nameZh": "美国猪肉协会",
+      "tier": "T1",
+      "sourceType": "行业新闻站",
+      "category": "livestock"
+    },
+    {
+      "id": "beefmagazine",
+      "name": "Beef Magazine",
+      "nameZh": "肉牛杂志",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站",
+      "category": "livestock"
+    },
+    {
+      "id": "poultrytimes",
+      "name": "Poultry Times",
+      "nameZh": "禽业时报",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站",
+      "category": "livestock"
+    },
+    {
+      "id": "meatpoultry",
+      "name": "MEAT+POULTRY",
+      "nameZh": "肉禽加工",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站",
+      "category": "livestock"
+    },
+    {
+      "id": "feedstuffs",
+      "name": "Feedstuffs",
+      "nameZh": "饲料新闻",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站",
+      "category": "livestock"
+    },
+    {
+      "id": "thepigsite",
+      "name": "The Pig Site",
+      "nameZh": "猪业网",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站",
+      "category": "livestock"
+    },
+    {
+      "id": "thecattlesite",
+      "name": "The Cattle Site",
+      "nameZh": "牛业网",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站",
+      "category": "livestock"
+    },
+    {
+      "id": "thepoultrysite",
+      "name": "The Poultry Site",
+      "nameZh": "禽业网",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站",
+      "category": "livestock"
+    },
+    {
+      "id": "pigprogress",
+      "name": "Pig Progress",
+      "nameZh": "猪业进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站",
+      "category": "livestock"
+    },
+    {
+      "id": "poultryworld",
+      "name": "Poultry World",
+      "nameZh": "禽业世界",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站",
+      "category": "livestock"
+    },
+    {
+      "id": "nedap",
+      "name": "Nedap Livestock Management",
+      "nameZh": "Nedap 畜牧管理",
+      "tier": "T1",
+      "sourceType": "厂商官网",
+      "category": "livestock"
+    },
+    {
+      "id": "lely",
+      "name": "Lely",
+      "nameZh": "Lely 自动化乳业",
+      "tier": "T1",
+      "sourceType": "厂商官网",
+      "category": "livestock"
+    },
+    {
+      "id": "delaval",
+      "name": "DeLaval",
+      "nameZh": "DeLaval 利拉伐",
+      "tier": "T1",
+      "sourceType": "厂商官网",
+      "category": "livestock"
+    },
+    {
+      "id": "caaa",
+      "name": "中国畜牧业协会",
+      "nameZh": "中国畜牧业协会",
+      "tier": "T1",
+      "sourceType": "政府/协会/政策公告",
+      "category": "livestock"
+    },
+    {
+      "id": "zkzhimu",
+      "name": "中科智牧",
+      "nameZh": "中科智牧",
+      "tier": "T1.5",
+      "sourceType": "厂商官网",
+      "category": "livestock"
+    },
+    {
+      "id": "jxct",
+      "name": "精讯畅通",
+      "nameZh": "精讯畅通",
+      "tier": "T1.5",
+      "sourceType": "厂商官网",
+      "category": "livestock"
+    },
+    {
+      "id": "agrivi",
+      "name": "AGRIVI",
+      "nameZh": "AGRIVI 农业管理",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站",
+      "category": "aggtech"
+    },
+    {
+      "id": "agritechnz",
+      "name": "AgriTech New Zealand",
+      "nameZh": "新西兰农业科技",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站",
+      "category": "aggtech"
+    },
+    {
+      "id": "agriland",
+      "name": "Agriland",
+      "nameZh": "爱尔兰农业新闻",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站",
+      "category": "livestock"
+    },
+    {
+      "id": "farmprogress",
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站",
+      "category": "aggtech"
+    },
+    {
+      "id": "verticalfarmdaily",
+      "name": "Vertical Farm Daily",
+      "nameZh": "垂直农场日报",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站",
+      "category": "crop"
+    },
+    {
+      "id": "hortidaily",
+      "name": "HortiDaily",
+      "nameZh": "园艺日报",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站",
+      "category": "crop"
+    },
+    {
+      "id": "wx_lvshui",
+      "name": "绿水智慧农业",
+      "nameZh": "绿水智慧农业",
+      "tier": "T1",
+      "sourceType": "微信公众号",
+      "category": "aggtech"
+    },
+    {
+      "id": "wx_dji",
+      "name": "DJI大疆农业",
+      "nameZh": "DJI大疆农业",
+      "tier": "T1",
+      "sourceType": "微信公众号",
+      "category": "aggtech"
+    },
+    {
+      "id": "wx_zhonghuanyida",
+      "name": "中环易达",
+      "nameZh": "中环易达",
+      "tier": "T1",
+      "sourceType": "微信公众号",
+      "category": "crop"
+    },
+    {
+      "id": "wx_digits_agri",
+      "name": "数字农业 Insights",
+      "nameZh": "数字农业 Insights",
+      "tier": "T1.5",
+      "sourceType": "微信公众号",
+      "category": "livestock"
+    },
+    {
+      "id": "wx_shuichan",
+      "name": "智慧水产",
+      "nameZh": "智慧水产",
+      "tier": "T1.5",
+      "sourceType": "微信公众号",
+      "category": "livestock"
+    }
+  ]
+}

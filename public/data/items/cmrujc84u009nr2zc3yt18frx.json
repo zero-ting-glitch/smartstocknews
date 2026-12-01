@@ -16,15 +16,16 @@
   "category": "aggtech",
   "subcategory": "general",
   "techTags": "needs_full_scrape",
-  "qualityScore": 43,
+  "qualityScore": 44,
   "multiSourceCount": 3,
   "isFeatured": false,
-  "isHot": true,
+  "isHot": false,
+  "heatScore": 0,
   "publishedAt": "2026-07-09T12:06:19.000Z",
-  "contentFull": "当前环境异常，完成验证后即可继续访问。 去验证 : ，.Video Mini Program Like，轻点两下取消赞 Wow，轻点两下取消在看",
+  "contentFull": "",
   "translationZh": "",
   "images": [],
   "author": "",
-  "contentHtml": "作者: DJI大疆农业",
-  "scrapeMethod": "rss"
+  "contentHtml": "",
+  "scrapeMethod": "metadata_only"
 }

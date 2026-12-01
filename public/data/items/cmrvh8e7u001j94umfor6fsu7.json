@@ -16,15 +16,16 @@
   "category": "aggtech",
   "subcategory": "general",
   "techTags": "",
-  "qualityScore": 46,
+  "qualityScore": 60,
   "multiSourceCount": 1,
   "isFeatured": false,
   "isHot": false,
+  "heatScore": 0,
   "publishedAt": "2026-05-07T14:20:12.000Z",
   "contentFull": "",
   "translationZh": "",
   "images": [],
   "author": "",
-  "contentHtml": "根据中国卫星导航定位协会统计，在农业领域，我国累计推广应用各类北斗终端设备超过270万台（套），助力智慧农业转",
-  "scrapeMethod": "wechat_api"
+  "contentHtml": "",
+  "scrapeMethod": "metadata_only"
 }

@@ -16,15 +16,16 @@
   "category": "aggtech",
   "subcategory": "general",
   "techTags": "needs_full_scrape,needs_full_scrape",
-  "qualityScore": 40,
+  "qualityScore": 51,
   "multiSourceCount": 3,
   "isFeatured": false,
-  "isHot": true,
+  "isHot": false,
+  "heatScore": 0,
   "publishedAt": "2026-07-19T01:00:00.000Z",
-  "contentFull": "当前环境异常，完成验证后即可继续访问。 去验证 : ，.Video Mini Program Like，轻点两下取消赞 Wow，轻点两下取消在看",
+  "contentFull": "",
   "translationZh": "",
   "images": [],
   "author": "",
-  "contentHtml": "据亿欧网信息，2026年7月17日，上海慧耀信息科技有限公司（简称“慧耀信息”）宣布完成B轮融资，投资方为衢州产城融合基金。此次融资将进一步加速慧耀信息在大宗农产品交易平台领域的布局，推动行业数字化转型。\n慧耀信息成立于2019年4月9日，是一家专注于大宗农产品交易的平台企业。旗下粮巴巴平台作为一站式电商平台，整合了交易、物流、金融及资讯四大模块，致力于打通行业信息流、物流和资金流，为农牧产品交易提供高效、便捷的服务。平台通过数字化手段，优化供应链管理，降低交易成本，提升行业效率。\n此次B轮融资的引入，将助力慧耀信息在技术研发、市场拓展及生态建设方面持续发力。投资方衢州产城融合基金表示，慧耀信息的商业模式与行业发展趋势高度契合，未来将共同推动大宗农产品交易领域的创新与升级。\n\n\n\n\n\n作者: 数字农业 Insights",
-  "scrapeMethod": "rss"
+  "contentHtml": "",
+  "scrapeMethod": "metadata_only"
 }

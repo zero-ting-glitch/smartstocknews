@@ -28,6 +28,7 @@ model Source {
 
   createdAt   DateTime @default(now())
   items       Item[]
+  evidence    ItemSourceEvidence[]
 }
 
 // 新闻条目
@@ -79,5 +80,21 @@ model Item {
   @@index([subcategory])
   @@index([isHot])
   @@index([qualityScore(sort: Desc)])
+  evidence        ItemSourceEvidence[]
+}
+
+// 每个信源对同一事件只投一次票；URL 也不会重复计票。
+model ItemSourceEvidence {
+  itemId     String
+  sourceId   String
+  url        String   @unique
+  title      String
+  firstSeenAt DateTime @default(now())
+
+  item   Item   @relation(fields: [itemId], references: [id], onDelete: Cascade)
+  source Source @relation(fields: [sourceId], references: [id], onDelete: Cascade)
+
+  @@id([itemId, sourceId])
+  @@index([sourceId])
 }
 

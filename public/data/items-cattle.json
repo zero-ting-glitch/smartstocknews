@@ -17,10 +17,11 @@
     "category": "livestock",
     "subcategory": "cattle",
     "techTags": "",
-    "qualityScore": 66,
+    "qualityScore": 92.6,
     "multiSourceCount": 3,
     "isFeatured": true,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-08-20T05:00:00.000Z"
   },
   {
@@ -41,10 +42,11 @@
     "category": "livestock",
     "subcategory": "cattle",
     "techTags": "",
-    "qualityScore": 93,
+    "qualityScore": 95.6,
     "multiSourceCount": 3,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-07-30T08:00:00.000Z"
   },
   {
@@ -65,10 +67,11 @@
     "category": "livestock",
     "subcategory": "cattle",
     "techTags": "",
-    "qualityScore": 13,
+    "qualityScore": 20,
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-06-10T22:24:03.000Z"
   },
   {
@@ -89,10 +92,11 @@
     "category": "livestock",
     "subcategory": "cattle",
     "techTags": "",
-    "qualityScore": 86,
+    "qualityScore": 85,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": ""
   },
   {
@@ -113,10 +117,11 @@
     "category": "livestock",
     "subcategory": "cattle",
     "techTags": "",
-    "qualityScore": 92,
+    "qualityScore": 91,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": ""
   },
   {
@@ -137,10 +142,11 @@
     "category": "livestock",
     "subcategory": "cattle",
     "techTags": "",
-    "qualityScore": 89,
+    "qualityScore": 88,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": ""
   },
   {
@@ -161,10 +167,11 @@
     "category": "livestock",
     "subcategory": "cattle",
     "techTags": "",
-    "qualityScore": 89,
+    "qualityScore": 88,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": ""
   },
   {
@@ -185,10 +192,11 @@
     "category": "livestock",
     "subcategory": "cattle",
     "techTags": "",
-    "qualityScore": 79,
+    "qualityScore": 78,
     "multiSourceCount": 1,
     "isFeatured": false,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": ""
   },
   {
@@ -209,10 +217,11 @@
     "category": "livestock",
     "subcategory": "cattle",
     "techTags": "",
-    "qualityScore": 86,
+    "qualityScore": 85,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": ""
   },
   {
@@ -233,10 +242,11 @@
     "category": "livestock",
     "subcategory": "cattle",
     "techTags": "",
-    "qualityScore": 93,
+    "qualityScore": 91.6,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": ""
   },
   {
@@ -257,10 +267,11 @@
     "category": "livestock",
     "subcategory": "cattle",
     "techTags": "",
-    "qualityScore": 90,
+    "qualityScore": 89,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": ""
   },
   {
@@ -281,10 +292,11 @@
     "category": "livestock",
     "subcategory": "cattle",
     "techTags": "",
-    "qualityScore": 74,
+    "qualityScore": 73,
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
+    "heatScore": 0,
     "publishedAt": ""
   }
 ]

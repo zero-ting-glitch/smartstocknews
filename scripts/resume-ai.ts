@@ -11,15 +11,16 @@
 
 import 'dotenv/config';
 import { PrismaClient } from '@prisma/client';
+import { calculateQualityScore, isHot } from '../src/lib/processor/calculator';
+import { callDeepSeek as requestDeepSeek } from '../src/lib/ai/deepseek';
+import { exportStaticData } from '../src/lib/export-static';
 
 const prisma = new PrismaClient();
 const BATCH_SIZE = 10; // 并发处理数
 const API_DELAY = 500; // 请求间隔 ms
 
 // ========== API 配置 ==========
-const API_KEY = process.env.DEEPSEEK_API_KEY;
-const API_BASE = process.env.DEEPSEEK_BASE_URL || 'https://api.deepseek.com';
-if (!API_KEY) throw new Error('DEEPSEEK_API_KEY 未设置！请检查 .env 文件');
+if (!process.env.DEEPSEEK_API_KEY) throw new Error('DEEPSEEK_API_KEY 未设置！请检查 .env 文件');
 
 // ========== 智慧农业预筛关键词（与 run-pipeline.ts 保持一致） ==========
 const TECH_KEYWORDS = [
@@ -128,25 +129,7 @@ function preFilter(title: string, content?: string): boolean {
 // ========== AI 调用 ==========
 
 async function callDeepSeek(prompt: string, maxTokens = 16000): Promise<string> {
-  const res = await fetch(`${API_BASE}/chat/completions`, {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      Authorization: `Bearer ${API_KEY}`,
-    },
-    body: JSON.stringify({
-      model: 'deepseek-chat',
-      messages: [{ role: 'user', content: prompt }],
-      temperature: 0.3,
-      max_tokens: maxTokens,
-    }),
-  });
-  if (!res.ok) {
-    const text = await res.text();
-    throw new Error(`API ${res.status}: ${text.slice(0, 200)}`);
-  }
-  const data = await res.json() as any;
-  return data.choices?.[0]?.message?.content || '';
+  return requestDeepSeek(prompt, { maxTokens, temperature: 0.3 });
 }
 
 function cleanJson(raw: string): string {
@@ -300,109 +283,9 @@ function classifyItem(item: any, source: any, aiSubcategory?: string) {
   return { category: 'aggtech', subcategory: 'general' };
 }
 
-function calculateQualityScore(scores: any, tier: string, multiSourceCount: number): number {
-  const tierWeights: Record<string, number> = { T1: 1.0, 'T1.5': 0.7, T2: 0.4 };
-  const avg = (scores.relevance + scores.importance + scores.novelty + scores.readability + scores.actionability) / 5;
-  const tierWeight = tierWeights[tier] || 0.4;
-  const multiBonus = Math.min(multiSourceCount, 3) * 5;
-  return Math.round(avg * tierWeight + multiBonus);
-}
-
-// ========== 导出 ==========
-
+// 旧恢复脚本也使用唯一出口，禁止重新引入另一套精选/热点规则。
 async function exportData() {
-  const { writeFileSync, mkdirSync, readFileSync, existsSync, readdirSync, unlinkSync } = await import('fs');
-  const { join } = await import('path');
-
-  const outDir = join(process.cwd(), 'public', 'data');
-  mkdirSync(outDir, { recursive: true });
-
-  const allItems = await prisma.item.findMany({
-    where: { isRelevant: true },
-    include: { source: true },
-    orderBy: { publishedAt: 'desc' },
-  });
-
-  const formatItem = (item: any, detail = false) => ({
-    id: item.id,
-    titleEn: item.titleEn,
-    titleZh: item.titleZh || '',
-    url: item.url,
-    summaryZh: item.summaryZh || '',
-    featuredReason: item.featuredReason || '',
-    source: { name: item.source?.name || '', nameZh: item.source?.nameZh || '', tier: item.source?.tier || 'T2' },
-    species: item.species || 'general',
-    category: item.category || 'aggtech',
-    subcategory: item.subcategory || 'general',
-    techTags: item.techTags || '',
-    qualityScore: item.qualityScore || 0,
-    isFeatured: (() => {
-      const tier = item.source?.tier || 'T2';
-      const qs = item.qualityScore || 0;
-      if (tier === 'T1') return qs >= 60;
-      if (tier === 'T1.5') return qs >= 70;
-      return qs >= 80;
-    })(),
-    isHot: item.isHot || false,
-    publishedAt: item.publishedAt ? item.publishedAt.toISOString() : '',
-    ...(detail ? {
-      contentFull: item.contentFull || '',
-      translationZh: item.translationZh || '',
-      images: item.images ? (() => { try { return JSON.parse(item.images); } catch { return []; } })() : [],
-      author: item.author || '',
-      contentHtml: item.contentHtml?.replace?.(/<script[\s\S]*?<\/script>/gi, '')?.replace(/\son\w+\s*=\s*["'][^"']*["']/gi, '') || '',
-      scrapeMethod: item.scrapeMethod || 'rss',
-    } : {}),
-  });
-
-  const formatted = allItems.map(i => formatItem(i, false));
-
-  // items.json
-  writeFileSync(join(outDir, 'items.json'), JSON.stringify(formatted, null, 2));
-
-  // item-ids.json
-  writeFileSync(join(outDir, 'item-ids.json'), JSON.stringify(formatted.map(i => i.id)));
-
-  // detail files
-  const detailDir = join(outDir, 'items');
-  mkdirSync(detailDir, { recursive: true });
-  // 清理孤立文件
-  const validIds = new Set(formatted.map(i => i.id));
-  const existingFiles = readdirSync(detailDir).filter(f => f.endsWith('.json'));
-  for (const file of existingFiles) {
-    const id = file.replace('.json', '');
-    if (!validIds.has(id)) unlinkSync(join(detailDir, file));
-  }
-  // 写新文件
-  for (const item of allItems) {
-    writeFileSync(join(detailDir, `${item.id}.json`), JSON.stringify(formatItem(item, true), null, 2));
-  }
-
-  // hot-items
-  const hot = formatted.filter(i => i.isHot).sort((a, b) => b.qualityScore - a.qualityScore).slice(0, 5);
-  writeFileSync(join(outDir, 'hot-items.json'), JSON.stringify(hot, null, 2));
-
-  // 按分类
-  const categories = ['pig', 'poultry', 'cattle', 'sheep', 'field', 'fruit', 'horticulture', 'general'];
-  for (const sp of categories) {
-    const spItems = sp === 'general'
-      ? formatted.filter(i => i.subcategory === 'general')
-      : formatted.filter(i => i.subcategory === sp || i.species?.includes(sp));
-    writeFileSync(join(outDir, `items-${sp}.json`), JSON.stringify(spItems, null, 2));
-    writeFileSync(join(outDir, `hot-items-${sp}.json`), JSON.stringify(spItems.filter(i => i.isHot).slice(0, 5), null, 2));
-  }
-
-  // stats
-  const sourceCount = new Set(formatted.map((i: any) => i.source?.name)).size;
-  writeFileSync(join(outDir, 'stats.json'), JSON.stringify({
-    sources: sourceCount,
-    items: formatted.length,
-    featured: formatted.filter(i => i.isFeatured).length,
-    hot: hot.length,
-    lastUpdated: new Date().toISOString(),
-  }, null, 2));
-
-  console.log(`\n📤 导出完成: ${formatted.length} 条 (featured: ${formatted.filter(i => i.isFeatured).length}, hot: ${hot.length})`);
+  await exportStaticData(prisma);
 }
 
 // ========== 主流程 ==========
@@ -426,10 +309,11 @@ async function main() {
 
   console.log(`📊 待处理 item: ${pending.length} 条`);
 
-  // 🛡️ 内容完整性守卫：contentFull/contentHtml 都不足 100 字的跳过 AI
-  // 避免产品页/只有标题的条目浪费 token，标记待补爬
+  // 普通来源仍需足够正文；公众号只使用标题与摘要，不再补抓全文。
   const MIN_CONTENT = 100;
+  const isMetadataOnly = (item: (typeof pending)[number]) => Boolean(sourceMap[item.sourceId]?.skipContentScrape);
   const needsScrape = pending.filter(item => {
+    if (isMetadataOnly(item)) return false;
     const c = item.contentFull || item.contentHtml || '';
     return c.length < MIN_CONTENT;
   });
@@ -443,6 +327,7 @@ async function main() {
     });
   }
   const aiReady = pending.filter(item => {
+    if (isMetadataOnly(item)) return true;
     const c = item.contentFull || item.contentHtml || '';
     return c.length >= MIN_CONTENT;
   });
@@ -461,7 +346,9 @@ async function main() {
     const batch = aiReady.slice(i, i + BATCH_SIZE);
     const batchResults = await Promise.allSettled(
       batch.map(async (item) => {
-        const contentText = `${item.contentFull || ''} ${item.contentHtml || ''}`.trim();
+        const contentText = isMetadataOnly(item)
+          ? `${item.titleEn} ${item.contentHtml || ''}`.trim()
+          : `${item.contentFull || ''} ${item.contentHtml || ''}`.trim();
 
         // ===== 第二层：关键词预筛 =====
         if (!preFilter(item.titleEn, contentText || item.titleEn)) {
@@ -474,8 +361,10 @@ async function main() {
           return;
         }
 
-        // 组合 AI 用的内容
-        const contentForAI = item.contentFull || item.contentHtml || item.titleEn;
+        // 公众号历史全文即使存在也不再送入模型或翻译流程。
+        const contentForAI = isMetadataOnly(item)
+          ? contentText
+          : item.contentFull || item.contentHtml || item.titleEn;
         const isChineseContent = hasChinese(contentForAI);
 
         // ===== 第三层：AI 语义筛选 =====
@@ -494,8 +383,8 @@ async function main() {
         const result = await analyzeItem(item.titleEn, contentForAI);
 
         // 续翻处理
-        let translation = result.translationZh || '';
-        if (!isChineseContent && item.contentFull && translation && (translation.endsWith('……') || translation.endsWith('......'))) {
+        let translation = isMetadataOnly(item) ? '' : result.translationZh || '';
+        if (!isMetadataOnly(item) && !isChineseContent && item.contentFull && translation && (translation.endsWith('……') || translation.endsWith('......'))) {
           for (let attempt = 1; attempt <= 3; attempt++) {
             try {
               translation = await continueTranslation(item.contentFull, translation);
@@ -522,7 +411,7 @@ async function main() {
             translationZh: translation,
             featuredReason: result.featuredReason,
             qualityScore,
-            isHot: qualityScore >= 75 || item.multiSourceCount >= 3,
+            isHot: isHot(qualityScore, item.multiSourceCount, item.publishedAt),
             category,
             subcategory,
             species,
