@@ -102,9 +102,11 @@
 
 ### 过滤策略（三层）
 
-1. **信源级别**：`sources.json` 各信源配置 `coreKeywords`，标题命中任一关键词即通过
+1. **信源级别**：`sources.json` 各信源配置 `coreKeywords` / `excludeKeywords`，核心词命中且排除词未命中才通过
 2. **管线预筛（Step 3.7）**：技术词 + 农业词双维度交叉匹配，每组至少 1 个，总命中 ≥ 2；包含歧义词处理 + 短词边界匹配；不通过标记 `pre_filter_rejected`
 3. **AI 语义筛选（Step 4 Stage 1）**：轻量 API 判断是否与智慧农业/畜牧语义相关；不通过标记 `ai_rejected`，DB 保留但不导出
+
+初始 core/exclude 过滤、Step 3.5 相关性再评估和 Step 3.7 统一使用共享 `matchKeyword`：含 CJK 的关键词按子串匹配，纯 ASCII 且长度 ≤ 5 的短词使用 `\b` 词边界，其余长词按子串匹配；构造正则前转义关键词。歧义词规则、阈值和词表不变。
 
 ## 5. 数据处理流程
 
@@ -112,17 +114,25 @@
 
 ```
 [1/5]   同步信源    sources.json → SQLite Source 表（upsert）
-[2/5]   采集 URL    RSS 解析 + 列表页爬取 → 发现文章链接 → 关键词过滤 → Item 表（403 时自动回退浏览器）
+[2/5]   采集 URL    RSS 解析 + 列表页爬取 → 发现文章链接 → core/exclude 共享匹配过滤 → Item 表（403 时自动回退浏览器）
 [2.5]   修正日期    检测 publishedAt 与 scrapedAt 相差 < 5 分钟的文章，重置重新爬取
 [3/5]   全文爬取    cheerio 解析每篇文章 → 提取文本/图片/作者/发表日期 → 写入 contentFull/images/author（403 时回退 Playwright）
-[3.5]   重评相关性  仅本轮新爬文章，用完整内容重新判断
-[3.7]   智慧农业预筛 技术+农业双维度关键词匹配，阈值 ≥ 2（歧义词处理 + 短词边界匹配）
+[3.5]   重评相关性  仅本轮新爬文章，用完整内容和 core/exclude 共享匹配器重新判断
+[3.7]   智慧农业预筛 技术+农业双维度共享匹配，阈值 ≥ 2（歧义词处理 + 短词边界匹配）
 [4/5]   AI 处理     Stage 1 语义筛选 → Stage 2 五维评分+中文标题+摘要+全文翻译/语言检测跳过+精选理由+物种分类
 [4.5]   修复 species 将 subcategory 同步到 species 字段
-[5/5]   导出 JSON   增量合并（已标记不相关的自动清除）→ 列表 JSON + 详情 JSON + 热点 JSON + 统计 JSON + 按分类导出
+[5/5]   导出 JSON   仅公开 isRelevant=true 且通过基础展示门禁的文章 → 增量合并 → 列表 JSON + 详情 JSON + 热点 JSON + 统计 JSON + 按分类导出
+                    → 精选另需完整 AI 分析；热点需有效五维分
                     → api/public/ 公开 REST API JSON（统一格式 + 分页 + 版本自检）
                     → rss/ RSS 2.0 XML（主 feed + 各品类子频道）
 ```
+
+### AI 完成判定与两级门禁
+
+- **补跑判定**：`hasCompleteAiAnalysis` / `needsAiAnalysis` 仍按完整分析标准执行。`aiScores` 必须可解析且包含完整五维分，`titleZh`、`summaryZh`、`category`、`subcategory`、`featuredReason` 均须非空；`'{}'`、坏 JSON 或缺任一维度都视为未完成。
+- **基础展示门禁**：在 `isRelevant=true` 候选中，`isExportableItem` 要求 `titleZh`、`summaryZh` 非空；普通源另需至少 100 字的当前可用正文，微信公众号等元数据源豁免正文长度。`aiScores`、`category`、`subcategory`、`featuredReason` 缺失不阻止普通导出。门禁直接检查当前正文，不依赖历史 `needs_full_scrape` 标签。
+- **精选门禁**：只从通过 `hasCompleteAiAnalysis` 的文章中选择精选，再按质量分阈值和 tier 内百分位重算；缺推荐理由可以普通展示，但不能精选。
+- **热点门禁**：`parseAiScores` 必须得到有效五维分，但不要求推荐理由；无有效五维分时 `heatScore=0`、`isHot=false`。
 
 ### AI 评分维度
 
@@ -146,9 +156,9 @@ qualityScore = 五维平均分 × 信源权重 + min(多源数, 3) × 5
 - **含中文** → 跳过全文翻译（`translationZh`），`titleZh` 直接用原标题，保留评分+摘要+精选理由
 - **纯英文** → 全流程（评分 + 全文翻译 + 标题翻译 + 摘要 + 精选理由）
 
-- `isHot`：qualityScore >= 82 或 multiSourceCount >= 2
+- `isHot`：先要求 `parseAiScores` 得到有效五维分；无有效五维分时 `heatScore=0`、`isHot=false`。满足此前提后，热点阈值为 qualityScore >= 82 或 multiSourceCount >= 2；不要求推荐理由
   - 2026-07-21 调整：单源热点门槛 75→82；多源门槛 >=3 降为 >=2（为跨源去重生效后留口子）
-- `isFeatured`：**阈值 + tier 内百分位双条件**（导出阶段统一重算）
+- `isFeatured`：候选文章先通过 `hasCompleteAiAnalysis`，再满足**阈值 + tier 内百分位双条件**（导出阶段统一重算）；缺推荐理由可普通展示但不能精选
   - 阈值：T1 >= 75，T1.5 >= 65，T2 >= 80
   - 百分位：同 tier 内按 qualityScore 排序，T1 取前 40%，T1.5 取前 30%，T2 取前 15%
   - 2026-07-21 调整：旧阈值 T1=60 导致 T1 精选率 95%（精选泛滥），T1.5=70 导致精选率 0%（误杀）。新机制控制整体精选率 20-30%
@@ -263,10 +273,13 @@ English Title
 
 ## 9. 环境变量
 
+主管线、CI 采集和维护脚本默认使用 `deepseek-flash`，可通过 `DEEPSEEK_MODEL` 覆盖；现有 DeepSeek 请求显式设置 `thinking: { type: 'disabled' }`。
+
 ```bash
 DATABASE_URL="file:./dev.db"
 DEEPSEEK_API_KEY=sk-xxx
 DEEPSEEK_BASE_URL=https://api.deepseek.com
+DEEPSEEK_MODEL=deepseek-flash
 ADMIN_TOKEN=xxx
 ```
 

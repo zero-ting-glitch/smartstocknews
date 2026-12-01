@@ -19,7 +19,8 @@ async function callDeepSeek(prompt: string, maxTokens = 16000): Promise<string> 
       Authorization: `Bearer ${process.env.DEEPSEEK_API_KEY}`,
     },
     body: JSON.stringify({
-      model: 'deepseek-chat',
+      model: process.env.DEEPSEEK_MODEL || 'deepseek-flash',
+      thinking: { type: 'disabled' },
       messages: [{ role: 'user', content: prompt }],
       temperature: 0.3,
       max_tokens: maxTokens,

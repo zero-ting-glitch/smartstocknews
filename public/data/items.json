@@ -21,7 +21,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 48.8,
+    "heatScore": 44.6,
     "publishedAt": "2026-11-30T06:00:00.068Z"
   },
   {
@@ -148,31 +148,6 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-11-26T16:00:00.000Z"
-  },
-  {
-    "id": "cmx2zai6w0027ni8k6f8zdecl",
-    "titleEn": "AgriFood Signals: SenseNet lands $43m for wildfire detection, TASTED raises $6.5m, IKEA fights food loss",
-    "titleZh": "",
-    "summaryZh": "",
-    "featuredReason": "",
-    "url": "https://agfundernews.com/agrifood-signals-sensenet-lands-43m-for-wildfire-detection-tasted-raises-6-5m-ikea-fights-food-loss",
-    "source": {
-      "name": "AgFunderNews",
-      "nameZh": "农业科技投",
-      "tier": "T1",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "agfundernews",
-    "species": "aggtech",
-    "category": "aggtech",
-    "subcategory": "general",
-    "techTags": "",
-    "qualityScore": 0,
-    "multiSourceCount": 1,
-    "isFeatured": false,
-    "isHot": false,
-    "heatScore": 0,
-    "publishedAt": "2026-11-26T14:00:34.000Z"
   },
   {
     "id": "cmx2zahld000lni8k6x41c2gh",
@@ -8544,7 +8519,7 @@
     "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
     "qualityScore": 82,
     "multiSourceCount": 3,
-    "isFeatured": true,
+    "isFeatured": false,
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-07-08T11:34:38.000Z"

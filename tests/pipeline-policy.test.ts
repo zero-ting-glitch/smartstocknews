@@ -29,9 +29,11 @@ test('CI 跳过 localhost 和显式 localOnly，公网源不受影响', () => {
 });
 
 test('完整中文 AI 分析没有 translationZh 也不会重新入队', () => {
-  const complete = { aiScores: '{}', titleZh: '中文标题', summaryZh: '摘要', category: 'livestock', subcategory: 'pig', featuredReason: '理由' };
+  const complete = { aiScores: JSON.stringify(fullScores), titleZh: '中文标题', summaryZh: '摘要', category: 'livestock', subcategory: 'pig', featuredReason: '理由' };
   assert.equal(needsAiAnalysis(complete), false);
   assert.equal(needsAiAnalysis({ ...complete, summaryZh: null }), true);
+  assert.equal(needsAiAnalysis({ ...complete, aiScores: '{}' }), true);
+  assert.equal(needsAiAnalysis({ ...complete, aiScores: '{broken' }), true);
 });
 
 test('质量分同标尺且不超过 100，T2 优质内容可以进入精选', () => {

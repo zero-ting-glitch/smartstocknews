@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync, readFileSync, existsSync, readdirSync, unlink
 import { join } from 'path';
 import type { Prisma, PrismaClient } from '@prisma/client';
 import { calculateQualityScore, getHeatScore, isHot, selectFeaturedIds } from './processor/calculator';
-import { isMetadataOnlySource } from './pipeline/content';
+import { hasCompleteAiAnalysis, isExportableItem, isMetadataOnlySource, parseAiScores } from './pipeline/content';
 import { loadSources } from './sources';
 import type { SourceHealth } from './pipeline/source-health';
 
@@ -33,15 +33,6 @@ export interface ExportItem {
   isHot: boolean;
   heatScore: number;
   publishedAt: string;
-}
-
-function parseScores(raw: string | null) {
-  if (!raw) return null;
-  try {
-    const value = JSON.parse(raw);
-    if (['relevance', 'importance', 'novelty', 'readability', 'actionability'].every(key => Number.isFinite(Number(value[key])))) return value;
-  } catch { /* 保留数据库原分数 */ }
-  return null;
 }
 
 function sanitizeHtml(html: string): string {
@@ -87,17 +78,18 @@ export async function exportStaticData(prisma: PrismaClient, options: StaticExpo
   mkdirSync(outDir, { recursive: true });
   const config = loadSources();
   const metadataSourceIds = new Set(config.sources.filter(isMetadataOnlySource).map(source => source.id));
-  const allItems = await prisma.item.findMany({
+  const candidates = await prisma.item.findMany({
     where: { isRelevant: true },
     include: { source: true },
     orderBy: { publishedAt: 'desc' },
   });
+  const allItems = candidates.filter(item => isExportableItem(item, metadataSourceIds.has(item.sourceId)));
 
   const normalized = allItems.map(item => {
-    const scores = parseScores(item.aiScores);
+    const scores = parseAiScores(item.aiScores);
     const qualityScore = scores ? calculateQualityScore(scores, item.source.tier, item.multiSourceCount) : item.qualityScore;
-    const heatScore = getHeatScore(qualityScore, item.multiSourceCount, item.publishedAt, now);
-    const hot = isHot(qualityScore, item.multiSourceCount, item.publishedAt, now);
+    const heatScore = scores ? getHeatScore(qualityScore, item.multiSourceCount, item.publishedAt, now) : 0;
+    const hot = scores ? isHot(qualityScore, item.multiSourceCount, item.publishedAt, now) : false;
     return { item, qualityScore, hot, heatScore };
   });
   await Promise.all(normalized.filter(({ item, qualityScore, hot }) => item.qualityScore !== qualityScore || item.isHot !== hot).map(({ item, qualityScore, hot }) =>
@@ -105,7 +97,8 @@ export async function exportStaticData(prisma: PrismaClient, options: StaticExpo
   ));
 
   const items = normalized.map(({ item, qualityScore, hot, heatScore }) => toListItem(item, qualityScore, hot, heatScore));
-  const featuredIds = selectFeaturedIds(items);
+  const featuredEligibleIds = new Set(allItems.filter(hasCompleteAiAnalysis).map(item => item.id));
+  const featuredIds = selectFeaturedIds(items.filter(item => featuredEligibleIds.has(item.id)));
   for (const item of items) item.isFeatured = featuredIds.has(item.id);
   const itemMap = new Map(items.map(item => [item.id, item]));
 

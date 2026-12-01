@@ -45,6 +45,7 @@ jobs:
         env:
           DEEPSEEK_API_KEY: ${{ secrets.CFG_01 }}
           DEEPSEEK_BASE_URL: https://api.deepseek.com
+          DEEPSEEK_MODEL: deepseek-flash
           SITE_URL: https://zero-ting-glitch.github.io/smartstocknews
           DATABASE_URL: file:./dev.db
         run: npx tsx scripts/run-pipeline.ts

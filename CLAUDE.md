@@ -80,6 +80,7 @@ smartstock/
 - Tailwind CSS v4 + CSS 变量（亮色主题）
 - Prisma + SQLite（仅 CI 管线使用，本地开发也可用）
 - DeepSeek API（统一调用评分+全文翻译+摘要+精选理由）
+- 主管线、CI 采集和维护脚本默认使用 `deepseek-flash`，可由 `DEEPSEEK_MODEL` 覆盖；现有请求显式设置 `thinking: { type: 'disabled' }`，不依赖服务端默认行为
 - cheerio（HTML 解析，全文爬取）
 - rss-parser（RSS feed 解析）
 - Playwright + Stealth 插件（Headless Browser，绕过 Cloudflare 反爬）
@@ -90,19 +91,19 @@ smartstock/
 
 ```
 [1/5] 同步信源      sources.json → SQLite（upsert）
-[2/5] 采集 URL      RSS 解析 + 列表页爬取 → 跨源标题去重 → 发现文章链接
+[2/5] 采集 URL      RSS 解析 + 列表页爬取 → core/exclude 初始过滤 → 跨源标题去重 → 发现文章链接
                     RSS/列表页 403 时自动回退 headless browser
 [2.5] 修正日期      检测 publishedAt 与 scrapedAt 相差 < 5 分钟的文章，重置重新爬取
 [3/5] 全文爬取      cheerio 解析 → 提取文本/图片/作者/发表日期（已爬过跳过）
                     域名级限速（2s 间隔）防 429，403 时自动回退 Playwright headless browser
-[3.5] 重评相关性    增量执行：仅本轮新爬文章，用完整内容重新判断（不再全表扫描）
-[3.7] 智慧农业预筛  增量执行：仅本轮新爬文章，技术+农业双维度关键词匹配，阈值 ≥ 2（详见下方）
+[3.5] 重评相关性    增量执行：仅本轮新爬文章，用完整内容和 core/exclude 共享匹配器重新判断（不再全表扫描）
+[3.7] 智慧农业预筛  增量执行：仅本轮新爬文章，技术+农业双维度共享匹配，阈值 ≥ 2（详见下方）
 [4/5] AI 处理       ▸ 内容守卫：contentFull + contentHtml < 100 字 → 标记 needs_full_scrape，跳过 AI
                     ▸ Stage 1 语义筛选 → Stage 2 完整评分+翻译+物种分类（详见下方）
 [4.5] 修复 species  将 subcategory 同步到 species 字段
-[5/5] 导出 JSON     增量合并（旧数据保留，但已标记不相关的自动清除） → 清理孤立 detail 文件
+[5/5] 导出 JSON     仅公开 isRelevant=true 且通过基础展示门禁的文章 → 增量合并 → 清理孤立 detail 文件
                     → items.json + items/{id}.json + hot-items + stats + 按分类导出
-                    → 精选 isFeatured 在导出阶段统一重算（质量分阈值 + tier 内百分位，
+                    → 精选 isFeatured 只从完整分析文章中选择，并在导出阶段统一重算（质量分阈值 + tier 内百分位，
                       run-pipeline 内联导出与 export-static 已对齐，2026-08-18）
 ```
 
@@ -116,9 +117,17 @@ Step 4 入口有内容完整性检查：如果 item 的 `contentFull` 和 `conte
 
 恢复脚本 `resume-ai.ts` 同样启用此守卫。详情见 `docs/handoff-2026-07.md` 中的踩坑记录。
 
+### 公众号标题摘要初筛、入选后补全文（2026-11-27）
+
+本地 `Docker/wechat-download-api/.env` 设置 `RSS_FETCH_FULL_CONTENT=false`，RSS 轮询只保存标题、摘要、封面和链接，不再批量抓全文。主管线对这类源不作普通正文长度限制：先用标题/RSS 摘要执行 Stage 1 语义筛选，只有 `shouldInclude=true` 才调用本地 `POST /api/article` 补取正文，再执行 Stage 2 完整分析；AI 拒稿不会请求全文。
+
+补取成功会保存 `contentFull`、`contentHtml`、`images`、`author`，并标记 `scrapeMethod='wechat_api'`。单次请求 45 秒超时、不自动重试，成功后等待 3 秒；失败则保留标题摘要模式继续分析，不重置 `scrapedAt`。上述三道 skipContentScrape 门禁继续保留。该按需接口依赖本机微信服务，CI 不能执行此补取。
+
+**上游失效警告（2026-11-30 GitHub 核实）**：旧版 wechat-download-api 依赖的微信文章列表接口已被封禁，作者在原仓库 Issue #22/#23 明确确认 `200013 freq control` 代表当前方案无法使用，并非本地短期限流。不要再等待旧 RSS 轮询自行恢复或密集重试。按已知 URL 补单篇正文可能仍可用，但新文章发现必须切换到替代信源；优先隔离试用 WeWe RSS，未经验证不要直接迁移主管线。
+
 ### 翻译完整度保障
 
-- `max_tokens: 16000`（DeepSeek-V3 上限），覆盖绝大多数长文章
+- `max_tokens: 16000`，覆盖绝大多数长文章
 - Prompt 要求"完整翻译所有段落，不得截断"
 - **截断续翻**：翻译以 `……`/`......` 结尾时，自动定位原文断点，翻译剩余部分拼接
 - **截断清理**：Step 4 前置清除 < 200 字的明显废翻译（以省略号结尾），让管线重新生成
@@ -139,7 +148,7 @@ Step 4 入口有内容完整性检查：如果 item 的 `contentFull` 和 `conte
 - 支持中英文关键词（覆盖 agri.cn 中文源）
 - 被拒 item 标记 `isRelevant: false, techTags: 'pre_filter_rejected'`
 - **歧义词处理**（`AMBIGUOUS_KWS`）：对多义词（如 `layer`、`traceability`）维护负面上下文正则列表，命中歧义词时检查是否匹配负面模式（如 "supply chain layers"、"visit our traceability page"），匹配则排除
-- **短词边界匹配**：长度 ≤ 5 的关键词使用 `\b` 词边界匹配，避免子串误匹配（如 `iot` 不匹配 `riot`）
+- **共享匹配器**：初始 `coreKeywords` / `excludeKeywords` 过滤、Step 3.5 和 Step 3.7 统一使用 `matchKeyword`。含 CJK 的关键词按子串匹配；纯 ASCII 且长度 ≤ 5 的短词使用 `\b` 词边界，避免子串误匹配（如 `iot` 不匹配 `riot`）；其余长词按子串匹配。构造正则前转义关键词，歧义词规则、阈值和词表不变
 
 ### AI 语义筛选（Step 4 内置）
 
@@ -154,6 +163,13 @@ Step 4 入口有内容完整性检查：如果 item 的 `contentFull` 和 `conte
 - "相关"示例覆盖畜牧科技（自动饲喂、机器人挤奶、育种基因、健康监测、疾病检测等）和种植科技（精准农业、无人机、温室自动化等），避免偏科
 - "不相关"范围精准，不误杀畜牧技术文章（如 meat processing 涉及 automation 应保留）
 - Stage 1 不通过则不调用 Stage 2，节省 token（被拒文章只消耗 ~200 token）
+
+### AI 完成判定与两级门禁
+
+- **补跑判定**：`hasCompleteAiAnalysis` / `needsAiAnalysis` 仍按完整分析标准执行。`aiScores` 必须可解析且包含完整五维分，`titleZh`、`summaryZh`、`category`、`subcategory`、`featuredReason` 均须非空；`'{}'`、坏 JSON 或缺任一维度都视为未完成。
+- **基础展示门禁**：在 `isRelevant=true` 候选中，`isExportableItem` 要求 `titleZh`、`summaryZh` 非空；普通源另需至少 100 字的当前可用正文，微信公众号等元数据源豁免正文长度。`aiScores`、`category`、`subcategory`、`featuredReason` 缺失不阻止普通导出。门禁直接检查当前正文，不依赖历史 `needs_full_scrape` 标签。
+- **精选门禁**：只从通过 `hasCompleteAiAnalysis` 的文章中选择精选，再按质量分阈值和 tier 内百分位重算；缺推荐理由可以普通展示，但不能精选。
+- **热点门禁**：`parseAiScores` 必须得到有效五维分，但不要求推荐理由；无有效五维分时 `heatScore=0`、`isHot=false`。
 
 ### AI 分类（Step 4 内置）
 
@@ -211,6 +227,7 @@ Step 4 入口有内容完整性检查：如果 item 的 `contentFull` 和 `conte
 DATABASE_URL="file:./dev.db"
 DEEPSEEK_API_KEY=sk-xxx
 DEEPSEEK_BASE_URL=https://api.deepseek.com
+DEEPSEEK_MODEL=deepseek-flash
 ADMIN_TOKEN=xxx  # 采集触发鉴权（当前未启用 API 路由）
 ```
 

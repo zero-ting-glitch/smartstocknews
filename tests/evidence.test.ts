@@ -35,8 +35,22 @@ test('证据计票幂等，且公众号历史全文不会进入静态详情', as
       contentFull: '不应公开的历史全文', translationZh: '不应公开的历史翻译', contentHtml: '<p>不应公开的历史 HTML</p>',
       aiScores: JSON.stringify({ relevance: 90, importance: 80, novelty: 70, readability: 60, actionability: 70 }),
     } });
+    await prisma.item.create({ data: {
+      id: 'ordinary-no-reason', sourceId: 'a', titleEn: 'Complete analysis without featured reason', url: 'https://a.example/no-reason',
+      species: 'general', techTags: '', titleZh: '缺少推荐理由的普通文章', summaryZh: '其他分析字段完整且正文合格',
+      category: 'livestock', subcategory: 'pig', featuredReason: null,
+      contentFull: '普通源完整正文。'.repeat(20), publishedAt: new Date('2026-11-29T12:00:00Z'),
+      aiScores: JSON.stringify({ relevance: 90, importance: 90, novelty: 90, readability: 90, actionability: 90 }),
+    } });
     const outputDir = join(directory, 'out');
     await exportStaticData(prisma, { outputDir, now: new Date('2026-11-30T00:00:00Z') });
+    const exported = JSON.parse(readFileSync(join(outputDir, 'items.json'), 'utf-8')) as Array<{ id: string; isFeatured: boolean; isHot: boolean }>;
+    assert.deepEqual(exported.map(item => item.id).sort(), ['ordinary-no-reason', 'wechat']);
+    assert.equal(exported.some(item => item.id === 'event'), false, '完全未分析的文章仍不应导出');
+    const ordinary = exported.find(item => item.id === 'ordinary-no-reason');
+    assert.ok(ordinary);
+    assert.equal(ordinary.isFeatured, false, '缺少推荐理由意味着分析不完整，不应进入精选候选');
+    assert.equal(ordinary.isHot, true, '完整五维分可进入热点，不依赖推荐理由');
     const detail = JSON.parse(readFileSync(join(outputDir, 'items', 'wechat.json'), 'utf-8'));
     assert.equal(detail.contentFull, '');
     assert.equal(detail.translationZh, '');

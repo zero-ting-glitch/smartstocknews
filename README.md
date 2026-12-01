@@ -23,7 +23,7 @@
 | 框架 | Next.js 16 (App Router) + TypeScript |
 | 样式 | Tailwind CSS v4 + CSS 变量（亮色主题） |
 | 数据库 | Prisma + SQLite（仅 CI 管线使用） |
-| AI | DeepSeek API（openai SDK） |
+| AI | DeepSeek API（openai SDK；默认 `deepseek-flash`，可由 `DEEPSEEK_MODEL` 覆盖；请求显式禁用 thinking） |
 | 爬虫 | cheerio（HTML 解析）、rss-parser（RSS）、Playwright + Stealth（绕过 Cloudflare） |
 | 部署 | GitHub Pages（静态导出 `output: 'export'`） |
 | CI/CD | GitHub Actions |
@@ -77,6 +77,7 @@ npm install
 ```bash
 cp .env.example .env
 # 编辑 .env，填入 DeepSeek API Key
+# DEEPSEEK_MODEL 默认为 deepseek-flash，可按需覆盖
 ```
 
 ### 本地开发
@@ -121,15 +122,15 @@ npm run build
 
 ```
 [1/5]   同步信源    sources.json → SQLite（upsert）
-[2/5]   采集 URL    RSS + 列表页爬取 → 跨源标题去重 → 发现文章链接（403 时自动回退 headless browser）
+[2/5]   采集 URL    RSS + 列表页爬取 → core/exclude 初始过滤 → 跨源标题去重 → 发现文章链接（403 时自动回退 headless browser）
 [2.5]   修正日期    检测 publishedAt 与 scrapedAt 相差 < 5 分钟的文章，重置重新爬取
 [3/5]   全文爬取    cheerio 解析 → 提取文本/图片/作者（域名级限速 2s，403 时回退 Playwright headless browser）
-[3.5]   重评相关性  仅本轮新爬文章，用完整内容重新判断
-[3.7]   智慧农业预筛 技术+农业双维度关键词匹配，阈值 ≥ 2
+[3.5]   重评相关性  仅本轮新爬文章，用完整内容和 core/exclude 共享匹配器重新判断
+[3.7]   智慧农业预筛 技术+农业双维度共享匹配，阈值 ≥ 2
 [4/5]   AI 处理     内容守卫（<100 字标记 needs_full_scrape 跳过）→ Stage 1 语义筛选 → Stage 2 评分+全文翻译+摘要+精选理由+物种分类
 [4.5]   修复 species 将 subcategory 同步到 species 字段
-[5/5]   导出 JSON   增量合并（已标记不相关的自动清除）+ 按分类导出 + 热点 + 统计
-                    精选 isFeatured 在导出阶段统一重算（阈值 + tier 内百分位）
+[5/5]   导出 JSON   仅公开 isRelevant=true 且通过基础展示门禁的文章 → 增量合并 + 按分类导出 + 热点 + 统计
+                    精选 isFeatured 只从完整分析文章中选择，并在导出阶段统一重算（阈值 + tier 内百分位）
 ```
 
 ### 预筛过滤（Step 3.7）
@@ -139,7 +140,7 @@ AI 处理前进行关键词预筛，降低成本：
 - 必须每组至少命中 1 个，总命中 ≥ 2 才进入 AI 处理（阈值从 3 降到 2）
 - 支持中英文关键词（覆盖 agri.cn 中文源）
 - **歧义词处理**：对多义词（如 `layer`、`traceability`）维护负面上下文正则列表，匹配负面模式时排除
-- **短词边界匹配**：长度 ≤ 5 的关键词使用 `\b` 词边界匹配，避免子串误匹配
+- **共享匹配器**：初始 core/exclude 过滤、Step 3.5 和 Step 3.7 统一使用 `matchKeyword`；CJK 关键词按子串匹配，纯 ASCII 且长度 ≤ 5 的短词使用 `\b` 词边界，其余长词按子串匹配，构造正则前转义关键词；阈值和词表不变
 - 被拒 item 标记 `isRelevant: false, techTags: 'pre_filter_rejected'`
 
 ### AI 处理（Step 4）
@@ -155,6 +156,13 @@ AI 处理前进行关键词预筛，降低成本：
   - 物种分类（pig / poultry / cattle / sheep / field / fruit / horticulture / general）
 
 最终质量分 = 五维平均分 × 信源权重 + 多源验证加分
+
+### AI 完成判定与两级门禁（Step 5）
+
+- **补跑判定**：`hasCompleteAiAnalysis` / `needsAiAnalysis` 仍严格要求 `aiScores` 可解析且含完整五维分，以及 `titleZh`、`summaryZh`、`category`、`subcategory`、`featuredReason` 均非空；`'{}'`、坏 JSON 或缺任一维度都视为未完成。
+- **基础展示门禁**：在 `isRelevant=true` 候选中，`isExportableItem` 要求中文标题和摘要非空；普通源另需至少 100 字的当前可用正文，微信公众号等元数据源豁免正文长度。五维分、分类或推荐理由缺失不阻止普通导出。门禁直接检查当前正文，不依赖历史 `needs_full_scrape` 标签。
+- **精选门禁**：只从通过 `hasCompleteAiAnalysis` 的文章中选择精选，再按质量分阈值和 tier 内百分位重算；缺推荐理由可以普通展示，但不能精选。
+- **热点门禁**：`parseAiScores` 必须得到有效五维分，但不要求推荐理由；无有效五维分时 `heatScore=0`、`isHot=false`。
 
 ## 信源体系
 

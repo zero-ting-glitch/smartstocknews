@@ -5,6 +5,7 @@ interface ChatOptions {
   timeoutMs?: number;
   retries?: number;
   system?: string;
+  thinking?: boolean;
 }
 
 /** 小共享客户端：显式模型配置、HTTP 错误、超时、有限重试和 JSON mode。 */
@@ -20,7 +21,8 @@ export async function callDeepSeek(prompt: string, options: ChatOptions = {}): P
         method: 'POST',
         headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${apiKey}` },
         body: JSON.stringify({
-          model: process.env.DEEPSEEK_MODEL || 'deepseek-chat',
+          model: process.env.DEEPSEEK_MODEL || 'deepseek-flash',
+          thinking: { type: options.thinking === true ? 'enabled' : 'disabled' },
           messages: [
             ...(options.system ? [{ role: 'system', content: options.system }] : []),
             { role: 'user', content: prompt },

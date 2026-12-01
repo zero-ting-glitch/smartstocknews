@@ -13,6 +13,7 @@ import { exportStaticData } from '../src/lib/export-static';
 import { feedMetadata, isMetadataOnlySource, needsAiAnalysis, parsePublishedAt, shouldCollectSource } from '../src/lib/pipeline/content';
 import { initialSourceHealth, type SourceHealth } from '../src/lib/pipeline/source-health';
 import { recordSourceEvidence } from '../src/lib/pipeline/evidence';
+import { matchKeyword } from '../src/lib/pipeline/keyword-match';
 
 const prisma = new PrismaClient();
 const CONCURRENCY = 5;
@@ -141,10 +142,10 @@ function relevanceFilter(items: any[], source: any): any[] {
   const excludeKeywords = (source.excludeKeywords || '').split('|').map((k: string) => k.trim().toLowerCase());
 
   return items.filter((item) => {
-    const text = `${item.title} ${item.contentHtml}`.toLowerCase();
-    const hitCore = coreKeywords.some((kw: string) => kw && text.includes(kw));
+    const text = `${item.title} ${item.contentHtml}`;
+    const hitCore = coreKeywords.some((kw: string) => matchKeyword(text, kw));
     if (!hitCore) return false;
-    const hitExclude = excludeKeywords.some((kw: string) => kw && text.includes(kw));
+    const hitExclude = excludeKeywords.some((kw: string) => matchKeyword(text, kw));
     if (hitExclude) return false;
     return true;
   });
@@ -240,45 +241,20 @@ const AG_KEYWORDS = [
   '水产', '渔业', '鱼', '虾', '养殖池',
 ];
 
-// 短关键词列表（<=5字符），需要用词边界匹配避免子串误匹配
-const SHORT_TECH_KWS = ['iot', 'gps', 'gnss', 'nlp', 'uav', 'uas', 'rfid', 'ndvi'];
-const SHORT_AG_KWS = ['farm', 'crop', 'soil', 'rice', 'corn', 'weed', 'pig', 'cow', 'dairy', 'fish', 'goat', 'duck', 'hen', 'layer'];
-
 // 歧义词：匹配后需检查上下文，命中 negative patterns 则判定为非农业语义
 const AMBIGUOUS_KWS: Record<string, RegExp[]> = {
   layer: [/supply.chain.{0,15}layer/i, /management.{0,15}layer/i, /organizati.{0,15}layer/i, /layer.{0,15}(of the|of a|between)/i],
   traceability: [/(visit|read|learn|discover|explore).{0,30}traceability/i, /traceability.{0,20}(page|platform|solution|program)/i],
 };
 
-/** 判断是否包含 CJK（中日韩）统一表意文字 */
-function hasCJK(text: string): boolean {
-  return /[一-鿿㐀-䶿]/.test(text);
-}
-
-function matchKeyword(text: string, kw: string): boolean {
-  // 歧义词：先做词边界匹配，再排除非农业上下文
-  if (AMBIGUOUS_KWS[kw]) {
-    const regex = new RegExp(`\\b${kw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i');
-    if (!regex.test(text)) return false;
-    return !AMBIGUOUS_KWS[kw].some((neg) => neg.test(text));
-  }
-  // 含中文的关键词：\b 词边界对 CJK 字符无效，直接用 includes
-  if (hasCJK(kw)) return text.includes(kw.toLowerCase());
-  // 纯 ASCII 短词：用 \b 词边界避免子串误匹配
-  if (kw.length <= 5) {
-    return new RegExp(`\\b${kw.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`).test(text);
-  }
-  return text.includes(kw);
-}
-
 function smartAgScore(text: string): number {
   const lower = text.toLowerCase();
-  const hitTech = TECH_KEYWORDS.some((kw) => matchKeyword(lower, kw));
-  const hitAg = AG_KEYWORDS.some((kw) => matchKeyword(lower, kw));
+  const hitTech = TECH_KEYWORDS.some((kw) => matchKeyword(lower, kw, AMBIGUOUS_KWS));
+  const hitAg = AG_KEYWORDS.some((kw) => matchKeyword(lower, kw, AMBIGUOUS_KWS));
   if (!hitTech || !hitAg) return 0;
   let hits = 0;
   for (const kw of [...TECH_KEYWORDS, ...AG_KEYWORDS]) {
-    if (matchKeyword(lower, kw)) hits++;
+    if (matchKeyword(lower, kw, AMBIGUOUS_KWS)) hits++;
   }
   return hits;
 }
@@ -738,10 +714,9 @@ async function main() {
       if (skipScrapeSourceIds.has(item.sourceId)) continue;
       const kw = sourceKwMap[item.sourceId];
       if (!kw) continue;
-      const text = `${item.titleEn} ${item.contentHtml || ''} ${item.contentFull || ''}`.toLowerCase();
-      const matchKw = (t: string, k: string) => k.length <= 5 ? new RegExp(`\\b${k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`).test(t) : t.includes(k);
-      const hitCore = kw.core.some((k: string) => k && matchKw(text, k));
-      const hitExclude = kw.exclude.some((k: string) => k && matchKw(text, k));
+      const text = `${item.titleEn} ${item.contentHtml || ''} ${item.contentFull || ''}`;
+      const hitCore = kw.core.some((k: string) => matchKeyword(text, k));
+      const hitExclude = kw.exclude.some((k: string) => matchKeyword(text, k));
       if (!hitCore || hitExclude) {
         await prisma.item.update({
           where: { id: item.id },
