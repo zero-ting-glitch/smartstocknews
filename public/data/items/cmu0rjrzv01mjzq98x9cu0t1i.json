@@ -7,8 +7,8 @@
   "url": "https://www.farmprogress.com/tv-and-radio/usda-launches-data-modernization-pilot-to-improve-crop-reports",
   "source": {
     "name": "Farm Progress",
-    "nameZh": "农业进展",
-    "tier": "T2",
+    "nameZh": "农场进展",
+    "tier": "T1.5",
     "sourceType": "行业新闻站"
   },
   "sourceId": "farmprogress",
@@ -16,7 +16,7 @@
   "category": "crop",
   "subcategory": "field",
   "techTags": "",
-  "qualityScore": 73.6,
+  "qualityScore": 75.6,
   "multiSourceCount": 1,
   "isFeatured": false,
   "isHot": false,

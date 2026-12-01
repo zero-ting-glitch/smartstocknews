@@ -16,8 +16,8 @@
   "category": "livestock",
   "subcategory": "poultry",
   "techTags": "",
-  "qualityScore": 93,
-  "multiSourceCount": 4,
+  "qualityScore": 87,
+  "multiSourceCount": 1,
   "isFeatured": true,
   "isHot": false,
   "heatScore": 0,
@@ -33,6 +33,6 @@
     "https://cdn1.globalagmedia.com/Crop/_articleCard/soybeans.jpg"
   ],
   "author": "",
-  "contentHtml": "Camera-AI system predicts turkey weight weeks ahead \nPenn State study shows 93% accuracy for future forecasts",
+  "contentHtml": "Camera-AI system predicts turkey weight weeks ahead Penn State study shows 93% accuracy for future forecasts",
   "scrapeMethod": "web_scrape"
 }

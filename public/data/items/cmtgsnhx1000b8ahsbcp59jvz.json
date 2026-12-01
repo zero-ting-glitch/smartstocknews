@@ -8,7 +8,7 @@
   "source": {
     "name": "PrecisionAg",
     "nameZh": "精准农业",
-    "tier": "T1.5",
+    "tier": "T1",
     "sourceType": "行业新闻站"
   },
   "sourceId": "precisionag",
@@ -17,7 +17,7 @@
   "subcategory": "field",
   "techTags": "",
   "qualityScore": 74,
-  "multiSourceCount": 2,
+  "multiSourceCount": 1,
   "isFeatured": false,
   "isHot": false,
   "heatScore": 0,

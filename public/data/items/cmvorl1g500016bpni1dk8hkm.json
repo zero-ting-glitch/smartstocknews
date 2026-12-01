@@ -8,7 +8,7 @@
   "source": {
     "name": "PrecisionAg",
     "nameZh": "精准农业",
-    "tier": "T1.5",
+    "tier": "T1",
     "sourceType": "行业新闻站"
   },
   "sourceId": "precisionag",
@@ -16,8 +16,8 @@
   "category": "crop",
   "subcategory": "field",
   "techTags": "",
-  "qualityScore": 56,
-  "multiSourceCount": 8,
+  "qualityScore": 52,
+  "multiSourceCount": 1,
   "isFeatured": false,
   "isHot": false,
   "heatScore": 0,
@@ -34,6 +34,6 @@
     "https://www.precisionag.com/wp-content/themes/PrecisionAgTheme/images/the-signal.png"
   ],
   "author": "Matt Hopkins",
-  "contentHtml": "Bryce Baker of PTx explores retrofit-first global expansion, targeted spraying’s potential, and the challenges of scaling autonomous technology.\nThe post PTx on Precision Ag Retrofits, Targeted Spraying, and Autonomy appeared first on Global Ag Tech Initiative.",
+  "contentHtml": "Bryce Baker of PTx explores retrofit-first global expansion, targeted spraying’s potential, and the challenges of scaling autonomous technology. The post PTx on Precision Ag Retrofits, Targeted Spraying, and Autonomy appeared first on Global Ag Tech Initiative.",
   "scrapeMethod": "web_scrape"
 }

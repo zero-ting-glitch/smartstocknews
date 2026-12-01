@@ -8,7 +8,7 @@
   "source": {
     "name": "Fresh Plaza",
     "nameZh": "新鲜广场",
-    "tier": "T1.5",
+    "tier": "T2",
     "sourceType": "行业新闻站"
   },
   "sourceId": "freshplaza",
@@ -16,8 +16,8 @@
   "category": "aggtech",
   "subcategory": "general",
   "techTags": "",
-  "qualityScore": 74,
-  "multiSourceCount": 2,
+  "qualityScore": 70,
+  "multiSourceCount": 1,
   "isFeatured": false,
   "isHot": false,
   "heatScore": 0,

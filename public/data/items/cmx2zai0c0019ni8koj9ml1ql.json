@@ -8,7 +8,7 @@
   "source": {
     "name": "Fresh Plaza",
     "nameZh": "新鲜广场",
-    "tier": "T1.5",
+    "tier": "T2",
     "sourceType": "行业新闻站"
   },
   "sourceId": "freshplaza",
@@ -16,7 +16,7 @@
   "category": "crop",
   "subcategory": "fruit",
   "techTags": "",
-  "qualityScore": 74,
+  "qualityScore": 72,
   "multiSourceCount": 1,
   "isFeatured": false,
   "isHot": false,

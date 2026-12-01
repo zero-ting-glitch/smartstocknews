@@ -21,10 +21,35 @@
       "techTags": "",
       "qualityScore": 79.4,
       "multiSourceCount": 1,
+      "isFeatured": true,
+      "isHot": false,
+      "heatScore": 43.5,
+      "publishedAt": "2026-11-30T06:00:00.068Z"
+    },
+    {
+      "id": "cmx4324yj00av12ga90vzpt55",
+      "titleEn": "Propane tractors could return to farms after 52 years",
+      "titleZh": "丙烷拖拉机或时隔52年重返农田",
+      "summaryZh": "丙烷教育与研究委员会联合西南研究院及Daedong公司，正在开发100至140马力丙烷拖拉机原型，计划建造两台演示样机并开展为期一年的田间试验。该马力段是美国最大拖拉机类别，且超过80万农场已现场储存丙烷。现代柴油机排放系统复杂，丙烷发动机可 largely 跳过相关设备，为这一沉寂52年的技术带来新机会。",
+      "featuredReason": "该新闻涉及美国最大马力段拖拉机的替代燃料技术验证，且丙烷在农场已有储运基础，对关注农机动力多元化、排放合规成本及柴油价格风险的读者具有跟踪价值；但目前仅为原型和试验计划，尚无性能、成本与排放认证数据，实践参考有限，适合持续关注后续田间试验结果。",
+      "url": "https://www.farmprogress.com/tv-and-radio/propane-tractors-could-return-to-farms-after-52-years",
+      "source": {
+        "name": "Farm Progress",
+        "nameZh": "农场进展",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "farmprogress",
+      "species": "field",
+      "category": "crop",
+      "subcategory": "field",
+      "techTags": "",
+      "qualityScore": 67.4,
+      "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 44.6,
-      "publishedAt": "2026-11-30T06:00:00.068Z"
+      "heatScore": 42.3,
+      "publishedAt": "2026-11-30T13:15:09.000Z"
     }
   ]
 }

@@ -16,9 +16,9 @@
   "category": "aggtech",
   "subcategory": "general",
   "techTags": "",
-  "qualityScore": 83,
-  "multiSourceCount": 29,
-  "isFeatured": true,
+  "qualityScore": 77,
+  "multiSourceCount": 1,
+  "isFeatured": false,
   "isHot": false,
   "heatScore": 0,
   "publishedAt": "2026-04-27T23:00:00.000Z",
@@ -33,6 +33,6 @@
     "https://cdn1.globalagmedia.com/misc/_articleCard/1539745/MBRF-Brazil.jpg"
   ],
   "author": "",
-  "contentHtml": "EuroTier and EnergyDecentral return to Hanover in 2026 \nTrade fairs to run 10–13 November with focus on livestock systems",
+  "contentHtml": "EuroTier and EnergyDecentral return to Hanover in 2026 Trade fairs to run 10–13 November with focus on livestock systems",
   "scrapeMethod": "web_scrape"
 }

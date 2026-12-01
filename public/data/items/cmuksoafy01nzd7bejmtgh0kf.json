@@ -7,8 +7,8 @@
   "url": "https://www.farmprogress.com/husker-harvest-days/new-irrigation-products-emphasize-precision-conservation-and-remote-control",
   "source": {
     "name": "Farm Progress",
-    "nameZh": "农业进展",
-    "tier": "T2",
+    "nameZh": "农场进展",
+    "tier": "T1.5",
     "sourceType": "行业新闻站"
   },
   "sourceId": "farmprogress",
@@ -16,7 +16,7 @@
   "category": "crop",
   "subcategory": "field",
   "techTags": "",
-  "qualityScore": 51,
+  "qualityScore": 53,
   "multiSourceCount": 1,
   "isFeatured": false,
   "isHot": false,

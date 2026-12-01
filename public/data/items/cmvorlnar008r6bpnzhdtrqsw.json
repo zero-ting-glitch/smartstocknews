@@ -16,9 +16,9 @@
   "category": "aggtech",
   "subcategory": "general",
   "techTags": "",
-  "qualityScore": 83,
-  "multiSourceCount": 16,
-  "isFeatured": true,
+  "qualityScore": 77,
+  "multiSourceCount": 1,
+  "isFeatured": false,
   "isHot": false,
   "heatScore": 0,
   "publishedAt": "2026-10-22T09:11:00.000Z",
@@ -34,6 +34,6 @@
     "https://cdn1.globalagmedia.com/Markets/_articleCard/shopping-carts.jpg"
   ],
   "author": "",
-  "contentHtml": "Trouw Nutrition highlights strategies for Feeding the Future Sustainably at EuroTier 2026 \nInformation and demonstrations showcase new ways to boost production efficiency and reduce carbon footprint",
+  "contentHtml": "Trouw Nutrition highlights strategies for Feeding the Future Sustainably at EuroTier 2026 Information and demonstrations showcase new ways to boost production efficiency and reduce carbon footprint",
   "scrapeMethod": "web_scrape"
 }

@@ -8,7 +8,7 @@
   "source": {
     "name": "PrecisionAg",
     "nameZh": "精准农业",
-    "tier": "T1.5",
+    "tier": "T1",
     "sourceType": "行业新闻站"
   },
   "sourceId": "precisionag",
@@ -16,8 +16,8 @@
   "category": "crop",
   "subcategory": "field",
   "techTags": "",
-  "qualityScore": 57,
-  "multiSourceCount": 4,
+  "qualityScore": 53,
+  "multiSourceCount": 1,
   "isFeatured": false,
   "isHot": false,
   "heatScore": 0,
@@ -34,6 +34,6 @@
     "https://www.precisionag.com/wp-content/themes/PrecisionAgTheme/images/the-signal.png"
   ],
   "author": "Matt Hopkins",
-  "contentHtml": "Discover how data interoperability is transforming agricultural technology, simplifying regulatory compliance, and enabling smarter decisions across the agricultural value chain.\nThe post Building a Common Language for Agricultural Data appeared first on Global Ag Tech Initiative.",
+  "contentHtml": "Discover how data interoperability is transforming agricultural technology, simplifying regulatory compliance, and enabling smarter decisions across the agricultural value chain. The post Building a Common Language for Agricultural Data appeared first on Global Ag Tech Initiative.",
   "scrapeMethod": "web_scrape"
 }
