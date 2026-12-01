@@ -1,6 +1,6 @@
 'use client';
 
-import { formatTime, speciesNames, sourceTypeEmoji } from '@/lib/utils';
+import { formatTime, speciesColor, speciesNames, shade, sourceTypeEmoji, tint } from '@/lib/utils';
 import { NewsItem } from './Timeline';
 import { BASE_PATH } from '@/lib/config';
 
@@ -28,14 +28,18 @@ export function NewsCard({ item }: NewsCardProps) {
           <span className={`tag-tier tag-tier-${item.source.tier.toLowerCase().replace('.', '')}`}>
             {item.source.tier}
           </span>
-          {species.map((s) => (
-            <span
-              key={s}
-              className={`tag tag-${s}`}
-            >
-              {speciesNames[s] || s}
-            </span>
-          ))}
+          {species.map((s) => {
+            const color = speciesColor(s);
+            return (
+              <span
+                key={s}
+                className="tag"
+                style={{ background: tint(color), color: shade(color) }}
+              >
+                {speciesNames[s] || s}
+              </span>
+            );
+          })}
           {isFeatured && <span className="m-featured-badge">精选</span>}
           <span className="m-score">{Math.round(item.qualityScore)}</span>
         </div>

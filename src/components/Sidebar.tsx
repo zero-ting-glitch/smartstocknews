@@ -2,31 +2,23 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { DOMAINS, channelsOfDomain } from '@/lib/taxonomy';
 
-const navItems = [
-  { href: '/', label: '精选', icon: '⚡', group: '内容' },
-  { href: '/all', label: '全部动态', icon: '📋', group: '内容' },
-  { href: '/pig', label: '猪', icon: '🐷', group: '🐄 畜牧业' },
-  { href: '/poultry', label: '禽', icon: '🐔', group: '🐄 畜牧业' },
-  { href: '/cattle', label: '牛', icon: '🐄', group: '🐄 畜牧业' },
-  { href: '/sheep', label: '羊', icon: '🐑', group: '🐄 畜牧业' },
-  { href: '/field', label: '大田', icon: '🌽', group: '🌾 种植业' },
-  { href: '/fruit', label: '果蔬', icon: '🍎', group: '🌾 种植业' },
-  { href: '/horticulture', label: '园艺', icon: '🌸', group: '🌾 种植业' },
+const contentItems = [
+  { href: '/', label: '精选', icon: '⚡' },
+  { href: '/all', label: '全部动态', icon: '📋' },
 ];
 
 const bottomItems = [
   { href: '/about', label: '关于', icon: 'ℹ️' },
 ];
 
+/**
+ * 导航结构由 taxonomy 生成：三个域 → 各自频道。
+ * 加频道只改 taxonomy，不用回来改这个文件。
+ */
 export function Sidebar() {
   const pathname = usePathname();
-
-  const groups = navItems.reduce((acc, item) => {
-    if (!acc[item.group]) acc[item.group] = [];
-    acc[item.group].push(item);
-    return acc;
-  }, {} as Record<string, typeof navItems>);
 
   return (
     <aside className="sidebar">
@@ -38,21 +30,42 @@ export function Sidebar() {
       </Link>
 
       <nav className="flex-1">
-        {Object.entries(groups).map(([group, items]) => (
-          <div key={group} className="mb-2">
-            <div className="side-group">{group}</div>
-            {items.map(item => (
-              <Link
-                key={item.href}
-                href={item.href}
-                className={`side-link ${pathname === item.href ? 'side-link-active' : ''}`}
-              >
-                <span>{item.icon}</span>
-                <span>{item.label}</span>
-              </Link>
-            ))}
-          </div>
-        ))}
+        <div className="mb-2">
+          <div className="side-group">内容</div>
+          {contentItems.map(item => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className={`side-link ${pathname === item.href ? 'side-link-active' : ''}`}
+            >
+              <span>{item.icon}</span>
+              <span>{item.label}</span>
+            </Link>
+          ))}
+        </div>
+
+        {DOMAINS.map(domain => {
+          const channels = channelsOfDomain(domain.key);
+          if (channels.length === 0) return null;
+          return (
+            <div key={domain.key} className="mb-2">
+              <div className="side-group">{domain.icon} {domain.label}</div>
+              {channels.map(channel => {
+                const href = `/${channel.key}`;
+                return (
+                  <Link
+                    key={channel.key}
+                    href={href}
+                    className={`side-link ${pathname === href ? 'side-link-active' : ''}`}
+                  >
+                    <span>{channel.icon}</span>
+                    <span>{channel.name}</span>
+                  </Link>
+                );
+              })}
+            </div>
+          );
+        })}
       </nav>
 
       <div className="mt-auto pt-4" style={{ borderTop: '1px solid var(--border)' }}>

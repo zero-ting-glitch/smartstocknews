@@ -1,5 +1,5 @@
-import { SpeciesPage } from '@/components/SpeciesPage';
+import { ChannelPage } from '@/components/ChannelPage';
 
 export default function HorticulturePage() {
-  return <SpeciesPage species="horticulture" speciesName="园艺" titleSuffix="智农" />;
+  return <ChannelPage channel="horticulture" />;
 }

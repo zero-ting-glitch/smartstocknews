@@ -2,12 +2,13 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { navChannels } from '@/lib/taxonomy';
 
-const items = [
-  ['/', '精选'], ['/all', '全部'], ['/pig', '猪'], ['/poultry', '禽'],
-  ['/cattle', '牛'], ['/sheep', '羊'], ['/field', '大田'], ['/fruit', '果蔬'],
-  ['/horticulture', '园艺'],
-] as const;
+const items: { href: string; label: string }[] = [
+  { href: '/', label: '精选' },
+  { href: '/all', label: '全部' },
+  ...navChannels().map((channel) => ({ href: `/${channel.key}`, label: channel.name })),
+];
 
 export function MobileNav() {
   const pathname = usePathname();
@@ -20,7 +21,7 @@ export function MobileNav() {
         <Link href="/about" className={`mobile-about ${pathname === '/about' ? 'is-active' : ''}`}>关于</Link>
       </div>
       <nav className="mobile-nav-links" aria-label="内容频道">
-        {items.map(([href, label]) => (
+        {items.map(({ href, label }) => (
           <Link key={href} href={href} className={pathname === href ? 'is-active' : ''} aria-current={pathname === href ? 'page' : undefined}>
             {label}
           </Link>

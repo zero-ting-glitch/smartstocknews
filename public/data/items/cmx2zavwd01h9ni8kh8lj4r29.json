@@ -12,9 +12,9 @@
     "sourceType": "行业新闻站"
   },
   "sourceId": "thepoultrysite",
-  "species": "poultry",
-  "category": "livestock",
-  "subcategory": "poultry",
+  "species": "general",
+  "category": "aggtech",
+  "subcategory": "general",
   "techTags": "",
   "qualityScore": 72.4,
   "multiSourceCount": 1,

@@ -8,6 +8,8 @@
 import 'dotenv/config';
 import { PrismaClient } from '@prisma/client';
 import { scrapeArticle, closeBrowser } from '../src/lib/collector/scraper';
+import { classifyItem } from '../src/lib/pipeline/classify';
+import { normalizeSpecies } from '../src/lib/taxonomy';
 
 const prisma = new PrismaClient();
 
@@ -80,11 +82,7 @@ function calculateQualityScore(scores: any, tier: string, multiSourceCount: numb
   return Math.round(avg * (tierWeights[tier] || 0.4) + Math.min(multiSourceCount, 3) * 5);
 }
 
-const VALID_SUBCATEGORIES = ['pig', 'poultry', 'cattle', 'sheep', 'field', 'fruit', 'horticulture', 'general'];
-const SUBCATEGORY_TO_CATEGORY: Record<string, string> = {
-  pig: 'livestock', poultry: 'livestock', cattle: 'livestock', sheep: 'livestock',
-  field: 'crop', fruit: 'crop', horticulture: 'crop', general: 'aggtech',
-};
+// 分类枚举与收敛逻辑统一走 src/lib/pipeline/classify.ts + taxonomy.ts
 
 async function main() {
   console.log('=== 补爬 + 重跑 AI ===\n');
@@ -138,8 +136,8 @@ async function main() {
           novelty: aiResult.novelty, readability: aiResult.readability, actionability: aiResult.actionability,
         };
         const qualityScore = calculateQualityScore(scores, item.tier, 1);
-        const subcategory = aiResult.subcategory && VALID_SUBCATEGORIES.includes(aiResult.subcategory) ? aiResult.subcategory : 'general';
-        const category = SUBCATEGORY_TO_CATEGORY[subcategory] || 'aggtech';
+        const { category, subcategory } = classifyItem(item, { defaultSubcategory: null }, aiResult.channel ?? aiResult.subcategory);
+        const species = normalizeSpecies(aiResult.species ?? aiResult.subcategory, subcategory);
 
         await prisma.item.update({
           where: { id: item.id as string },
@@ -153,7 +151,7 @@ async function main() {
             isHot: qualityScore >= 75,
             category,
             subcategory,
-            species: subcategory,
+            species,
           },
         });
 

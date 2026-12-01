@@ -9,9 +9,9 @@
 - **全文爬取**：RSS + 列表页发现链接 → cheerio 爬取完整文章（文本 + 图片 + 作者），403 时自动回退 Playwright headless browser 绕过 Cloudflare
 - **统一 AI 处理**：单次 DeepSeek API 调用完成评分 / 全文翻译 / 摘要 / 精选理由
 - **多维度评分**：相关性、重要性、新颖性、可读性、可操作性（0-100）
-- **预筛过滤**：技术词+农业词双维度交叉匹配，过滤非农业技术文章
+- **预筛过滤**：按信源域分流——农业域走「技术词×农业词」，伴侣动物域走「技术词×伴侣动物词 + 硬排除」
 - **跨源去重**：标题 Jaccard 相似度去重，避免同一文章重复入库
-- **物种频道**：猪业 / 禽业 / 牛业 / 羊业 / 大田 / 果蔬 / 园艺
+- **三域九频道**：畜牧业（猪禽/牛羊/水产）、种植业（大田/果蔬/园艺）、伴侣动物（猫犬/水族/异宠）
 - **详情页**：精选理由、AI 摘要、全文中文翻译（中英切换）、原文链接
 - **信源分级**：T1（官方一手）/ T1.5（行业权威）/ T2（综合媒体）
 - **自动采集**：GitHub Actions 每周一 08:07 自动 + 手动触发，自动导出静态 JSON
@@ -126,11 +126,12 @@ npm run build
 [2.5]   修正日期    检测 publishedAt 与 scrapedAt 相差 < 5 分钟的文章，重置重新爬取
 [3/5]   全文爬取    cheerio 解析 → 提取文本/图片/作者（域名级限速 2s，403 时回退 Playwright headless browser）
 [3.5]   重评相关性  仅本轮新爬文章，用完整内容和 core/exclude 共享匹配器重新判断
-[3.7]   智慧农业预筛 技术+农业双维度共享匹配，阈值 ≥ 2
-[4/5]   AI 处理     内容守卫（<100 字标记 needs_full_scrape 跳过）→ Stage 1 语义筛选 → Stage 2 评分+全文翻译+摘要+精选理由+物种分类
-[4.5]   修复 species 将 subcategory 同步到 species 字段
-[5/5]   导出 JSON   仅公开 isRelevant=true 且通过基础展示门禁的文章 → 增量合并 + 按分类导出 + 热点 + 统计
-                    精选 isFeatured 只从完整分析文章中选择，并在导出阶段统一重算（阈值 + tier 内百分位）
+[3.7]   域预筛      按信源域分流：农业域「技术+农业」、伴侣动物域「技术+伴侣动物+硬排除」，均阈值 ≥ 2
+[4/5]   AI 处理     内容守卫（<100 字标记 needs_full_scrape 跳过）→ Stage 1 语义筛选 → Stage 2 评分+全文翻译+摘要+精选理由+频道分类
+[4.5]   分类收敛    频道键由 AI 输出、`category` 由 taxonomy 推导；`species` 独立赋值，不再等于 subcategory
+[5/5]   导出 JSON   仅公开 isRelevant=true 且通过基础展示门禁的文章 → 增量合并 + 按频道导出 + 精选 + 热点 + 统计 + 频道规模
+                    精选 isFeatured 只从完整分析文章中选择，并在导出阶段按「域 + tier」分组重算
+                    首页只读 featured-items.json；stats.json 内含 domains 分域统计
 ```
 
 ### 预筛过滤（Step 3.7）
@@ -138,6 +139,7 @@ npm run build
 AI 处理前进行关键词预筛，降低成本：
 - 关键词分两组：`TECH_KEYWORDS`（技术）+ `AG_KEYWORDS`（农业）
 - 必须每组至少命中 1 个，总命中 ≥ 2 才进入 AI 处理（阈值从 3 降到 2）
+- **按信源域分流**（v2）：`defaultCategory === 'companion'` 的信源走伴侣动物判据（技术词 × 伴侣动物词 + 硬排除），其余走农业判据。伴侣动物域不复用 `AG_KEYWORDS`，否则 breeding / field 等词会把宠物文章误判为农业内容
 - 支持中英文关键词（覆盖 agri.cn 中文源）
 - **歧义词处理**：对多义词（如 `layer`、`traceability`）维护负面上下文正则列表，匹配负面模式时排除
 - **共享匹配器**：初始 core/exclude 过滤、Step 3.5 和 Step 3.7 统一使用 `matchKeyword`；CJK 关键词按子串匹配，纯 ASCII 且长度 ≤ 5 的短词使用 `\b` 词边界，其余长词按子串匹配，构造正则前转义关键词；阈值和词表不变
@@ -153,7 +155,9 @@ AI 处理前进行关键词预筛，降低成本：
   - 中文标题和摘要（100-150 字）
   - 全文中文翻译（完整翻译所有段落）
   - 精选理由（1-2 句推荐语）
-  - 物种分类（pig / poultry / cattle / sheep / field / fruit / horticulture / general）
+  - 频道分类（swine-poultry / cattle-sheep / aquaculture / field / fruit / horticulture / dog-cat / aquatics / exotic / general）与物种标签（pig / poultry / cattle / sheep / aqua-freshwater / aqua-marine / dog / cat / reptile / bird / small-mammal / fish）
+
+分类字段分三层，各管一件事（详见 `src/lib/taxonomy.ts`）：`category`（域，代码由频道推导）/ `subcategory`（频道键，决定路由与导出文件）/ `species`（卡片标签，AI 独立输出）。**AI 永远不判 `category`。**
 
 最终质量分 = 五维平均分 × 信源权重 + 多源验证加分
 
@@ -166,7 +170,7 @@ AI 处理前进行关键词预筛，降低成本：
 
 ## 信源体系
 
-### 当前 37 个信源
+### 当前 39 个信源
 
 **种植/综合信源（19 个）**
 
@@ -214,6 +218,15 @@ AI 处理前进行关键词预筛，降低成本：
 | 中科智牧 | 中国智慧畜牧 | RSS | T1.5 |
 | 精讯畅通 | 农业物联网设备 | RSS | T1.5 |
 | Agriland | 爱尔兰畜牧+农机 | RSS | T1.5 |
+
+**伴侣动物信源（2 个）**
+
+| 信源 | 方向 | 采集方式 | 等级 |
+|------|------|----------|------|
+| TechCrunch Pet Tech | 宠物科技创业/智能硬件 | RSS | T2 |
+| Petfood Industry | 宠粮产线自动化与检测设备 | RSS | T1.5 |
+
+> 伴侣动物垂媒极度稀缺：实测 `globalpetindustry`（Cloudflare 403）、`petbusiness`/`petproductnews`（域名无响应）、`chongyejia`（已改版无文章列表）均不可用。当前只上两个通过验证的源，产出量偏低是已知状态，扩源见 SPEC 12 章。
 
 ### 信源配置
 

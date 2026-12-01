@@ -10,6 +10,7 @@
  */
 import { readFileSync } from 'fs';
 import { join } from 'path';
+import { AGG_FILTER, DOMAIN_FILTERS, domainOfItem, type ChipFilter } from './taxonomy';
 
 const DATA_DIR = join(process.cwd(), 'public', 'data');
 
@@ -55,6 +56,16 @@ export function getFeaturedItems() {
   return getItems().filter((i: any) => i.isFeatured);
 }
 
+/**
+ * 精选页的大类 chips：三个导航域固定出现，「综合」只在确有综合类精选时追加。
+ * 综合域不属于任何导航分组，若永不出现，那批精选文章会「在全部里看得见、
+ * 点进任何大类都找不到」；若无条件出现，又可能是个永远空的 tab。故按数据决定。
+ */
+export function getFeaturedFilters(): ChipFilter[] {
+  const present = new Set(getFeaturedItems().map((item: any) => domainOfItem(item)));
+  return present.has('aggtech') ? [...DOMAIN_FILTERS, AGG_FILTER] : [...DOMAIN_FILTERS];
+}
+
 /** 按物种频道的文章 */
 export function getSpeciesItems(species: string) {
   try {
@@ -70,6 +81,17 @@ export function getHotItems(species?: string) {
     return readJson(species ? `hot-items-${species}.json` : 'hot-items.json');
   } catch {
     return [];
+  }
+}
+
+/** 单个频道的规模信息（空态页展示信源数与采集时间） */
+export function getChannelStats(channel: string) {
+  try {
+    return readJson('channel-stats.json')[channel] as
+      | { items: number; sources: number; lastUpdated: string }
+      | undefined;
+  } catch {
+    return undefined;
   }
 }
 

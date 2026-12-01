@@ -12,9 +12,9 @@
     "sourceType": "微信公众号"
   },
   "sourceId": "wx_dji",
-  "species": "field",
+  "species": "general",
   "category": "aggtech",
-  "subcategory": "field",
+  "subcategory": "general",
   "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
   "qualityScore": 62,
   "multiSourceCount": 1,

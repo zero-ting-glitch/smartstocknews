@@ -12,9 +12,9 @@
     "sourceType": "行业新闻站"
   },
   "sourceId": "freshplaza",
-  "species": "general",
-  "category": "aggtech",
-  "subcategory": "general",
+  "species": "fruit",
+  "category": "crop",
+  "subcategory": "fruit",
   "techTags": "",
   "qualityScore": 70,
   "multiSourceCount": 1,

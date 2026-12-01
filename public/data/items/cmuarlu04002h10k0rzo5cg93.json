@@ -12,9 +12,9 @@
     "sourceType": "行业新闻站"
   },
   "sourceId": "agfundernews",
-  "species": "general",
-  "category": "aggtech",
-  "subcategory": "general",
+  "species": "aqua-freshwater,aqua-marine",
+  "category": "livestock",
+  "subcategory": "aquaculture",
   "techTags": "",
   "qualityScore": 61,
   "multiSourceCount": 1,

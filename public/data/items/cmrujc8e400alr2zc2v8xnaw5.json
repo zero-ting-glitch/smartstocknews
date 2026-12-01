@@ -12,9 +12,9 @@
     "sourceType": "微信公众号"
   },
   "sourceId": "wx_digits_agri",
-  "species": "field",
+  "species": "general",
   "category": "aggtech",
-  "subcategory": "field",
+  "subcategory": "general",
   "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
   "qualityScore": 74,
   "multiSourceCount": 1,

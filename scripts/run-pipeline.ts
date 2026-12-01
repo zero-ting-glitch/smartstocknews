@@ -14,6 +14,8 @@ import { feedMetadata, isMetadataOnlySource, needsAiAnalysis, parsePublishedAt, 
 import { initialSourceHealth, type SourceHealth } from '../src/lib/pipeline/source-health';
 import { recordSourceEvidence } from '../src/lib/pipeline/evidence';
 import { matchKeyword } from '../src/lib/pipeline/keyword-match';
+import { classifyItem } from '../src/lib/pipeline/classify';
+import { normalizeSpecies } from '../src/lib/taxonomy';
 
 const prisma = new PrismaClient();
 const CONCURRENCY = 5;
@@ -241,6 +243,105 @@ const AG_KEYWORDS = [
   '水产', '渔业', '鱼', '虾', '养殖池',
 ];
 
+// ========== 伴侣动物域预筛（SPEC 12.6） ==========
+// 与农业域完全隔离：不复用 AG_KEYWORDS，否则 breeding / field / cattle 等词
+// 会把宠物繁育、宠物场地文章误判为农业内容。
+// 判据是「技术主体存在性」，品类本身不设限（SPEC 12.5）。
+
+/** 主体维度：文章必须真的在讲伴侣动物 */
+const PET_SUBJECT_KEYWORDS = [
+  'pet', 'pets', 'dog', 'dogs', 'cat', 'cats', 'puppy', 'kitten', 'canine', 'feline',
+  'companion animal', 'pet owner', 'pet parent', 'pet industry',
+  'guinea pig', 'hamster', 'rabbit', 'ferret', 'hedgehog', 'chinchilla',
+  'parrot', 'budgie', 'cockatiel', 'songbird',
+  'reptile', 'snake', 'lizard', 'gecko', 'chameleon', 'tortoise', 'turtle', 'terrarium', 'vivarium',
+  'aquarium', 'fish tank', 'ornamental fish', 'koi', 'goldfish', 'discus', 'reef tank', 'shrimp tank',
+  'veterinary', 'vet clinic', 'veterinarian',
+  '宠物', '猫', '狗', '犬', '猫咪', '狗狗', '幼犬', '幼猫', '养宠', '宠主', '宠物主', '铲屎官',
+  '异宠', '爬宠', '蜥蜴', '守宫', '陆龟', '水龟', '蛇类',
+  '观赏鱼', '锦鲤', '金鱼', '龙鱼', '海水缸', '水族', '水族箱',
+  '鹦鹉', '仓鼠', '兔子', '龙猫', '豚鼠', '雪貂', '刺猬', '宠业',
+];
+
+/** 技术维度：复用通用技术词，再补消费级智能硬件的专有词 */
+const PET_TECH_KEYWORDS = [
+  'smart collar', 'collar', 'tracker', 'activity monitor', 'activity tracker',
+  'smart feeder', 'automatic feeder', 'feed dispenser', 'water fountain',
+  'litter box', 'litter robot', 'self-cleaning litter', 'treat dispenser',
+  'pet camera', 'smart bed', 'smart crate', 'pet door', 'microchip', 'rfid',
+  'pose estimation', 'behavior recognition', 'behaviour recognition',
+  'bark detection', 'audio classification', 'millimeter wave', 'radar sensor',
+  'thermal camera', 'biometric', 'heart rate variability', 'respiratory rate',
+  'telehealth', 'telemedicine', 'app-controlled',
+  '智能项圈', '定位器', '防丢', '自动喂食器', '喂食器', '饮水机', '智能猫砂盆', '猫砂盆',
+  '宠物摄像头', '陪伴机器人', '宠物机器人', '智能窝', '智能笼', '宠物门',
+  '行为识别', '姿态识别', '步态', '心率', '呼吸频率', '体温监测',
+  '毫米波', '芯片植入', '远程问诊', '在线问诊', '传感器', '物联网', '算法',
+];
+
+/**
+ * 强技术主体：设备 / 系统 / 产线级别。
+ * SOFT_EXCLUDE 命中时，必须有强技术词共现才放行 —— 这条规则让
+ * 「新款冻干粮」被挡、而「冻干产线上了视觉分拣」通过（SPEC 12.5）。
+ */
+const PET_STRONG_TECH_KEYWORDS = [
+  'automation', 'automated', 'robot', 'robotic', 'production line', 'sorting',
+  'machine vision', 'computer vision', 'inspection', 'sensor', 'device', 'software',
+  'platform', 'system', 'algorithm', 'iot', 'camera', 'monitor', 'monitoring',
+  'scanner', 'imaging', 'diagnostic', 'app',
+  '自动化', '机器人', '产线', '分拣', '视觉', '检测', '传感器', '设备', '系统', '平台', '算法', '软件',
+];
+
+/** 纯商业词：命中即拒，不看技术 */
+const PET_HARD_EXCLUDE = [
+  'franchise', 'store opening', 'retail chain', 'price war', 'market size',
+  'market share report', 'promotion', 'sale event', 'hiring', 'job opening',
+  'funeral', 'cremation', 'adoption event', 'pet auction',
+  '加盟', '门店开业', '连锁扩张', '价格战', '行情', '促销', '招聘', '殡葬', '火化', '领养活动', '活体交易',
+];
+
+/**
+ * 品类词：只有当全文没有强技术主体时才拒。
+ * 注意 feeder（喂食器）是技术词，绝不进这张表；只放「pet food」这类完整品类词。
+ */
+const PET_SOFT_EXCLUDE = [
+  'pet food', 'kibble', 'wet food', 'dry food', 'freeze-dried', 'jerky', 'pet treat',
+  'prescription diet', 'supplement', 'probiotic', 'vitamin', 'nutrition',
+  'vaccine', 'vaccination', 'dewormer', 'flea treatment', 'antibiotic', 'medication',
+  'grooming salon', 'boarding kennel',
+  '宠物粮', '主粮', '冻干', '罐头', '零食', '保健品', '营养膏', '益生菌', '维生素',
+  '疫苗', '驱虫', '药品', '抗生素', '洗护店', '寄养',
+];
+
+function hitAny(text: string, keywords: string[]): boolean {
+  return keywords.some((keyword) => matchKeyword(text, keyword));
+}
+
+function countHits(text: string, keywords: string[]): number {
+  let hits = 0;
+  for (const keyword of keywords) {
+    if (matchKeyword(text, keyword)) hits++;
+  }
+  return hits;
+}
+
+/**
+ * 伴侣动物域评分。返回 0 表示拒收。
+ * 先判硬排除（纯商业），再判技术主体，最后才看品类词 —— 顺序不能反。
+ */
+function smartCompanionScore(text: string): number {
+  if (hitAny(text, PET_HARD_EXCLUDE)) return 0;
+  if (!hitAny(text, PET_SUBJECT_KEYWORDS)) return 0;
+
+  const hitTech = hitAny(text, PET_TECH_KEYWORDS) || hitAny(text, TECH_KEYWORDS);
+  if (!hitTech) return 0;
+
+  // 品类词放行条件：必须有设备/系统级技术词共现
+  if (hitAny(text, PET_SOFT_EXCLUDE) && !hitAny(text, PET_STRONG_TECH_KEYWORDS)) return 0;
+
+  return countHits(text, [...PET_SUBJECT_KEYWORDS, ...PET_TECH_KEYWORDS, ...TECH_KEYWORDS]);
+}
+
 // 歧义词：匹配后需检查上下文，命中 negative patterns 则判定为非农业语义
 const AMBIGUOUS_KWS: Record<string, RegExp[]> = {
   layer: [/supply.chain.{0,15}layer/i, /management.{0,15}layer/i, /organizati.{0,15}layer/i, /layer.{0,15}(of the|of a|between)/i],
@@ -261,19 +362,30 @@ function smartAgScore(text: string): number {
 
 const SMART_AG_THRESHOLD = 2; // 技术+农业各至少1个，总命中至少2个（宁可放过边缘，不可漏掉智慧农业）
 
-function preFilterItems(items: any[]): { accepted: any[]; rejected: any[] } {
+/**
+ * 预筛按信源所属域分流（SPEC 12.6）。
+ * 农业域走技术词×农业词，伴侣动物域走技术词×伴侣动物词 + 硬排除。
+ * domainOf 由调用方用 sources.json 的 defaultCategory 建好，缺省视为农业域。
+ */
+function preFilterItems(
+  items: any[],
+  domainOf: (sourceId: string) => string = () => 'aggtech',
+): { accepted: any[]; rejected: any[]; rejectedByDomain: Record<string, number> } {
   const accepted: any[] = [];
   const rejected: any[] = [];
+  const rejectedByDomain: Record<string, number> = { agri: 0, companion: 0 };
   for (const item of items) {
     const text = `${item.titleEn || ''} ${item.contentFull || ''} ${item.contentHtml || ''}`;
-    const score = smartAgScore(text);
+    const isCompanion = domainOf(item.sourceId) === 'companion';
+    const score = isCompanion ? smartCompanionScore(text) : smartAgScore(text);
     if (score >= SMART_AG_THRESHOLD) {
       accepted.push(item);
     } else {
       rejected.push(item);
+      rejectedByDomain[isCompanion ? 'companion' : 'agri']++;
     }
   }
-  return { accepted, rejected };
+  return { accepted, rejected, rejectedByDomain };
 }
 
 // ========== 全文爬取 ==========
@@ -356,14 +468,49 @@ interface AnalysisResult {
   novelty: number;
   readability: number;
   actionability: number;
-  subcategory?: string;
+  /** 频道键，落库到 subcategory（见 taxonomy.ts） */
+  channel?: string;
+  /** 物种标签，逗号分隔最多两个，落库到 species */
+  species?: string;
   titleZh?: string;
   summaryZh: string;
   translationZh?: string;
   featuredReason: string;
 }
 
-async function analyzeItem(titleEn: string, content?: string, metadataOnly = false): Promise<AnalysisResult> {
+/**
+ * 频道 → 物种候选对照，写进 prompt 让 AI 输出自洽。
+ * AI 仍可能越界，落库前由 normalizeSpecies 纠正（SPEC 12.3）。
+ */
+const CHANNEL_SPECIES_HINT = `- swine-poultry → pig（猪）或 poultry（禽）
+- cattle-sheep → cattle（牛）或 sheep（羊）
+- aquaculture → aqua-freshwater（淡水养殖）或 aqua-marine（海水养殖）
+- field → field；fruit → fruit；horticulture → horticulture
+- dog-cat → dog（犬）或 cat（猫）
+- aquatics → fish（观赏鱼）
+- exotic → reptile（爬宠）或 bird（鸟）或 small-mammal（小宠）
+- general → general`;
+
+const AGRI_CHANNEL_GUIDE = `- swine-poultry：猪业或禽业养殖（自动饲喂、环控、健康监测、屠宰加工自动化）
+- cattle-sheep：牛业或羊业养殖（含奶牛、肉牛、羊）
+- aquaculture：水产养殖（淡水或海水，鱼虾贝藻）
+- field：大田作物（玉米、小麦、水稻、大豆等）
+- fruit：果蔬种植
+- horticulture：温室、花卉、苗圃、植物工厂
+- general：跨品类或无法归入`;
+
+const COMPANION_CHANNEL_GUIDE = `- dog-cat：猫犬智能硬件与健康科技
+- aquatics：观赏鱼与水族设备
+- exotic：爬宠、鸟类、小宠（兔、仓鼠、龙猫等）
+- general：跨品类`;
+
+async function analyzeItem(
+  titleEn: string,
+  content?: string,
+  metadataOnly = false,
+  domain: string = 'aggtech',
+): Promise<AnalysisResult> {
+  const isCompanion = domain === 'companion';
   const contentSnippet = content ? content.slice(0, metadataOnly ? 500 : 10000) : '';
   const isChinese = hasChinese(contentSnippet || titleEn);
   const wantsTranslation = !isChinese && !metadataOnly && contentSnippet.length >= 100;
@@ -377,20 +524,36 @@ async function analyzeItem(titleEn: string, content?: string, metadataOnly = fal
   const metadataGuard = metadataOnly ? `
 材料限制：只有标题和来源摘要。不得补写材料中不存在的数据、结论、引语或事件细节。
 摘要应忠实概括已有材料；材料不足时明确写“现有摘要未说明”，不要推测。` : '';
-  const prompt = `你是智慧农业行业资深编辑。对以下新闻进行分析。
+  const editorRole = isCompanion
+    ? '伴侣动物科技（宠物智能硬件与数字化健康）资深编辑'
+    : '智慧农业行业资深编辑';
+  const relevanceHint = isCompanion
+    ? 'relevance 相关性（与宠物智能硬件、数字化健康科技的关联度）'
+    : 'relevance 相关性';
+  const channelList = isCompanion
+    ? 'dog-cat|aquatics|exotic|general'
+    : 'swine-poultry|cattle-sheep|aquaculture|field|fruit|horticulture|general';
+  const channelGuide = isCompanion ? COMPANION_CHANNEL_GUIDE : AGRI_CHANNEL_GUIDE;
+
+  const prompt = `你是${editorRole}。对以下新闻进行分析。
 
 标题: ${titleEn}
 ${contentSnippet ? `来源材料: ${contentSnippet}` : '来源材料: 仅有标题'}
 ${metadataGuard}
-评分维度（每项0-100）：relevance 相关性、importance 重要性、novelty 新颖性、readability 信息质量、actionability 实践价值。
+评分维度（每项0-100）：${relevanceHint}、importance 重要性、novelty 新颖性、readability 信息质量、actionability 实践价值。
 材料越少，readability 和 actionability 越应保守，不得因标题夸张而给高分。
 
-subcategory 只能是 pig|poultry|cattle|sheep|field|fruit|horticulture|general。
+channel 只能是 ${channelList}，含义：
+${channelGuide}
+
+species 按 channel 从下表选，可多选（逗号分隔，最多2个）：
+${CHANNEL_SPECIES_HINT}
 ${fullTranslationSection}
 返回 JSON：
 {
   "relevance": 0, "importance": 0, "novelty": 0, "readability": 0, "actionability": 0,
-  "subcategory": "general",
+  "channel": "general",
+  "species": "general",
 ${titleZhField}  "summaryZh": "中文摘要，忠实于所给材料，通常80-150字",
 ${translationField}  "featuredReason": "推荐理由；材料不足时说明适合跟踪的原因"
 }`;
@@ -405,20 +568,38 @@ ${translationField}  "featuredReason": "推荐理由；材料不足时说明适�
 }
 
 /**
- * Stage 1 语义筛选：轻量 AI 调用判断文章是否与智慧畜牧相关
+ * Stage 1 语义筛选：轻量 AI 调用判断文章是否属于对应域
  * 只在通过后才进入 Stage 2 完整评分+翻译，节省 token
  * API 失败时默认通过（保守侧，不漏文章）
+ * 伴侣动物域的判据是「技术主体存在性，品类不限」（SPEC 12.5）
  */
-async function screeningEvaluate(titleEn: string, content?: string): Promise<boolean> {
+async function screeningEvaluate(titleEn: string, content?: string, domain: string = 'aggtech'): Promise<boolean> {
   const snippet = content ? content.slice(0, 1500) : '';
-  const prompt = `判断这篇新闻是否与智慧农业或智慧畜牧相关。
+  const isCompanion = domain === 'companion';
+  const criteria = isCompanion ? `相关：属于伴侣动物科技，且文中存在技术主体（设备/算法/软件/平台/数据系统），品类不限：
+  - 智能硬件：智能项圈、定位器、自动喂食器、饮水机、智能猫砂盆、宠物摄像头、陪伴机器人、智能窝
+  - 健康检测设备：活动量、心率、呼吸、体温、步态、便检设备、影像AI
+  - 数字化系统：宠物医院信息系统、在线问诊平台、活体交易/领养平台、保险定损算法
+  - 产线设备：宠粮/用品生产线的自动化、视觉分拣、质量检测
+  - 覆盖猫犬、观赏鱼水族、爬宠、鸟类、小宠（兔/仓鼠/龙猫等）
 
-相关：在养殖业或种植业中应用科技，包括但不限于：
+不相关：没有技术主体，只在讲买卖和服务：
+  - 新款主粮/零食/冻干/保健品的配方或评测
+  - 门店经营、加盟扩张、促销活动、价格行情
+  - 纯市场数据报告、消费趋势分析
+  - 非电子用品（牵引绳、猫爬架、窝垫）
+  - 殡葬、领养活动、活体拍卖` : `相关：在养殖业或种植业中应用科技，包括但不限于：
   - 畜牧科技：自动饲喂、机器人挤奶、智能环控、精准畜牧、健康监测、疾病检测、行为分析、体重估算、育种基因、基因组学、畜舍自动化、粪污处理技术、饲料优化、动物福利监测
+  - 水产养殖：循环水养殖、网箱、投饵自动化、水质监测、鱼病检测
   - 种植科技：精准农业、自动驾驶拖拉机、喷洒无人机、除草机器人、温室自动化、植物工厂、水培、灌溉自动化、变量施肥、作物监测
   - 通用农业科技：IoT、AI、机器学习、计算机视觉、机器人、无人机、传感器、数据分析、数字孪生、区块链溯源、遥测、卫星遥感
 
-不相关：纯市场价格行情、大宗商品交易、不带科技视角的消费者趋势报道、纯政策法规解读（不含技术）、食品零售促销、美食/烹饪内容、纯财经投资新闻（不含农业科技公司）、非农业的科技新闻（智慧城市/医疗/金融/零售等）
+不相关：纯市场价格行情、大宗商品交易、不带科技视角的消费者趋势报道、纯政策法规解读（不含技术）、食品零售促销、美食/烹饪内容、纯财经投资新闻（不含农业科技公司）、非农业的科技新闻（智慧城市/医疗/金融/零售等）`;
+
+  const domainName = isCompanion ? '伴侣动物科技（宠物智能硬件与数字化健康）' : '智慧农业或智慧畜牧';
+  const prompt = `判断这篇新闻是否与${domainName}相关。
+
+${criteria}
 
 标题: ${titleEn}
 ${snippet ? `内容: ${snippet}` : ''}
@@ -454,54 +635,7 @@ async function continueTranslation(
   return continuation.trim() ? `${cleanPartial}\n\n${continuation.trim()}` : partialTranslation;
 }
 
-const VALID_SUBCATEGORIES = ['pig', 'poultry', 'cattle', 'sheep', 'field', 'fruit', 'horticulture', 'general'];
-const SUBCATEGORY_TO_CATEGORY: Record<string, string> = {
-  pig: 'livestock', poultry: 'livestock', cattle: 'livestock', sheep: 'livestock',
-  field: 'crop', fruit: 'crop', horticulture: 'crop',
-  general: 'aggtech',
-};
-
-function classifyItem(item: any, source: any, aiSubcategory?: string): { category: string; subcategory: string } {
-  // 优先用 AI 返回的分类
-  if (aiSubcategory && VALID_SUBCATEGORIES.includes(aiSubcategory)) {
-    return { category: SUBCATEGORY_TO_CATEGORY[aiSubcategory], subcategory: aiSubcategory };
-  }
-
-  // 回退：source.category 大类 + defaultSubcategory
-  if (source.category === 'livestock') {
-    return { category: 'livestock', subcategory: source.defaultSubcategory || 'cattle' };
-  }
-  if (source.category === 'crop') {
-    return { category: 'crop', subcategory: source.defaultSubcategory || 'field' };
-  }
-
-  // 回退：关键词匹配
-  const text = `${item.titleEn || ''} ${item.contentHtml || ''} ${item.contentFull || ''}`.toLowerCase();
-
-  if (text.includes('pig') || text.includes('hog') || text.includes('swine') || text.includes('pork')) {
-    return { category: 'livestock', subcategory: 'pig' };
-  }
-  if (text.includes('poultry') || text.includes('chicken') || text.includes('broiler') || text.includes('egg')) {
-    return { category: 'livestock', subcategory: 'poultry' };
-  }
-  if (text.includes('cattle') || text.includes('beef') || text.includes('dairy') || text.includes('cow')) {
-    return { category: 'livestock', subcategory: 'cattle' };
-  }
-  if (text.includes('sheep') || text.includes('lamb') || text.includes('wool')) {
-    return { category: 'livestock', subcategory: 'sheep' };
-  }
-  if (text.includes('corn') || text.includes('wheat') || text.includes('soybean') || text.includes('rice') || text.includes('grain')) {
-    return { category: 'crop', subcategory: 'field' };
-  }
-  if (text.includes('fruit') || text.includes('vegetable') || text.includes('harvest') || text.includes('orchard')) {
-    return { category: 'crop', subcategory: 'fruit' };
-  }
-  if (text.includes('greenhouse') || text.includes('nursery') || text.includes('floriculture') || text.includes('horticulture')) {
-    return { category: 'crop', subcategory: 'horticulture' };
-  }
-
-  return { category: 'aggtech', subcategory: 'general' };
-}
+// 分类收敛逻辑已抽到 src/lib/pipeline/classify.ts，与 resume-ai / fix-articles 共用。
 
 // ========== 主流程 ==========
 async function main() {
@@ -703,6 +837,11 @@ async function main() {
       exclude: (source.excludeKeywords || '').split('|').map((k: string) => k.trim().toLowerCase()),
     };
   }
+  // 预筛按信源所属域分流（SPEC 12.6）：伴侣动物源走宠物判据，其余走农业判据
+  const sourceDomainMap = new Map<string, string>(
+    config.sources.map((source: any) => [source.id, source.defaultCategory || 'aggtech']),
+  );
+  const sourceDomainOf = (sourceId: string) => sourceDomainMap.get(sourceId) || 'aggtech';
   let demoted = 0;
   if (scrapedIds.length > 0) {
     const existingItems = await prisma.item.findMany({
@@ -735,11 +874,11 @@ async function main() {
   if (scrapedIds.length > 0) {
     const allRelevant = await prisma.item.findMany({
       where: { id: { in: scrapedIds }, isRelevant: true },
-      select: { id: true, titleEn: true, contentFull: true, contentHtml: true },
+      select: { id: true, sourceId: true, titleEn: true, contentFull: true, contentHtml: true },
     });
-    const { accepted: preAccepted, rejected: preRejected } = preFilterItems(allRelevant);
+    const { accepted: preAccepted, rejected: preRejected, rejectedByDomain } = preFilterItems(allRelevant, sourceDomainOf);
     if (preRejected.length > 0) {
-      console.log(`  预筛淘汰 ${preRejected.length} 条（技术+农业关键词不足 ${SMART_AG_THRESHOLD} 个）`);
+      console.log(`  预筛淘汰 ${preRejected.length} 条（农业域 ${rejectedByDomain.agri} / 伴侣动物域 ${rejectedByDomain.companion}，两域均需技术+主体各命中 1 个、总计 ≥ ${SMART_AG_THRESHOLD}）`);
       for (const item of preRejected) {
         await prisma.item.update({
           where: { id: item.id },
@@ -793,9 +932,10 @@ async function main() {
   for (const item of validForAI) {
     try {
       const metadataOnly = skipScrapeSourceIds.has(item.sourceId);
+      const itemDomain = sourceDomainOf(item.sourceId);
       // 元数据源明确忽略数据库里的历史全文，不让旧数据改变新策略。
       const contentForAI = metadataOnly ? item.contentHtml || item.titleEn : item.contentFull || item.contentHtml || item.titleEn;
-      const shouldInclude = await screeningEvaluate(item.titleEn, contentForAI);
+      const shouldInclude = await screeningEvaluate(item.titleEn, contentForAI, itemDomain);
       if (!shouldInclude) {
         await prisma.item.update({ where: { id: item.id }, data: { isRelevant: false, techTags: 'ai_rejected' } });
         rejected++;
@@ -803,7 +943,7 @@ async function main() {
         continue;
       }
 
-      const result = await analyzeItem(item.titleEn, contentForAI, metadataOnly);
+      const result = await analyzeItem(item.titleEn, contentForAI, metadataOnly, itemDomain);
       let translation = metadataOnly ? '' : result.translationZh || '';
       const isContentChinese = hasChinese(contentForAI || item.titleEn);
       if (!metadataOnly && !isContentChinese) {
@@ -825,7 +965,9 @@ async function main() {
         readability: result.readability, actionability: result.actionability,
       };
       const qualityScore = calculateQualityScore(scores, item.source.tier, item.multiSourceCount);
-      const { category, subcategory } = classifyItem(item, item.source, result.subcategory);
+      const { category, subcategory } = classifyItem(item, item.source, result.channel);
+      // 物种标签独立赋值：旧逻辑 species = subcategory 会把「猪禽」写进卡片标签
+      const species = normalizeSpecies(result.species, subcategory);
       await prisma.item.update({
         where: { id: item.id },
         data: {
@@ -833,7 +975,7 @@ async function main() {
           translationZh: metadataOnly ? null : translation || null,
           featuredReason: result.featuredReason, qualityScore,
           isHot: isHot(qualityScore, item.multiSourceCount, item.publishedAt),
-          category, subcategory, species: subcategory || item.species,
+          category, subcategory, species,
         },
       });
       processed++;

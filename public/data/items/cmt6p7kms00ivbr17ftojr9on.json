@@ -12,9 +12,9 @@
     "sourceType": "行业新闻站"
   },
   "sourceId": "thepigsite",
-  "species": "general",
-  "category": "aggtech",
-  "subcategory": "general",
+  "species": "pig,poultry",
+  "category": "livestock",
+  "subcategory": "swine-poultry",
   "techTags": "",
   "qualityScore": 51,
   "multiSourceCount": 1,

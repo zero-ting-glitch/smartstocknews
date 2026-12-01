@@ -12,9 +12,9 @@
     "sourceType": "行业新闻站"
   },
   "sourceId": "precisionag",
-  "species": "general",
-  "category": "aggtech",
-  "subcategory": "general",
+  "species": "field",
+  "category": "crop",
+  "subcategory": "field",
   "techTags": "",
   "qualityScore": 70,
   "multiSourceCount": 1,

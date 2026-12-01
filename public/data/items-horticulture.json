@@ -394,7 +394,7 @@
     "techTags": "",
     "qualityScore": 77,
     "multiSourceCount": 1,
-    "isFeatured": false,
+    "isFeatured": true,
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-07-01T16:00:00.000Z"
@@ -475,6 +475,31 @@
     "publishedAt": "2026-06-16T07:00:00.000Z"
   },
   {
+    "id": "cmrujc801009br2zco1skff7u",
+    "titleEn": "【论文精选204】面向平菇生长管理的多任务分割与深度预测模型",
+    "titleZh": "【论文精选204】面向平菇生长管理的多任务分割与深度预测模型",
+    "summaryZh": "本文提出MushroomSegDepth多任务模型，通过联合学习蘑菇区域分割与深度估计，从RGB图像中获取平菇菌盖厚度、体积等几何信息，以支持生长监测与采收决策。模型以ConvNeXt为编码器，参数量仅35M，推理速度9.4ms/幅，在测试集上分割IoU达0.935，深度RMSE为26.1mm，显著优于通用单目深度估计模型。研究还发现深度变化趋势可有效指示蘑菇成熟度转折点，为智慧种植中的自动化采收提供量化依据。",
+    "featuredReason": "该研究将多任务深度学习与农业场景深度估计结合，解决了RGB图像缺乏几何信息的痛点，为智慧种植中的生长监测和采收决策提供了可量化的新方法，对畜牧养殖中类似形态监测场景具有借鉴意义。",
+    "url": "https://mp.weixin.qq.com/s/511ictgwfnjZwjv3Apb_7Q",
+    "source": {
+      "name": "绿水智慧农业",
+      "nameZh": "绿水智慧农业",
+      "tier": "T1",
+      "sourceType": "微信公众号"
+    },
+    "sourceId": "wx_lvshui",
+    "species": "horticulture",
+    "category": "crop",
+    "subcategory": "horticulture",
+    "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
+    "qualityScore": 84,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-04-17T08:26:00.000Z"
+  },
+  {
     "id": "cmrujc8ar00a9r2zcp0r5e8ag",
     "titleEn": "园艺盛会启幕｜中环易达E2A29，赴一场行业之约",
     "titleZh": "园艺盛会启幕｜中环易达E2A29，赴一场行业之约",
@@ -489,7 +514,7 @@
     },
     "sourceId": "wx_zhonghuanyida",
     "species": "horticulture",
-    "category": "aggtech",
+    "category": "crop",
     "subcategory": "horticulture",
     "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
     "qualityScore": 70,
@@ -514,7 +539,7 @@
     },
     "sourceId": "wx_zhonghuanyida",
     "species": "horticulture",
-    "category": "aggtech",
+    "category": "crop",
     "subcategory": "horticulture",
     "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
     "qualityScore": 70,

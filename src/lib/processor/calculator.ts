@@ -11,6 +11,8 @@ export interface RankableItem {
   id: string;
   qualityScore: number;
   source: { tier: string };
+  /** 域：精选按域分别计算，避免宠物内容挤占农业精选名额（SPEC 12.7） */
+  category?: string;
 }
 
 /** 精选是内容质量门槛 + tier 内限量，不再由组件自行猜测。 */
@@ -20,6 +22,12 @@ export const TIER_PERCENTILE: Record<string, number> = {
   'T1.5': 0.20,
   T2: 0.15,
 };
+/**
+ * 小样本保护：分组后某 tier 样本不足这个数时，百分位会严重失真
+ * （20 篇取前 30% = 6 篇），改为只用更高的绝对阈值，不设名额。
+ */
+export const FEATURED_MIN_SAMPLE = 10;
+export const FEATURED_SMALL_SAMPLE_THRESHOLD = 80;
 
 const TIER_BONUS: Record<string, number> = { T1: 4, 'T1.5': 2, T2: 0 };
 
@@ -79,18 +87,35 @@ export function isHot(
   return qualityScore >= 82 || multiSourceCount >= 2;
 }
 
-/** 唯一的精选计算入口，列表与详情共用同一批结果。 */
+/**
+ * 唯一的精选计算入口，列表与详情共用同一批结果。
+ *
+ * v2 起按「域 + tier」分组：畜牧业、种植业、伴侣动物各自取自己的百分位，
+ * 共享同一套评分与 tier 机制但不跨域抢名额（SPEC 12.7）。
+ * 「全部」页不参与计算，直接取各域精选的并集，否则会出现
+ * 「在全部里是精选、在自己域里不是」的自相矛盾。
+ */
 export function selectFeaturedIds<T extends RankableItem>(items: T[]): Set<string> {
-  const byTier = new Map<string, T[]>();
+  const byGroup = new Map<string, T[]>();
   for (const item of items) {
-    const tier = item.source.tier;
-    const group = byTier.get(tier) ?? [];
+    const groupKey = `${item.category || 'aggtech'}|${item.source.tier}`;
+    const group = byGroup.get(groupKey) ?? [];
     group.push(item);
-    byTier.set(tier, group);
+    byGroup.set(groupKey, group);
   }
 
   const selected = new Set<string>();
-  for (const [tier, group] of byTier) {
+  for (const [groupKey, group] of byGroup) {
+    const tier = groupKey.split('|')[1] ?? 'T2';
+
+    // 小样本：百分位失真，只用更严格的绝对阈值
+    if (group.length < FEATURED_MIN_SAMPLE) {
+      for (const item of group) {
+        if (item.qualityScore >= FEATURED_SMALL_SAMPLE_THRESHOLD) selected.add(item.id);
+      }
+      continue;
+    }
+
     const quota = Math.max(1, Math.floor(group.length * (TIER_PERCENTILE[tier] ?? 0.15)));
     const ranked = [...group].sort((a, b) => b.qualityScore - a.qualityScore || a.id.localeCompare(b.id));
     for (const item of ranked.slice(0, quota)) {

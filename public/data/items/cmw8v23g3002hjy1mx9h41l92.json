@@ -12,9 +12,9 @@
     "sourceType": "行业新闻站"
   },
   "sourceId": "agfundernews",
-  "species": "field",
-  "category": "crop",
-  "subcategory": "field",
+  "species": "general",
+  "category": "aggtech",
+  "subcategory": "general",
   "techTags": "",
   "qualityScore": 59,
   "multiSourceCount": 1,

@@ -12,9 +12,9 @@
     "sourceType": "行业新闻站"
   },
   "sourceId": "farmprogress",
-  "species": "general",
-  "category": "aggtech",
-  "subcategory": "general",
+  "species": "field",
+  "category": "crop",
+  "subcategory": "field",
   "techTags": "",
   "qualityScore": 77,
   "multiSourceCount": 1,

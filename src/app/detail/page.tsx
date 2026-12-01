@@ -1,17 +1,17 @@
 'use client';
 
 import { useSearchParams } from 'next/navigation';
-import { useState, useEffect, Suspense } from 'react';
+import { Suspense, useEffect, useState, type ReactNode, type SyntheticEvent } from 'react';
 import { Sidebar } from '@/components/Sidebar';
+import { ShareDialog } from '@/components/ShareDialog';
 import { BASE_PATH } from '@/lib/config';
-import { speciesNames, speciesColors, sourceTypeEmoji } from '@/lib/utils';
-import { ReactNode } from 'react';
+import { speciesNames } from '@/lib/utils';
+import './detail.css';
 
 function renderBoldText(text: string): ReactNode[] {
-  const parts = text.split(/(\*\*.*?\*\*)/g);
-  return parts.map((part, i) => {
+  return text.split(/(\*\*.*?\*\*)/g).map((part, index) => {
     if (part.startsWith('**') && part.endsWith('**')) {
-      return <strong key={i}>{part.slice(2, -2)}</strong>;
+      return <strong key={index}>{part.slice(2, -2)}</strong>;
     }
     return part;
   });
@@ -38,74 +38,125 @@ interface ItemDetail {
   author: string;
 }
 
-/* ===== 图片分类与布局引擎 ===== */
-
 type ImgKind = 'decor' | 'small' | 'big';
 
 interface ClassifiedImg {
   url: string;
   kind: ImgKind;
-  ratio: number; // w / h
+  ratio: number;
 }
 
-/** 仅从 URL 判断装饰图（头像/logo/icon/追踪像素/栏目品牌图等） */
 function isDecorByUrl(url: string): boolean {
-  const u = url.toLowerCase();
-  return /avatar|logo|icon|sprite|pixel|tracking|badge|button|emoji|blank|spacer|1x1|favicon|gravatar|the-signal|banner|header-|wordmark|brand/.test(u);
+  const value = url.toLowerCase();
+  return /avatar|logo|icon|sprite|pixel|tracking|badge|button|emoji|blank|spacer|1x1|favicon|gravatar|the-signal|banner|header-|wordmark|brand/.test(value);
 }
 
-/** 依据加载后的真实尺寸分类 */
-function classifyBySize(url: string, w: number, h: number): ImgKind {
+function classifyBySize(url: string, width: number, height: number): ImgKind {
   if (isDecorByUrl(url)) return 'decor';
-  if (w < 200 || h < 120) return 'decor';
-  const ratio = w / h;
-  // 极端比例：细长 banner / 竖长条
+  if (width < 200 || height < 120) return 'decor';
+  const ratio = width / height;
   if (ratio > 5 || ratio < 0.35) return 'decor';
-  if (w < 420) return 'small';
+  if (width < 420) return 'small';
   return 'big';
 }
 
-type GalleryLayout =
-  | { type: 'hero'; hero: ClassifiedImg; rest: ClassifiedImg[] }
-  | { type: 'duo'; imgs: ClassifiedImg[] }
-  | { type: 'duo-plus'; bigs: ClassifiedImg[]; smalls: ClassifiedImg[] }
-  | { type: 'pin'; big: ClassifiedImg; smalls: ClassifiedImg[] }
-  | { type: 'small-row'; imgs: ClassifiedImg[] }
-  | { type: 'masonry'; imgs: ClassifiedImg[] };
+function BackIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M19 12H5m6-6-6 6 6 6" />
+    </svg>
+  );
+}
 
-function decideLayout(imgs: ClassifiedImg[]): GalleryLayout | null {
-  if (imgs.length === 0) return null;
-  const bigs = imgs.filter((i) => i.kind === 'big');
-  const smalls = imgs.filter((i) => i.kind === 'small');
+function ShareIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="18" cy="5" r="2.5" />
+      <circle cx="6" cy="12" r="2.5" />
+      <circle cx="18" cy="19" r="2.5" />
+      <path d="m8.2 10.8 7.6-4.5M8.2 13.2l7.6 4.5" />
+    </svg>
+  );
+}
 
-  if (imgs.length === 1) {
-    const only = imgs[0];
-    return only.kind === 'big'
-      ? { type: 'hero', hero: only, rest: [] }
-      : { type: 'small-row', imgs: [only] };
-  }
+function SparkIcon() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3Z" />
+      <path d="m18.5 16 .8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2Z" />
+    </svg>
+  );
+}
 
-  if (imgs.length === 2) {
-    if (bigs.length === 2) return { type: 'duo', imgs };
-    if (bigs.length === 1) return { type: 'pin', big: bigs[0], smalls };
-    return { type: 'small-row', imgs };
-  }
+function ArticleFacts({
+  item,
+  species,
+  onShare,
+  compact = false,
+}: {
+  item: ItemDetail;
+  species: string[];
+  onShare: () => void;
+  compact?: boolean;
+}) {
+  const score = Math.max(0, Math.min(100, item.qualityScore || 0));
+  const category = species.map((value) => speciesNames[value] || value).join('、') || '综合';
 
-  if (imgs.length === 3) {
-    if (bigs.length === 3) return { type: 'masonry', imgs };
-    if (bigs.length === 2) {
-      // 2 大 1 小：两大并排 duo，小图在下居中
-      return { type: 'duo-plus', bigs, smalls };
-    }
-    if (bigs.length === 1) return { type: 'pin', big: bigs[0], smalls };
-    return { type: 'small-row', imgs };
-  }
+  return (
+    <div className={`article-facts${compact ? ' article-facts-compact' : ''}`}>
+      <div className="article-facts-heading">文章信息</div>
+      <div className="article-source-block">
+        <span>信源</span>
+        <strong>{item.source.nameZh || item.source.name}</strong>
+        <small>{item.source.sourceType}</small>
+      </div>
+      <dl className="article-facts-list">
+        <div>
+          <dt>推荐等级</dt>
+          <dd><span className={`article-tier article-tier-${item.source.tier.toLowerCase().replace('.', '')}`}>{item.source.tier}</span></dd>
+        </div>
+        <div className="article-score-row">
+          <dt>质量分</dt>
+          <dd><strong>{Math.round(score)}</strong><span>/ 100</span></dd>
+        </div>
+        <div>
+          <dt>分类</dt>
+          <dd>{category}</dd>
+        </div>
+      </dl>
+      <div className="article-score-track" aria-hidden="true">
+        <span style={{ transform: `scaleX(${score / 100})` }} />
+      </div>
+      {item.isFeatured && (
+        <div className="article-selected-note"><SparkIcon />本文入选精选</div>
+      )}
+      <button type="button" className="article-share-button" onClick={onShare}>
+        <ShareIcon />分享文章
+      </button>
+    </div>
+  );
+}
 
-  // ≥4 张：大图领衔 hero + 其余 masonry
-  if (bigs.length >= 1) {
-    return { type: 'hero', hero: bigs[0], rest: [...bigs.slice(1), ...smalls] };
-  }
-  return { type: 'masonry', imgs };
+function FeaturedReason({ reason, mobile = false }: { reason: string; mobile?: boolean }) {
+  return (
+    <section className={`article-reason-card${mobile ? ' article-reason-mobile' : ''}`} aria-label="精选理由">
+      <span className="article-reason-quote" aria-hidden="true">“</span>
+      <div className="article-reason-label"><SparkIcon />精选理由</div>
+      <p>{reason}</p>
+      <div className="article-reason-footer">为什么值得读</div>
+    </section>
+  );
+}
+
+function DetailState({ children }: { children: ReactNode }) {
+  return (
+    <>
+      <Sidebar />
+      <main className="flex-1 min-h-screen" style={{ background: 'var(--bg-main)' }}>
+        <div className="article-page"><div className="article-state">{children}</div></div>
+      </main>
+    </>
+  );
 }
 
 function DetailContent() {
@@ -117,12 +168,13 @@ function DetailContent() {
   const [imgDims, setImgDims] = useState<Record<string, { w: number; h: number }>>({});
   const [imgFailed, setImgFailed] = useState<Record<string, boolean>>({});
   const [lightbox, setLightbox] = useState<string | null>(null);
+  const [shareOpen, setShareOpen] = useState(false);
+  const [shareUrl, setShareUrl] = useState('');
 
-  // lightbox：ESC 关闭 + 锁定滚动
   useEffect(() => {
     if (!lightbox) return;
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setLightbox(null);
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setLightbox(null);
     };
     document.addEventListener('keydown', onKey);
     document.body.style.overflow = 'hidden';
@@ -140,11 +192,13 @@ function DetailContent() {
         if (!response.ok) throw new Error('Not found');
         return response.json() as Promise<ItemDetail>;
       })
-      .then(data => {
+      .then((data) => {
         if (!active) return;
         setImgDims({});
         setImgFailed({});
         setLightbox(null);
+        setShareOpen(false);
+        setShowOriginal(false);
         setItem(data);
       })
       .catch(() => { if (active) setItem(null); })
@@ -153,325 +207,194 @@ function DetailContent() {
   }, [id]);
 
   if (!id || !/^[a-zA-Z0-9_-]+$/.test(id)) {
-    return (
-      <>
-        <Sidebar />
-        <main className="flex-1 min-h-screen" style={{ background: 'var(--bg-main)' }}>
-          <div className="detail-page">
-            <div className="detail-not-found">
-              <h2>请从文章列表进入</h2>
-              <a href={`${BASE_PATH}/`}>返回首页</a>
-            </div>
-          </div>
-        </main>
-      </>
-    );
+    return <DetailState><div><h2>请从文章列表进入</h2><a href={`${BASE_PATH}/`}>返回首页</a></div></DetailState>;
   }
-
-  if (loading) {
-    return (
-      <>
-        <Sidebar />
-        <main className="flex-1 min-h-screen" style={{ background: 'var(--bg-main)' }}>
-          <div className="detail-page">
-            <div className="detail-loading">加载中...</div>
-          </div>
-        </main>
-      </>
-    );
-  }
-
+  if (loading) return <DetailState>加载中...</DetailState>;
   if (!item) {
-    return (
-      <>
-        <Sidebar />
-        <main className="flex-1 min-h-screen" style={{ background: 'var(--bg-main)' }}>
-          <div className="detail-page">
-            <div className="detail-not-found">
-              <h2>文章未找到</h2>
-              <a href={`${BASE_PATH}/`}>返回首页</a>
-            </div>
-          </div>
-        </main>
-      </>
-    );
+    return <DetailState><div><h2>文章未找到</h2><a href={`${BASE_PATH}/`}>返回首页</a></div></DetailState>;
   }
 
   const species = item.species.split(',').filter(Boolean);
-  const contentParagraphs = item.contentFull
-    ? item.contentFull.split(/\n{2,}/).filter(Boolean)
-    : [];
-
+  const contentParagraphs = item.contentFull ? item.contentFull.split(/\n{2,}/).filter(Boolean) : [];
   const translationParagraphs = (() => {
     if (!item.translationZh) return [];
-    let paras = item.translationZh.split(/\n{2,}/).filter(Boolean);
-    if (paras.length <= 1) {
-      paras = item.translationZh.split(/\n/).filter(Boolean);
-    }
-    if (paras.length <= 1 && item.translationZh.length > 200) {
+    let paragraphs = item.translationZh.split(/\n{2,}/).filter(Boolean);
+    if (paragraphs.length <= 1) paragraphs = item.translationZh.split(/\n/).filter(Boolean);
+    if (paragraphs.length <= 1 && item.translationZh.length > 200) {
       const sentences = item.translationZh.split(/(?<=[。！？])/);
-      paras = [];
-      for (let i = 0; i < sentences.length; i += 3) {
-        paras.push(sentences.slice(i, i + 3).join(''));
+      paragraphs = [];
+      for (let index = 0; index < sentences.length; index += 3) {
+        paragraphs.push(sentences.slice(index, index + 3).join(''));
       }
     }
-    return paras;
+    return paragraphs;
   })();
 
-  /* ===== 图片分类：乐观渲染，渐进修正 ===== */
-  const rawImgs = [...new Set(item.images || [])].filter(
-    (img): img is string => typeof img === 'string' && img.startsWith('http')
+  const rawImages = [...new Set(item.images || [])].filter(
+    (image): image is string => typeof image === 'string' && image.startsWith('http'),
   );
-  // URL 可判定装饰图的直接过滤；裂图只藏它自己
-  const candidateImgs = rawImgs.filter((u) => !isDecorByUrl(u) && !imgFailed[u]);
-
-  /**
-   * 分类策略：
-   * - 已有真实尺寸 → 精确分类（decor 摘除、small/big）
-   * - 未加载 → 按序号乐观假设：第 1 张视作 big（通常为主图），其余视作 big 进入瀑布流，
-   *           真实尺寸回来后再修正。保证任何情况下图片立刻可见，不被加载状态阻塞。
-   */
-  const classified: ClassifiedImg[] = candidateImgs
-    .map((u, idx) => {
-      const dims = imgDims[u];
-      if (dims) {
-        const kind = classifyBySize(u, dims.w, dims.h);
-        return { url: u, kind, ratio: dims.w / dims.h };
-      }
-      // 未测出尺寸：乐观按 big 处理（保证可见，绝不因等待而消失）
-      return { url: u, kind: 'big' as ImgKind, ratio: 16 / 9 };
+  const classified = rawImages
+    .filter((url) => !isDecorByUrl(url) && !imgFailed[url])
+    .map((url) => {
+      const dims = imgDims[url];
+      if (dims) return { url, kind: classifyBySize(url, dims.w, dims.h), ratio: dims.w / dims.h };
+      return { url, kind: 'big' as ImgKind, ratio: 16 / 9 };
     })
-    .filter((c) => c.kind !== 'decor');
-
-  const layout = decideLayout(classified);
-  // hero 图（用于正文穿插）：布局为 hero 时的领衔大图
-  const heroImg = layout?.type === 'hero' ? layout.hero : null;
-  const showInlineHero = heroImg !== null && translationParagraphs.length >= 3;
+    .filter((image) => image.kind !== 'decor');
 
   const registerImg = (url: string) => ({
-    onLoad: (e: React.SyntheticEvent<HTMLImageElement>) => {
-      const { naturalWidth: w, naturalHeight: h } = e.currentTarget;
-      setImgDims((prev) => (prev[url] ? prev : { ...prev, [url]: { w, h } }));
+    onLoad: (event: SyntheticEvent<HTMLImageElement>) => {
+      const { naturalWidth: w, naturalHeight: h } = event.currentTarget;
+      setImgDims((previous) => (previous[url] ? previous : { ...previous, [url]: { w, h } }));
     },
     onError: () => {
-      setImgFailed((prev) => (prev[url] ? prev : { ...prev, [url]: true }));
+      setImgFailed((previous) => (previous[url] ? previous : { ...previous, [url]: true }));
     },
   });
 
-  /** gallery 中的单图：带尺寸上报 + 裂图自隐藏；isLastOdd 标记 masonry 单数末尾图 */
-  const renderGalleryImg = (img: ClassifiedImg, cls: string, isLastOdd = false) => (
-    <figure
-      key={img.url}
-      className={`dg-item ${cls}${isLastOdd ? ' dg-last-odd' : ''}`}
-      onClick={() => setLightbox(img.url)}
-    >
-      <img src={img.url} alt="" className="dg-img" loading="lazy" {...registerImg(img.url)} />
+  const renderInlineImage = (image: ClassifiedImg) => (
+    <figure key={image.url} className={`article-image${image.kind === 'small' ? ' article-image-small' : ''}`}>
+      <button type="button" className="article-image-button" onClick={() => setLightbox(image.url)} aria-label="放大查看正文配图">
+        <img src={image.url} alt="" className="article-image-el" loading="lazy" decoding="async" {...registerImg(image.url)} />
+      </button>
     </figure>
   );
 
-  /** masonry 渲染：单数时最后一张居中独占一行 */
-  const renderMasonry = (imgs: ClassifiedImg[]) => {
-    const isOdd = imgs.length % 2 === 1;
-    return (
-      <div className={`dg-masonry${isOdd ? ' is-odd' : ''}`}>
-        {imgs.map((img, i) => renderGalleryImg(img, '', isOdd && i === imgs.length - 1))}
-      </div>
-    );
-  };
+  const renderBody = () => {
+    const isZh = Boolean(!showOriginal && item.translationZh);
+    const paragraphs = isZh ? translationParagraphs : contentParagraphs;
+    const insertions = new Map<number, ClassifiedImg[]>();
 
-  /** 图片组渲染（正文后的 gallery；hero 模式不含领衔图，因为领衔图穿插进正文了） */
-  const renderGallery = () => {
-    if (!layout) return null;
-    switch (layout.type) {
-      case 'hero':
-        return (
-          <>
-            {(!showInlineHero || showOriginal) && (
-              <figure className="dg-hero" onClick={() => setLightbox(layout.hero.url)}>
-                <img src={layout.hero.url} alt="" className="dg-img" {...registerImg(layout.hero.url)} />
-              </figure>
-            )}
-            {layout.rest.length > 0 && renderMasonry(layout.rest)}
-          </>
-        );
-      case 'duo':
-        return <div className="dg-duo">{layout.imgs.map((img) => renderGalleryImg(img, ''))}</div>;
-      case 'duo-plus':
-        return (
-          <div className="dg-duo-plus">
-            <div className="dg-duo">
-              {layout.bigs.map((img) => renderGalleryImg(img, ''))}
-            </div>
-            <div className="dg-pin-smalls">
-              {layout.smalls.map((img) => renderGalleryImg(img, 'dg-pin-small'))}
-            </div>
-          </div>
-        );
-      case 'pin':
-        return (
-          <div className="dg-pin">
-            <figure className="dg-item dg-pin-big" onClick={() => setLightbox(layout.big.url)}>
-              <img src={layout.big.url} alt="" className="dg-img" loading="lazy" {...registerImg(layout.big.url)} />
-            </figure>
-            <div className="dg-pin-smalls">
-              {layout.smalls.map((img) => renderGalleryImg(img, 'dg-pin-small'))}
-            </div>
-          </div>
-        );
-      case 'small-row':
-        return (
-          <div className="dg-small-row">
-            {layout.imgs.map((img) => renderGalleryImg(img, 'dg-small-item'))}
-          </div>
-        );
-      case 'masonry':
-        return renderMasonry(layout.imgs);
-    }
-  };
+    classified.forEach((image, imageIndex) => {
+      if (paragraphs.length === 0) {
+        insertions.set(0, classified);
+        return;
+      }
+      const afterParagraph = classified.length === 1
+        ? Math.min(2, paragraphs.length)
+        : Math.max(1, Math.min(paragraphs.length, Math.round(((imageIndex + 1) * paragraphs.length) / (classified.length + 1))));
+      const paragraphIndex = afterParagraph - 1;
+      insertions.set(paragraphIndex, [...(insertions.get(paragraphIndex) || []), image]);
+    });
 
-  /** 正文段落 + 首图穿插：翻译模式下把 hero 图插到第 2 段后 */
-  const renderBodyWithInlineImage = () => {
-    const isZh = !showOriginal && item.translationZh;
-    const paras = isZh ? translationParagraphs : contentParagraphs;
-    if (!showInlineHero || !isZh) {
-      // 原文模式或无 hero：纯段落
-      return paras.map((p, i) => <p key={i}>{isZh ? renderBoldText(p) : p}</p>);
+    if (paragraphs.length === 0) {
+      return <div className="article-image-sequence">{classified.map(renderInlineImage)}</div>;
     }
-    const out: ReactNode[] = [];
-    paras.forEach((p, i) => {
-      out.push(<p key={i}>{renderBoldText(p)}</p>);
-      if (i === 1) {
-        out.push(
-          <figure key="__hero__" className="dg-hero dg-hero-inline" onClick={() => setLightbox(heroImg!.url)}>
-            <img src={heroImg!.url} alt="" className="dg-img" {...registerImg(heroImg!.url)} />
-          </figure>
+
+    const output: ReactNode[] = [];
+    paragraphs.forEach((paragraph, paragraphIndex) => {
+      output.push(<p key={`p-${paragraphIndex}`}>{isZh ? renderBoldText(paragraph) : paragraph}</p>);
+      const images = insertions.get(paragraphIndex);
+      if (images?.length) {
+        output.push(
+          <div className="article-image-sequence" key={`images-${paragraphIndex}`}>
+            {images.map(renderInlineImage)}
+          </div>,
         );
       }
     });
-    return out;
+    return output;
   };
+
+  const openShare = () => {
+    setShareUrl(window.location.href);
+    setShareOpen(true);
+  };
+
+  const publishedAt = item.publishedAt ? new Date(item.publishedAt) : null;
+  const hasValidDate = publishedAt && publishedAt.getTime() > 0;
 
   return (
     <>
       <Sidebar />
       <main className="flex-1 min-h-screen" style={{ background: 'var(--bg-main)' }}>
-        <div className="detail-page">
-          {/* 返回栏 */}
-          <nav className="detail-nav">
-            <button onClick={() => history.back()} className="detail-back">
-              ← 返回
-            </button>
-          </nav>
+        <div className="article-page">
+          <div className="article-layout">
+            <aside className="article-left-rail">
+              <nav className="article-nav" aria-label="文章导航">
+                <button type="button" onClick={() => window.history.back()} className="article-back">
+                  <BackIcon />返回
+                </button>
+              </nav>
+              <ArticleFacts item={item} species={species} onShare={openShare} />
+            </aside>
 
-          {/* 来源 + 标签 */}
-          <div className="detail-meta">
-            <span className="detail-source">{item.source.nameZh}</span>
-            <span className="detail-source-type">{sourceTypeEmoji[item.source.sourceType] || '📡'} {item.source.sourceType}</span>
-            <span className={`detail-tier detail-tier-${item.source.tier.toLowerCase().replace('.', '')}`}>
-              {item.source.tier}
-            </span>
-            <span className="detail-score">{Math.round(item.qualityScore)}</span>
-            {item.isFeatured && <span className="detail-featured-badge">精选</span>}
-            {species.map((s) => (
-              <span key={s} className="detail-species-tag" style={{ color: speciesColors[s] || '#666', background: `${speciesColors[s]}18` }}>
-                {speciesNames[s] || s}
-              </span>
-            ))}
-          </div>
+            <article className="article-main">
+              <header className="article-header">
+                {item.titleZh && <h1 className="article-title-zh">{item.titleZh}</h1>}
+                {item.titleEn && <h2 className="article-title-en">{item.titleEn}</h2>}
+                <div className="article-info">
+                  {item.author && <span>作者：{item.author}</span>}
+                  {hasValidDate && (
+                    <time dateTime={publishedAt.toISOString()}>
+                      {publishedAt.toLocaleDateString('zh-CN', { year: 'numeric', month: '2-digit', day: '2-digit' })}
+                      {' '}
+                      {publishedAt.toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' })}
+                    </time>
+                  )}
+                </div>
+              </header>
 
-          {/* 标题 */}
-          {item.titleZh && <h1 className="detail-title-zh">{item.titleZh}</h1>}
-          <h2 className="detail-title-en">{item.titleEn}</h2>
-
-          {/* 元信息 */}
-          <div className="detail-info">
-            {item.author && <span>作者: {item.author}</span>}
-            {item.publishedAt && (() => {
-              const d = new Date(item.publishedAt);
-              return d.getTime() > 0 ? (
-                <span>{d.toLocaleDateString('zh-CN', { year: 'numeric', month: '2-digit', day: '2-digit' })} {d.toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit' })}</span>
-              ) : null;
-            })()}
-          </div>
-
-          {/* 精选理由 */}
-          {item.featuredReason && (
-            <div className="detail-featured-reason">
-              <span className="detail-section-label detail-section-label-amber">精选理由</span>
-              <p>{item.featuredReason}</p>
-            </div>
-          )}
-
-          {/* AI 摘要 */}
-          {item.summaryZh && (
-            <div className="detail-summary">
-              <span className="detail-section-label detail-section-label-blue">AI 摘要</span>
-              <p>{item.summaryZh}</p>
-            </div>
-          )}
-
-          {/* AI 翻译 / 原文切换（正文内含首图穿插） */}
-          {(item.contentFull || item.translationZh) && (
-            <div className="detail-translation">
-              <div className="detail-translation-header">
-                <span className="detail-translation-label">
-                  {item.translationZh ? 'AI 翻译 · 中文' : '原文'}
-                </span>
-                {item.translationZh && item.contentFull && (
-                  <button
-                    onClick={() => setShowOriginal(!showOriginal)}
-                    className="detail-toggle-btn"
-                  >
-                    {showOriginal ? '显示中文' : '显示原文'}
-                  </button>
-                )}
+              <div className="article-mobile-facts">
+                <ArticleFacts item={item} species={species} onShare={openShare} compact />
               </div>
-              <div className="detail-translation-content">
-                {renderBodyWithInlineImage()}
-              </div>
-            </div>
-          )}
 
-          {/* 图片组（正文之后；hero 穿插且无剩余图时不渲染空容器） */}
-          {layout && !(layout.type === 'hero' && showInlineHero && layout.rest.length === 0) && (
-            <div className="detail-gallery">{renderGallery()}</div>
-          )}
+              {item.summaryZh && (
+                <section className="article-summary" aria-label="AI 摘要">
+                  <span className="article-section-label">AI 摘要</span>
+                  <p>{item.summaryZh}</p>
+                </section>
+              )}
 
-          {/* 技术标签 */}
-          {item.techTags && (
-            <div className="detail-tags">
-              {item.techTags.split(',').filter(Boolean).map((tag) => (
-                <span key={tag} className="tag">
-                  {tag}
-                </span>
-              ))}
-            </div>
-          )}
+              {item.featuredReason && <FeaturedReason reason={item.featuredReason} mobile />}
 
-          {/* 阅读原文 */}
-          {item.url.startsWith('http') && (
-            <div className="detail-actions">
-              <a href={item.url} target="_blank" rel="noopener noreferrer" className="detail-read-original">
-                阅读原文 →
-              </a>
-            </div>
-          )}
+              {(item.contentFull || item.translationZh || classified.length > 0) && (
+                <section className="article-body" aria-label={showOriginal ? '原文' : '正文'}>
+                  <div className="article-body-header">
+                    <span>{item.translationZh ? 'AI 翻译 · 中文' : '原文'}</span>
+                    {item.translationZh && item.contentFull && (
+                      <button type="button" onClick={() => setShowOriginal(!showOriginal)} className="article-toggle">
+                        {showOriginal ? '显示中文' : '显示原文'}
+                      </button>
+                    )}
+                  </div>
+                  <div className="article-body-content">{renderBody()}</div>
+                </section>
+              )}
+
+              {item.techTags && (
+                <div className="article-tags" aria-label="技术标签">
+                  {item.techTags.split(',').filter(Boolean).map((tag) => <span key={tag}>{tag}</span>)}
+                </div>
+              )}
+
+              {item.url.startsWith('http') && (
+                <div className="article-actions">
+                  <a href={item.url} target="_blank" rel="noopener noreferrer" className="article-read-original">
+                    阅读原文<BackIcon />
+                  </a>
+                </div>
+              )}
+            </article>
+
+            {item.featuredReason && (
+              <aside className="article-right-rail">
+                <FeaturedReason reason={item.featuredReason} />
+              </aside>
+            )}
+          </div>
         </div>
 
-        {/* Lightbox */}
         {lightbox && (
-          <div className="dg-lightbox" onClick={() => setLightbox(null)}>
-            <button className="dg-lightbox-close" aria-label="关闭">
-              ✕
+          <div className="article-lightbox" role="dialog" aria-modal="true" aria-label="正文配图" onClick={() => setLightbox(null)}>
+            <button type="button" className="article-lightbox-close" aria-label="关闭图片" onClick={() => setLightbox(null)}>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
             </button>
-            <img
-              src={lightbox}
-              alt=""
-              className="dg-lightbox-img"
-              onClick={(e) => e.stopPropagation()}
-            />
+            <img src={lightbox} alt="正文配图放大视图" className="article-lightbox-img" onClick={(event) => event.stopPropagation()} />
           </div>
         )}
+
+        {shareOpen && <ShareDialog open onClose={() => setShareOpen(false)} article={item} shareUrl={shareUrl} />}
       </main>
     </>
   );
@@ -479,16 +402,7 @@ function DetailContent() {
 
 export default function DetailPage() {
   return (
-    <Suspense fallback={
-      <>
-        <Sidebar />
-        <main className="flex-1 min-h-screen" style={{ background: 'var(--bg-main)' }}>
-          <div className="detail-page">
-            <div className="detail-loading">加载中...</div>
-          </div>
-        </main>
-      </>
-    }>
+    <Suspense fallback={<DetailState>加载中...</DetailState>}>
       <DetailContent />
     </Suspense>
   );

@@ -14,6 +14,8 @@ import { PrismaClient } from '@prisma/client';
 import { calculateQualityScore, isHot } from '../src/lib/processor/calculator';
 import { callDeepSeek as requestDeepSeek } from '../src/lib/ai/deepseek';
 import { exportStaticData } from '../src/lib/export-static';
+import { classifyItem } from '../src/lib/pipeline/classify';
+import { normalizeSpecies } from '../src/lib/taxonomy';
 
 const prisma = new PrismaClient();
 const BATCH_SIZE = 10; // 并发处理数
@@ -253,35 +255,8 @@ ${remaining.slice(0, 6000)}`;
 }
 
 // ========== 分类逻辑 ==========
-
-const VALID_SUBCATEGORIES = ['pig', 'poultry', 'cattle', 'sheep', 'field', 'fruit', 'horticulture', 'general'];
-const SUBCATEGORY_TO_CATEGORY: Record<string, string> = {
-  pig: 'livestock', poultry: 'livestock', cattle: 'livestock', sheep: 'livestock',
-  field: 'crop', fruit: 'crop', horticulture: 'crop',
-  general: 'aggtech',
-};
-
-function classifyItem(item: any, source: any, aiSubcategory?: string) {
-  if (aiSubcategory && VALID_SUBCATEGORIES.includes(aiSubcategory)) {
-    return { category: SUBCATEGORY_TO_CATEGORY[aiSubcategory], subcategory: aiSubcategory };
-  }
-  if (source?.category === 'livestock') {
-    return { category: 'livestock', subcategory: source.defaultSubcategory || 'cattle' };
-  }
-  if (source?.category === 'crop') {
-    return { category: 'crop', subcategory: source.defaultSubcategory || 'field' };
-  }
-  const text = `${item.titleEn || ''} ${item.contentHtml || ''} ${item.contentFull || ''}`.toLowerCase();
-  if (text.includes('pig') || text.includes('hog') || text.includes('swine') || text.includes('pork'))
-    return { category: 'livestock', subcategory: 'pig' };
-  if (text.includes('poultry') || text.includes('chicken') || text.includes('broiler') || text.includes('egg'))
-    return { category: 'livestock', subcategory: 'poultry' };
-  if (text.includes('cattle') || text.includes('beef') || text.includes('dairy') || text.includes('cow'))
-    return { category: 'livestock', subcategory: 'cattle' };
-  if (text.includes('sheep') || text.includes('lamb') || text.includes('wool'))
-    return { category: 'livestock', subcategory: 'sheep' };
-  return { category: 'aggtech', subcategory: 'general' };
-}
+// 统一走 src/lib/pipeline/classify.ts，本文件不再维护自己的枚举副本。
+// 本脚本的 prompt 仍返回旧 subcategory 键，classifyItem 会按 LEGACY_CHANNEL_MAP 归一。
 
 // 旧恢复脚本也使用唯一出口，禁止重新引入另一套精选/热点规则。
 async function exportData() {
@@ -399,8 +374,9 @@ async function main() {
           novelty: result.novelty, readability: result.readability, actionability: result.actionability,
         };
         const qualityScore = calculateQualityScore(scores, item.source?.tier || 'T2', item.multiSourceCount);
-        const { category, subcategory } = classifyItem(item, item.source, result.subcategory);
-        const species = subcategory || item.species;
+        // 新 prompt 返回 channel/species；旧 prompt 返回 subcategory，两者都由共用分类器归一
+        const { category, subcategory } = classifyItem(item, item.source, result.channel ?? result.subcategory);
+        const species = normalizeSpecies(result.species ?? result.subcategory, subcategory);
 
         await prisma.item.update({
           where: { id: item.id },
@@ -439,22 +415,10 @@ async function main() {
     await new Promise(r => setTimeout(r, API_DELAY));
   }
 
-  // ===== 修复 species 字段 =====
-  const speciesMap: Record<string, string> = {
-    pig: 'pig', poultry: 'poultry', cattle: 'cattle', sheep: 'sheep',
-    field: 'field', fruit: 'fruit', horticulture: 'horticulture',
-  };
-  const needsFix = await prisma.item.findMany({
-    where: { isRelevant: true, subcategory: { in: Object.keys(speciesMap) }, NOT: { aiScores: null } },
-  });
-  let fixedCount = 0;
-  for (const item of needsFix) {
-    const correct = speciesMap[item.subcategory!];
-    if (item.species !== correct) {
-      await prisma.item.update({ where: { id: item.id }, data: { species: correct } });
-      fixedCount++;
-    }
-  }
+  // ===== species 修复已并入 scripts/reclassify.ts =====
+  // 旧补丁仅在 subcategory 还是旧键（pig/cattle…）时成立；v2 起 subcategory 是频道键，
+  // species 由 AI 独立输出，若继续用 subcategory 覆盖会把「淡水」写成「水产」。
+  const fixedCount = 0;
 
   // ===== 导出 =====
   console.log('\n=== 导出静态数据 ===');

@@ -12,9 +12,9 @@
     "sourceType": "行业新闻站"
   },
   "sourceId": "farmprogress",
-  "species": "cattle",
-  "category": "livestock",
-  "subcategory": "cattle",
+  "species": "general",
+  "category": "aggtech",
+  "subcategory": "general",
   "techTags": "",
   "qualityScore": 71,
   "multiSourceCount": 1,

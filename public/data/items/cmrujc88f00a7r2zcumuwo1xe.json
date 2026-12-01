@@ -12,9 +12,9 @@
     "sourceType": "微信公众号"
   },
   "sourceId": "wx_dji",
-  "species": "general",
-  "category": "aggtech",
-  "subcategory": "general",
+  "species": "field",
+  "category": "crop",
+  "subcategory": "field",
   "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
   "qualityScore": 48,
   "multiSourceCount": 1,

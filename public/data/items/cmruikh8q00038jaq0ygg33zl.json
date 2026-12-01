@@ -12,9 +12,9 @@
     "sourceType": "行业新闻站"
   },
   "sourceId": "precisionag",
-  "species": "fruit",
+  "species": "field",
   "category": "crop",
-  "subcategory": "fruit",
+  "subcategory": "field",
   "techTags": "",
   "qualityScore": 74,
   "multiSourceCount": 1,

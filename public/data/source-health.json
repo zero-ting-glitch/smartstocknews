@@ -331,5 +331,23 @@
     "lastAttemptAt": null,
     "lastSuccessAt": null,
     "error": "CI 不访问仅本机可用的信源"
+  },
+  {
+    "id": "tc-pet-tech",
+    "name": "TechCrunch Pet Tech",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
+  },
+  {
+    "id": "petfoodindustry",
+    "name": "Petfood Industry",
+    "status": "empty",
+    "itemCount": 0,
+    "lastAttemptAt": null,
+    "lastSuccessAt": null,
+    "error": null
   }
 ]

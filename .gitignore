@@ -58,3 +58,11 @@ HANDOFF.md
 
 # local dev tooling (not for deployment)
 /Docker/
+
+# 重分类脚本的明细报告（一次性、体积大）。reports/ 下其他文件不受影响
+/reports/reclassify-*.json
+/reports/fix-manual-*.cjs
+
+# 数据库备份与本地临时库（40MB 级，不进仓库）；根目录 dev.db 是 CI 存档，必须保留追踪
+/dev.db-bak-*
+/prisma/dev.local-before-merge.db

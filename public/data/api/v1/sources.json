@@ -296,6 +296,22 @@
       "tier": "T1.5",
       "sourceType": "微信公众号",
       "category": "livestock"
+    },
+    {
+      "id": "tc-pet-tech",
+      "name": "TechCrunch Pet Tech",
+      "nameZh": "TechCrunch 宠物科技",
+      "tier": "T2",
+      "sourceType": "行业新闻站",
+      "category": "companion"
+    },
+    {
+      "id": "petfoodindustry",
+      "name": "Petfood Industry",
+      "nameZh": "宠物食品工业",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站",
+      "category": "companion"
     }
   ]
 }

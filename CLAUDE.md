@@ -2,7 +2,10 @@
 
 ## 项目简介
 
-聚焦智慧农业（IoT/AI/自动化/机器人在种植业与养殖业的应用）的新闻聚合站。中海外信源结合，按物种/作物细分频道。RSS 仅作发现入口，实际爬取完整文章页面，AI 评分、全文翻译后以自定义排版展示。参考 AIHOT (aihot.virxact.com) 设计。
+聚焦智慧农业（IoT/AI/自动化/机器人在种植业与养殖业的应用）与伴侣动物科技的新闻聚合站。中海外信源结合，按域/频道细分。RSS 仅作发现入口，实际爬取完整文章页面，AI 评分、全文翻译后以自定义排版展示。参考 AIHOT (aihot.virxact.com) 设计。
+
+> **v2（2026-12-01）起为「三域九频道」结构**：畜牧业（猪禽 / 牛羊 / 水产）、种植业（大田 / 果蔬 / 园艺）、伴侣动物（猫犬 / 水族 / 异宠）。
+> 分类体系的唯一来源是 `src/lib/taxonomy.ts`，新增品类只改这个文件，不要在各处另抄枚举。
 
 ## 目录结构
 
@@ -27,6 +30,7 @@ smartstock/
 │   ├── preview-server.js  # 本地静态预览服务器（预览网站.bat 调用）
 │   ├── resume-ai.ts       # 恢复中断的 AI 管线
 │   ├── fix-articles.ts    # 补爬 + 重跑 AI
+│   ├── reclassify.ts      # 存量重分类（只改 subcategory/species，不重跑评分翻译）
 │   ├── import-wechat.ts   # 导入公众号历史文章
 │   ├── cleanup-irrelevant.ts # AI 语义清理不相关文章
 │   ├── clear-truncated.ts # 清除截断翻译
@@ -35,16 +39,19 @@ smartstock/
 │   └── backfill-multi-source.ts # 补填多源计数
 ├── src/
 │   ├── app/               # Next.js App Router 页面（静态导出）
-│   │   ├── page.tsx       # 主页（精选，SSG 注入数据）
+│   │   ├── page.tsx       # 主页（精选，按大类 tab，SSG 注入数据）
 │   │   ├── detail/        # 文章详情页（query param 路由）
-│   │   ├── pig|poultry|cattle|sheep/  # 畜种频道
-│   │   ├── field|fruit|horticulture/  # 作物频道
+│   │   ├── swine-poultry|cattle-sheep|aquaculture/  # 畜牧业频道
+│   │   ├── field|fruit|horticulture/               # 种植业频道
+│   │   ├── dog-cat|aquatics|exotic/                # 伴侣动物频道
 │   │   ├── all/           # 全部动态
 │   │   └── about/         # 关于页面
-│   ├── components/        # React UI 组件（ListPageClient / SpeciesPage / Timeline 等）
+│   ├── components/        # React UI 组件（ListPageClient / ChannelPage / Timeline 等）
 │   └── lib/
+│       ├── taxonomy.ts    # ★ 域/频道/物种三层唯一来源（频道表、筛选 chips、旧键映射）
+│       ├── pipeline/      # 管线通用模块（classify 分类收敛、keyword-match、content 门禁…）
 │       ├── collector/     # 数据采集（爬虫、RSS 解析、过滤去重）
-│       ├── processor/     # AI 处理（评分、翻译、质量分计算）
+│       ├── processor/     # AI 处理（评分、精选计算、质量分）
 │       ├── static-data.ts # SSG 数据注入（构建时读 public/data，仅 Server Component 用）
 │       ├── sources.ts     # 信源配置加载
 │       ├── db.ts          # Prisma 客户端单例
@@ -97,14 +104,15 @@ smartstock/
 [3/5] 全文爬取      cheerio 解析 → 提取文本/图片/作者/发表日期（已爬过跳过）
                     域名级限速（2s 间隔）防 429，403 时自动回退 Playwright headless browser
 [3.5] 重评相关性    增量执行：仅本轮新爬文章，用完整内容和 core/exclude 共享匹配器重新判断（不再全表扫描）
-[3.7] 智慧农业预筛  增量执行：仅本轮新爬文章，技术+农业双维度共享匹配，阈值 ≥ 2（详见下方）
+[3.7] 域分流预筛    增量执行：仅本轮新爬文章；按 `source.defaultCategory` 分域
+                    农业域：技术+农业双维度共享匹配，阈值 ≥ 2；伴侣动物域：独立词表（详见下方）
 [4/5] AI 处理       ▸ 内容守卫：contentFull + contentHtml < 100 字 → 标记 needs_full_scrape，跳过 AI
-                    ▸ Stage 1 语义筛选 → Stage 2 完整评分+翻译+物种分类（详见下方）
-[4.5] 修复 species  将 subcategory 同步到 species 字段
+                    ▸ Stage 1 语义筛选 → Stage 2 完整评分+翻译+频道&物种分类（prompt 按域切换）
+[4.5] 修复 species  按频道 allowedSpecies 收敛物种标签（不再等于 subcategory）
 [5/5] 导出 JSON     仅公开 isRelevant=true 且通过基础展示门禁的文章 → 增量合并 → 清理孤立 detail 文件
-                    → items.json + items/{id}.json + hot-items + stats + 按分类导出
-                    → 精选 isFeatured 只从完整分析文章中选择，并在导出阶段统一重算（质量分阈值 + tier 内百分位，
-                      run-pipeline 内联导出与 export-static 已对齐，2026-08-18）
+                    → items.json + featured-items.json + items/{id}.json + hot-items + stats（含 domains）
+                    → 频道文件按 CHANNEL_KEYS 生成，旧键经 normalizeChannel 归位
+                    → 精选 isFeatured 只从完整分析文章中选择，导出阶段按「域|tier」分别重算
 ```
 
 ### 管线完整性守卫（2026-07-22 加入）
@@ -141,14 +149,20 @@ Step 4 入口有内容完整性检查：如果 item 的 `contentFull` 和 `conte
 - Step 2.5 自动检测日期可疑文章（publishedAt 与 scrapedAt 相差 < 5 分钟），重置重新爬取
 - 前端适配 null 日期：formatTime 显示 `--:--`，Timeline 归入"其他"组
 
-### 预筛过滤（Step 3.7）
+### 预筛过滤（Step 3.7，按域分流）
 
-- 关键词分两组：`TECH_KEYWORDS`（技术）+ `AG_KEYWORDS`（农业）
-- 必须每组至少命中 1 个，总命中 ≥ 2 才进入 AI 处理（阈值从 3 降到 2，允许边缘情况通过）
-- 支持中英文关键词（覆盖 agri.cn 中文源）
-- 被拒 item 标记 `isRelevant: false, techTags: 'pre_filter_rejected'`
-- **歧义词处理**（`AMBIGUOUS_KWS`）：对多义词（如 `layer`、`traceability`）维护负面上下文正则列表，命中歧义词时检查是否匹配负面模式（如 "supply chain layers"、"visit our traceability page"），匹配则排除
-- **共享匹配器**：初始 `coreKeywords` / `excludeKeywords` 过滤、Step 3.5 和 Step 3.7 统一使用 `matchKeyword`。含 CJK 的关键词按子串匹配；纯 ASCII 且长度 ≤ 5 的短词使用 `\b` 词边界，避免子串误匹配（如 `iot` 不匹配 `riot`）；其余长词按子串匹配。构造正则前转义关键词，歧义词规则、阈值和词表不变
+先按 `source.defaultCategory` 判断文章属于哪个域，两个域各用一套词表，**互不复用**：
+
+| 域 | 组成 | 判定 |
+|---|---|---|
+| 农业域（livestock / crop） | `TECH_KEYWORDS`（技术）+ `AG_KEYWORDS`（农业） | 每组至少命中 1 个，总命中 ≥ 2 |
+| 伴侣动物域（companion） | `PET_SUBJECT_KEYWORDS`（主体：犬猫/爬宠/水族…）+ `PET_TECH_KEYWORDS` / `TECH_KEYWORDS` | 必须命中主体 + 至少 1 个技术词；命中 `PET_HARD_EXCLUDE` 直接 0 分；命中 `PET_SOFT_EXCLUDE` 时必须同时有 `PET_STRONG_TECH_KEYWORDS` 才放行 |
+
+- 伴侣动物域**绝不复用 `AG_KEYWORDS`**：`breeding`、`field`、`cattle` 会把宠物繁育、宠物场地当成农业
+- 硬排除只挡"纯商品/纯服务/纯数据"（主粮、零食、药品、疫苗、殡葬），不挡品类——判据是"有没有技术主体"（见 SPEC 12.5）
+- 支持中英文关键词；被拒 item 标记 `isRelevant: false, techTags: 'pre_filter_rejected'`
+- **歧义词处理**（`AMBIGUOUS_KWS`）：对多义词（如 `layer`、`traceability`）维护负面上下文正则列表，命中歧义词时检查是否匹配负面模式，匹配则排除
+- **共享匹配器**：初始 `coreKeywords` / `excludeKeywords` 过滤、Step 3.5、Step 3.7 统一使用 `matchKeyword`。含 CJK 的关键词按子串匹配；纯 ASCII 且长度 ≤ 5 的短词使用 `\b` 词边界，避免子串误匹配（如 `iot` 不匹配 `riot`）；其余长词按子串匹配。构造正则前转义关键词
 
 ### AI 语义筛选（Step 4 内置）
 
@@ -173,13 +187,13 @@ Step 4 入口有内容完整性检查：如果 item 的 `contentFull` 和 `conte
 
 ### AI 分类（Step 4 内置）
 
-`analyzeItem` 的 prompt 要求 AI 将文章归入 8 个 subcategory 之一：
+`analyzeItem` 的 prompt 要求 AI 输出 **`channel`（频道键）+ `species`（物种标签）**，域（category）一律由 `domainOfChannel()` 推导，**AI 不参与判断域**（分层判断会让错分变成"物种对了、大类错了"这种更难查的 bug）。
 
+- 频道键（10 个，含兜底）：`swine-poultry` / `cattle-sheep` / `aquaculture` / `field` / `fruit` / `horticulture` / `dog-cat` / `aquatics` / `exotic` / `general`
 - **强制分类原则**："不要轻易选 general"，仅当确属多品类或完全无法归入时才选
-- 畜牧业细分：pig / poultry / cattle / sheep
-- 种植业细分：field / fruit / horticulture
-- 兜底：general（综合/跨领域）
-- 分类不精准时，可通过优化 prompt 中各类别的示例描述来改进
+- 物种标签必须落在该频道的 `allowedSpecies` 内，越界由 `normalizeSpecies()` 丢弃并回退（如牛羊频道返回 `dog` → 收敛为 `cattle`）
+- 分类收敛顺序：AI 返回的合法频道 > 信源 `defaultSubcategory` > 关键词兜底（`src/lib/pipeline/classify.ts`，`run-pipeline` / `resume-ai` / `fix-articles` 共用这一份）
+- 分类不精准时，优化 prompt 中各类别的示例描述，**不要改枚举**——枚举只在 `taxonomy.ts`
 
 ### 跨源标题去重（Step 2 内置）
 
@@ -264,21 +278,37 @@ npx tsx scripts/fix-articles.ts          # 补爬+重跑 AI（针对缺正文就
 - 本地预览成品：双击 `预览网站.bat`（静态服务 out/，端口 8080）
 - Secret 名称：`CFG_01`（DeepSeek API Key）
 
-## 物种/作物频道
+## 域与频道
 
-| 频道 | 路径 | subcategory |
-|------|------|-------------|
-| 猪业 | `/pig` | pig |
-| 禽业 | `/poultry` | poultry |
-| 牛业 | `/cattle` | cattle |
-| 羊业 | `/sheep` | sheep |
-| 大田 | `/field` | field |
-| 果蔬 | `/fruit` | fruit |
-| 园艺 | `/horticulture` | horticulture |
+三层结构：**域（category，精选计算与导航分组的单元）→ 频道（subcategory，决定路由与导出文件名）→ 物种标签（species，卡片上的小色标）**。全部定义在 `src/lib/taxonomy.ts`。
+
+| 域 | 频道 | 路径 | subcategory | 物种标签 |
+|---|---|---|---|---|
+| 畜牧业 | 猪禽 | `/swine-poultry` | swine-poultry | pig, poultry |
+| 畜牧业 | 牛羊 | `/cattle-sheep` | cattle-sheep | cattle, sheep |
+| 畜牧业 | 水产 | `/aquaculture` | aquaculture | aqua-freshwater, aqua-marine |
+| 种植业 | 大田 | `/field` | field | field |
+| 种植业 | 果蔬 | `/fruit` | fruit | fruit |
+| 种植业 | 园艺 | `/horticulture` | horticulture | horticulture |
+| 伴侣动物 | 猫犬 | `/dog-cat` | dog-cat | dog, cat |
+| 伴侣动物 | 水族 | `/aquatics` | aquatics | fish |
+| 伴侣动物 | 异宠 | `/exotic` | exotic | reptile, bird, small-mammal |
+
+- `general`（综合）不建路由、不进导航，文章只出现在 `/` 与 `/all`
+- 频道内二级筛选（淡水/海水、犬/猫、爬宠/鸟/小宠）走 chips，**不建路由**
+- 旧路由 `/pig` `/poultry` `/cattle` `/sheep` 已移除；历史数据的旧 subcategory 由 `normalizeChannel()` 归位（`pig→swine-poultry`、`cattle→cattle-sheep`）
+
+### 精选与热点
+
+- **精选按域分别计算**：分组键 `域|tier`，各组取自己的百分位（T1 30% / T1.5 20% / T2 15%），组内样本 < 10 时退回绝对阈值 80 且不设名额
+- **「全部」= 各域精选的并集**，不独立计算，否则会出现"在全部里是精选、在自己域里不是"
+- 精选只在导出阶段重算，不在 AI 阶段决定；改精选规则后**必须重跑导出**才生效
+- 首页 chips 是大类（全部 / 畜牧业 / 种植业 / 伴侣动物 / 综合），「综合」仅在确有综合类精选时出现
+- 热点 `isHot = qualityScore >= 82 || multiSourceCount >= 2`，48 小时热度窗口外自动出榜
 
 ## 信源体系
 
-37 个信源配置（19 种植/综合 + 18 畜牧），含 5 个微信公众号（通过 wechat-download-api 本地服务中转 RSS）。分 RSS 和列表页爬取两种方式。配置在 `data/sources.json`。
+39 个信源配置（含 5 个微信公众号，通过 wechat-download-api 本地服务中转 RSS；另有 2 个伴侣动物域信源）。分 RSS 和列表页爬取两种方式。配置在 `data/sources.json`，`defaultCategory` 决定该源走哪套预筛词表。
 
 | 等级 | 定义 | 质量分权重 |
 |------|------|-----------|
@@ -294,6 +324,10 @@ npx tsx scripts/fix-articles.ts          # 补爬+重跑 AI（针对缺正文就
 - 设备厂商（3）：nedap、lely、delaval
 - 中文信源（3）：caaa（中国畜牧业协会）、zkzhimu（中科智牧）、jxct（精讯畅通）
 - 新增（1）：Agriland
+
+**伴侣动物信源（2 个，`defaultCategory: "companion"`）**：TechCrunch Pet Tech（T2，标签页 RSS）、Petfood Industry（T1.5，标准 RSS，只收产线自动化/检测设备类，配方与原料被软排除挡掉）。
+
+**已知短板**：宠物智能硬件几乎没有垂直媒体。2026-12-01 实测十余个候选站，只有上述两个可用（`petproductnews` / `petbusiness` 域名无响应，`petsafe` / `whisker` 无 feed，`globalpetindustry` 403 Cloudflare）。伴侣动物频道前几周大概率靠空态页撑着，扩源需要单独一轮工作。
 
 **Cloudflare 封锁说明**：farmprogress 系（nationalhogfarmer、beefmagazine、poultrytimes、meatpoultry）及 feedstuffs、agfundernews 等站点被 Cloudflare 封锁。管线通过 Playwright + Stealth 插件（headless browser）自动回退绕过，403 时启动真实 Chrome 获取内容。feedstuffs 的 RSS XML 不规范（含 HTML 实体），目前仍无法解析。
 

@@ -300,6 +300,31 @@
     "publishedAt": "2026-09-23T14:00:18.000Z"
   },
   {
+    "id": "cmu0rigda000fzq98c54h4p0q",
+    "titleEn": "AgXeed T2 7-SERIES and LaserWeeder prove a strong autonomous team",
+    "titleZh": "AgXeed T2 7-SERIES 与 LaserWeeder 组成强大的自主作业组合",
+    "summaryZh": "丹麦有机蔬菜种植者 Axel Månsson 自4月起使用 AgXeed T2 7-SERIES 自主拖拉机搭配 Carbon Robotics LaserWeeder 激光除草机，经过数月田间实践，从设置、可靠性、产能、成本和农场整合等九个维度给出评价，多数方面获4.5星，并认为具有明显节省劳动力的潜力。该机器人可与激光除草机直接通信，根据杂草密度自动调整行进速度。",
+    "featuredReason": "该案例展示了自主拖拉机与激光除草机器人协同作业的实际田间表现，对关注农业自动化、机器人协同和有机种植降本的智慧农业从业者具有直接参考价值。",
+    "url": "https://www.futurefarming.com/tech-in-focus/field-robots/agxeed-t2-7-series-and-laserweeder-prove-a-strong-autonomous-team/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "fruit",
+    "category": "crop",
+    "subcategory": "fruit",
+    "techTags": "",
+    "qualityScore": 75.4,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-09-10T06:42:10.000Z"
+  },
+  {
     "id": "cmtqqpi7r000deil71t7iwclh",
     "titleEn": "4 Autonomous systems tested: what do fruit growers think?",
     "titleZh": "四种自主系统实地测试：果农的真实评价",
@@ -464,7 +489,7 @@
     },
     "sourceId": "wx_digits_agri",
     "species": "fruit",
-    "category": "aggtech",
+    "category": "crop",
     "subcategory": "fruit",
     "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
     "qualityScore": 82,
@@ -494,7 +519,7 @@
     "techTags": "",
     "qualityScore": 77,
     "multiSourceCount": 1,
-    "isFeatured": false,
+    "isFeatured": true,
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-07-21T13:27:00.000Z"
@@ -523,6 +548,31 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-07-21T11:53:00.000Z"
+  },
+  {
+    "id": "cmrve4wn7000vu8igqiatbgae",
+    "titleEn": "The drone revolution in precision farming",
+    "titleZh": "精准农业中的无人机革命",
+    "summaryZh": "2026年7月21日，意大利Zeme的Cascina Scarampa将举办“Demo-Farm-Next-Vision”演示活动，聚焦空中施肥的巨大潜力。意大利先驱Aermatica3D将展示无人机在水果、蔬菜、葡萄园、果园及工业番茄等密集型作物中的精准应用。通过多光谱测绘实现变量施肥，提升效率与可持续性；同时开发了用于生物防治（如释放益虫）和温室遮阳涂层的专用套件。公司还自研了意大利制造的飞行终止系统（FTS），并预计未来数月内植保处理法规将全面放开。",
+    "featuredReason": "本文精准聚焦无人机在智慧畜牧与精准农业中的实际应用，涵盖施肥、生物防治、温室遮阳等场景，技术细节丰富（如多光谱测绘、FTS系统），并包含企业案例与法规进展，对行业从业者具有较高的参考价值和启发性。",
+    "url": "https://www.freshplaza.com/north-america/article/9859138/the-drone-revolution-in-precision-farming/",
+    "source": {
+      "name": "Fresh Plaza",
+      "nameZh": "新鲜广场",
+      "tier": "T2",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "freshplaza",
+    "species": "fruit",
+    "category": "crop",
+    "subcategory": "fruit",
+    "techTags": "",
+    "qualityScore": 80,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-07-21T11:45:00.000Z"
   },
   {
     "id": "cmrvh886t000394umrk8vue5p",
@@ -575,6 +625,31 @@
     "publishedAt": "2026-07-20T11:59:00.000Z"
   },
   {
+    "id": "cmruikk4b001d8jaqq50ddao3",
+    "titleEn": "Conference to examine scaling autonomous farming technology",
+    "titleZh": "会议聚焦自主农业技术规模化应用",
+    "summaryZh": "农业机器人行业过去十年证明了自主化的可行性，未来十年将聚焦于哪些公司能成功实现工业化。Ruggedize公司CEO Nolan Paul将在8月26-27日于萨利纳斯举行的深科技会议上发表演讲，强调以种植者为中心，开发结合硬件、软件和数据洞察的自主系统，帮助果园和葡萄园实现可持续、盈利和韧性发展。",
+    "featuredReason": "该新闻聚焦自主农业技术从演示到工业化的关键转折，对智慧畜牧与种植领域的自动化趋势具有前瞻性指导意义，尤其适合关注技术落地的行业从业者。",
+    "url": "https://www.freshplaza.com/north-america/article/9857882/conference-to-examine-scaling-autonomous-farming-technology/",
+    "source": {
+      "name": "Fresh Plaza",
+      "nameZh": "新鲜广场",
+      "tier": "T2",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "freshplaza",
+    "species": "fruit",
+    "category": "crop",
+    "subcategory": "fruit",
+    "techTags": "",
+    "qualityScore": 70,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-07-20T11:53:00.000Z"
+  },
+  {
     "id": "cmruikk5z001t8jaq4b1yvo13",
     "titleEn": "AI crop forecaster takes the next step in scaling up",
     "titleZh": "AI作物产量预测器迈出规模化新一步",
@@ -614,7 +689,7 @@
     },
     "sourceId": "wx_digits_agri",
     "species": "fruit",
-    "category": "aggtech",
+    "category": "crop",
     "subcategory": "fruit",
     "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
     "qualityScore": 62,
@@ -800,29 +875,29 @@
     "publishedAt": "2026-06-03T07:00:00.000Z"
   },
   {
-    "id": "cmqt2nv94000j12t0agxnvcts",
-    "titleEn": "Niqo Robotics Charts Path to Profitability as Physical AI Weeding Platform Expands into New Crops, Markets, and New Generation of Products",
-    "titleZh": "Niqo Robotics宣布盈利路径：物理AI除草平台扩展至新作物、新市场和新产品线",
-    "summaryZh": "Niqo Robotics宣布其核心业务在首个完整商业年有望实现盈利，成为农业机器人领域首家公开达到这一里程碑的公司。其AI除草平台RoboWeeder基于计算机视觉实现毫米级精准除草，采用一次性购买、无订阅费的商业模式，已在加州、亚利桑那等地获得商业成功。公司正将技术扩展至洋葱、番茄、西兰花等15+种作物，并进军美国太平洋西北地区、欧洲和澳大利亚市场，同时计划于2026年下半年推出下一代除草机器人。",
-    "featuredReason": "Niqo Robotics的盈利路径和跨作物扩展模式为智慧畜牧和精准农业领域提供了可复制的商业案例，其物理AI技术对养殖业中杂草管理、精准作业同样具有启发意义。",
-    "url": "https://www.globalagtechinitiative.com/in-field-technologies/robotics-automation/niqo-robotics-charts-path-to-profitability-as-physical-ai-weeding-platform-expands-into-new-crops-markets-and-new-generation-of-products/",
+    "id": "cmr2zkgy7001tfjps0orjgrf8",
+    "titleEn": "Elbit Systems acquires Bluewhite: a new chapter for autonomous farming",
+    "titleZh": "埃尔比特系统收购Bluewhite：自主农业的新篇章",
+    "summaryZh": "以色列国防与科技集团埃尔比特系统通过其子公司FUSE完成了对农业自动驾驶技术公司Bluewhite的收购。Bluewhite成立于2017年，总部位于特拉维夫，专注于为农业提供自主车辆技术。此次收购将国防领域的先进自主系统能力引入农业，有望加速精准农业和自动化在种植业的应用，但对智慧畜牧（养殖业）的直接关联度中等。",
+    "featuredReason": "该新闻展示了国防技术向农业领域的跨界融合，为智慧畜牧行业提供了自主化、精准化技术发展的新思路，值得关注其技术迁移潜力。",
+    "url": "https://www.futurefarming.com/tech-in-focus/autonomous-semi-autosteering-systems/elbit-systems-acquires-bluewhite-a-new-chapter-for-autonomous-farming/",
     "source": {
-      "name": "PrecisionAg",
-      "nameZh": "精准农业",
+      "name": "Future Farming",
+      "nameZh": "未来农业",
       "tier": "T1",
       "sourceType": "行业新闻站"
     },
-    "sourceId": "precisionag",
+    "sourceId": "futurefarming",
     "species": "fruit",
     "category": "crop",
     "subcategory": "fruit",
     "techTags": "",
-    "qualityScore": 88,
+    "qualityScore": 78,
     "multiSourceCount": 1,
     "isFeatured": true,
     "isHot": false,
     "heatScore": 0,
-    "publishedAt": "2026-05-26T19:55:47.000Z"
+    "publishedAt": "2026-06-02T13:30:00.000Z"
   },
   {
     "id": "cmrujc86b009vr2zcmvtg0ufx",
@@ -839,7 +914,7 @@
     },
     "sourceId": "wx_dji",
     "species": "fruit",
-    "category": "aggtech",
+    "category": "crop",
     "subcategory": "fruit",
     "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
     "qualityScore": 66,
@@ -848,6 +923,31 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-05-21T10:59:50.000Z"
+  },
+  {
+    "id": "cmrvh8e84001l94umpvosht24",
+    "titleEn": "给拖拉机装\"大脑\"，久保田押注Agtonomy，推进特种作物农业自动化",
+    "titleZh": "给拖拉机装\"大脑\"，久保田押注Agtonomy，推进特种作物农业自动化",
+    "summaryZh": "久保田与Agtonomy合作，为拖拉机加装智能控制系统，推动特种作物（如果园、葡萄园等）的自动化作业。该系统通过AI视觉和传感器实现精准除草、喷洒等任务，减少人工依赖。虽主要面向种植业，但其自动化技术思路对智慧畜牧中的饲喂、环境控制等场景有间接参考价值，体现了农机智能化跨领域应用的潜力。",
+    "featuredReason": "该新闻展示了农机自动化在特种作物中的前沿实践，其AI+传感器集成方案对畜牧养殖自动化升级具有技术借鉴意义。",
+    "url": "https://mp.weixin.qq.com/s/rKL_SuPXRJx-pUASPdYYRw",
+    "source": {
+      "name": "数字农业 Insights",
+      "nameZh": "数字农业 Insights",
+      "tier": "T1.5",
+      "sourceType": "微信公众号"
+    },
+    "sourceId": "wx_digits_agri",
+    "species": "fruit",
+    "category": "crop",
+    "subcategory": "fruit",
+    "techTags": "",
+    "qualityScore": 69,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-05-05T12:50:14.000Z"
   },
   {
     "id": "cmrujc7yg0091r2zcqhyqn0bo",
@@ -864,7 +964,7 @@
     },
     "sourceId": "wx_lvshui",
     "species": "fruit",
-    "category": "aggtech",
+    "category": "crop",
     "subcategory": "fruit",
     "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
     "qualityScore": 70,
@@ -889,7 +989,7 @@
     },
     "sourceId": "wx_lvshui",
     "species": "fruit",
-    "category": "aggtech",
+    "category": "crop",
     "subcategory": "fruit",
     "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
     "qualityScore": 45,
@@ -923,30 +1023,5 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2025-06-04T00:00:00.000Z"
-  },
-  {
-    "id": "cmruikh8q00038jaq0ygg33zl",
-    "titleEn": "Western Growers Center for Innovation & Technology Selects Sami Robotics for First Sponsored Residency at Reservoir Farms",
-    "titleZh": "西部种植者创新与技术中心选定Sami Robotics入驻Reservoir Farms首个赞助驻场项目",
-    "summaryZh": "西部种植者创新与技术中心（WGCIT）选定农业机器人初创公司Sami Robotics，成为其首个赞助驻场项目入驻Reservoir Farms。Sami Robotics开发的多功能机器人平台将专注于田间收获作业，并在真实农场环境中进行测试与优化。该驻场项目旨在加速技术落地，帮助种植者应对劳动力挑战。",
-    "featuredReason": "该新闻展示了农业机器人技术在果蔬收获领域的创新应用，通过真实农场驻场模式加速技术落地，对智慧农业从业者具有实践参考价值。",
-    "url": "https://www.globalagtechinitiative.com/in-field-technologies/robotics-automation/western-growers-center-for-innovation-technology-selects-sami-robotics-for-first-sponsored-residency-at-reservoir-farms/",
-    "source": {
-      "name": "PrecisionAg",
-      "nameZh": "精准农业",
-      "tier": "T1",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "precisionag",
-    "species": "fruit",
-    "category": "crop",
-    "subcategory": "fruit",
-    "techTags": "",
-    "qualityScore": 74,
-    "multiSourceCount": 1,
-    "isFeatured": false,
-    "isHot": false,
-    "heatScore": 0,
-    "publishedAt": "2023-11-17T16:00:00.000Z"
   }
 ]

@@ -17,13 +17,13 @@
       "sourceId": "pigprogress",
       "species": "pig",
       "category": "livestock",
-      "subcategory": "pig",
+      "subcategory": "swine-poultry",
       "techTags": "",
       "qualityScore": 79.4,
       "multiSourceCount": 1,
-      "isFeatured": true,
+      "isFeatured": false,
       "isHot": false,
-      "heatScore": 43.5,
+      "heatScore": 38.9,
       "publishedAt": "2026-11-30T06:00:00.068Z"
     },
     {
@@ -48,7 +48,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 42.3,
+      "heatScore": 37.8,
       "publishedAt": "2026-11-30T13:15:09.000Z"
     }
   ]

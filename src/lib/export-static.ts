@@ -4,6 +4,7 @@ import type { Prisma, PrismaClient } from '@prisma/client';
 import { calculateQualityScore, getHeatScore, isHot, selectFeaturedIds } from './processor/calculator';
 import { hasCompleteAiAnalysis, isExportableItem, isMetadataOnlySource, parseAiScores } from './pipeline/content';
 import { loadSources } from './sources';
+import { CHANNEL_KEYS, domainOfChannel, domainOfItem, normalizeChannel } from './taxonomy';
 import type { SourceHealth } from './pipeline/source-health';
 
 type DbItem = Prisma.ItemGetPayload<{ include: { source: true } }>;
@@ -49,6 +50,10 @@ function xml(value: string): string {
 }
 
 function toListItem(item: DbItem, qualityScore: number, hot: boolean, heatScore: number): ExportItem {
+  // subcategory / category 在出口处归一到 v2 频道键与域。
+  // 历史数据里的旧键（pig、cattle…）不再外泄到前端，页面的 normalizeChannel
+  // 因此变成幂等兜底而不是必需逻辑；species 不动，它有自己的收敛规则。
+  const channel = normalizeChannel(item.subcategory);
   return {
     id: item.id,
     titleEn: item.titleEn,
@@ -59,8 +64,8 @@ function toListItem(item: DbItem, qualityScore: number, hot: boolean, heatScore:
     source: { name: item.source.name, nameZh: item.source.nameZh, tier: item.source.tier, sourceType: item.source.sourceType },
     sourceId: item.sourceId,
     species: item.species,
-    category: item.category || 'aggtech',
-    subcategory: item.subcategory || 'general',
+    category: domainOfChannel(channel),
+    subcategory: channel,
     techTags: item.techTags || '',
     qualityScore,
     multiSourceCount: item.multiSourceCount,
@@ -105,6 +110,13 @@ export async function exportStaticData(prisma: PrismaClient, options: StaticExpo
   writeFileSync(join(outDir, 'items.json'), JSON.stringify(items, null, 2));
   writeFileSync(join(outDir, 'item-ids.json'), JSON.stringify(items.map(item => item.id)));
 
+  // 精选页专用数据：只含精选，客户端刷新不必拉全量 items.json。
+  // 精选已在上面按「域 + tier」算好，这里只是按质量分排个序。
+  const featuredItems = items
+    .filter(item => item.isFeatured)
+    .sort((a, b) => b.qualityScore - a.qualityScore || a.publishedAt.localeCompare(b.publishedAt));
+  writeFileSync(join(outDir, 'featured-items.json'), JSON.stringify(featuredItems, null, 2));
+
   const detailDir = join(outDir, 'items');
   mkdirSync(detailDir, { recursive: true });
   const validIds = new Set(items.map(item => item.id));
@@ -130,23 +142,64 @@ export async function exportStaticData(prisma: PrismaClient, options: StaticExpo
 
   const hotItems = items.filter(item => item.isHot).sort((a, b) => b.heatScore - a.heatScore || b.qualityScore - a.qualityScore).slice(0, 5);
   writeFileSync(join(outDir, 'hot-items.json'), JSON.stringify(hotItems, null, 2));
+  // 按域统计：精选页的大类 tab 与后续「域级」报表都读这里，避免前端自己按频道聚合
+  const domains: Record<string, { items: number; featured: number }> = {
+    livestock: { items: 0, featured: 0 },
+    crop: { items: 0, featured: 0 },
+    companion: { items: 0, featured: 0 },
+    aggtech: { items: 0, featured: 0 },
+  };
+  for (const item of items) {
+    const domain = domains[domainOfItem(item)];
+    domain.items += 1;
+    if (item.isFeatured) domain.featured += 1;
+  }
+
   const stats = {
     sources: config.sources.length,
     items: items.length,
     featured: items.filter(item => item.isFeatured).length,
     hot: hotItems.length,
     lastUpdated: now.toISOString(),
+    domains,
   };
   writeFileSync(join(outDir, 'stats.json'), JSON.stringify(stats, null, 2));
 
-  for (const species of ['pig', 'poultry', 'cattle', 'sheep', 'field', 'fruit', 'horticulture', 'general']) {
-    const matches = (item: ExportItem) => species === 'general'
-      ? item.subcategory === 'general'
-      : item.subcategory === species || item.species.split(',').includes(species);
+  // 频道清单来自 taxonomy，历史数据里的旧键（pig/cattle…）由 normalizeChannel 归一到新频道
+  for (const channel of CHANNEL_KEYS) {
+    const matches = (item: ExportItem) => normalizeChannel(item.subcategory) === channel;
     const subset = items.filter(matches);
-    writeFileSync(join(outDir, `items-${species}.json`), JSON.stringify(subset, null, 2));
-    writeFileSync(join(outDir, `hot-items-${species}.json`), JSON.stringify(hotItems.filter(matches), null, 2));
+    writeFileSync(join(outDir, `items-${channel}.json`), JSON.stringify(subset, null, 2));
+    writeFileSync(join(outDir, `hot-items-${channel}.json`), JSON.stringify(hotItems.filter(matches), null, 2));
   }
+
+  // 清掉 v1 残留的频道文件（items-pig.json 等），否则旧路由删了但数据还在
+  const validChannelFiles = new Set(
+    CHANNEL_KEYS.flatMap((channel) => [`items-${channel}.json`, `hot-items-${channel}.json`]),
+  );
+  for (const file of readdirSync(outDir)) {
+    const isChannelFile = file.endsWith('.json') && (file.startsWith('items-') || file.startsWith('hot-items-'));
+    if (isChannelFile && !validChannelFiles.has(file)) unlinkSync(join(outDir, file));
+  }
+
+  // 频道规模：空态页要显示「已接入 N 个信源 / 数据更新时间」，不能靠前端猜。
+  // sources 优先按「实际向该频道供过稿的源」统计——只按 defaultSubcategory 会得出
+  // 「aquaculture 0 个源却有 123 篇」这种自相矛盾的数（那批稿来自 general 源，靠 AI 分类归位）。
+  // 频道为空时才退回「默认指向该频道的源数」，那正是空态页该展示的「准备接多少源」。
+  const channelStats: Record<string, { items: number; sources: number; lastUpdated: string }> = {};
+  for (const channel of CHANNEL_KEYS) {
+    const inChannel = items.filter((item) => normalizeChannel(item.subcategory) === channel);
+    const contributing = new Set(inChannel.map((item) => item.sourceId).filter(Boolean));
+    const configured = config.sources.filter(
+      (source: any) => normalizeChannel(source.defaultSubcategory) === channel,
+    ).length;
+    channelStats[channel] = {
+      items: inChannel.length,
+      sources: contributing.size || configured,
+      lastUpdated: now.toISOString(),
+    };
+  }
+  writeFileSync(join(outDir, 'channel-stats.json'), JSON.stringify(channelStats, null, 2));
 
   const apiDir = join(outDir, 'api', 'v1');
   mkdirSync(apiDir, { recursive: true });

@@ -12,9 +12,9 @@
     "sourceType": "行业新闻站"
   },
   "sourceId": "agriland",
-  "species": "general",
-  "category": "aggtech",
-  "subcategory": "general",
+  "species": "cattle",
+  "category": "livestock",
+  "subcategory": "cattle-sheep",
   "techTags": "",
   "qualityScore": 57,
   "multiSourceCount": 1,

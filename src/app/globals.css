@@ -205,6 +205,23 @@ body {
   border-color: var(--m-chip-active-bg);
 }
 
+/* chip 上的计数：一眼看出某个大类是不是空的 */
+.m-chip-count {
+  margin-left: 6px;
+  font-size: 11px;
+  opacity: 0.6;
+  font-variant-numeric: tabular-nums;
+}
+
+.m-chip.is-active .m-chip-count {
+  opacity: 0.78;
+}
+
+/* 计数为 0 的分类淡化，但不隐藏也不禁用——空 tab 也要能点进去看说明 */
+.m-chip.is-empty:not(.is-active) {
+  opacity: 0.55;
+}
+
 /* 搜索框 */
 .m-search {
   display: flex;
@@ -1320,6 +1337,24 @@ body { min-height: 100dvh; font-size: 16px; }
 .m-source-select { min-height: 44px; max-width: 240px; border: 1px solid var(--m-chip-border); border-radius: var(--m-radius-sm); padding: 6px 32px 6px 12px; color: var(--m-ink); background: var(--m-surface); font: inherit; font-size: 14px; }
 .filter-count { margin-left: auto; color: var(--m-ink-muted); font-size: 13px; }
 .empty-state { padding: 48px 20px; text-align: center; color: var(--m-ink-muted); }
+
+/* ========== 频道空态（SPEC 12.9） ========== */
+.channel-empty {
+  margin: 20px 0;
+  padding: 36px 24px;
+  background: var(--m-surface);
+  border: 1px solid var(--m-border);
+  border-radius: 12px;
+  text-align: center;
+}
+.channel-empty-icon { font-size: 32px; line-height: 1; margin-bottom: 12px; }
+.channel-empty-title { font-size: 17px; font-weight: 500; color: var(--m-ink); margin-bottom: 8px; }
+.channel-empty-lead { font-size: 14px; color: var(--m-ink-muted); max-width: 520px; margin: 0 auto 20px; line-height: 1.7; }
+.channel-empty-meta { display: grid; gap: 10px; max-width: 520px; margin: 0 auto; text-align: left; font-size: 13px; }
+.channel-empty-meta > div { display: flex; gap: 12px; padding-top: 10px; border-top: 1px solid var(--m-divider); }
+.channel-empty-meta dt { flex: 0 0 76px; color: var(--m-ink-muted); }
+.channel-empty-meta dd { margin: 0; color: var(--m-ink); line-height: 1.6; }
+
 .m-chip { min-height: 44px; }
 a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid rgba(14, 116, 144, .35); outline-offset: 3px; }
 .detail-title-en { font-style: normal; }

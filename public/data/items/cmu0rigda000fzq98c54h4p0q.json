@@ -12,9 +12,9 @@
     "sourceType": "行业新闻站"
   },
   "sourceId": "futurefarming",
-  "species": "field",
+  "species": "fruit",
   "category": "crop",
-  "subcategory": "field",
+  "subcategory": "fruit",
   "techTags": "",
   "qualityScore": 75.4,
   "multiSourceCount": 1,

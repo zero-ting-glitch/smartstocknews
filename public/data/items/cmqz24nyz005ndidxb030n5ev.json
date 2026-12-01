@@ -12,9 +12,9 @@
     "sourceType": "行业新闻站"
   },
   "sourceId": "meatpoultry",
-  "species": "general",
-  "category": "aggtech",
-  "subcategory": "general",
+  "species": "pig",
+  "category": "livestock",
+  "subcategory": "swine-poultry",
   "techTags": "",
   "qualityScore": 64,
   "multiSourceCount": 1,

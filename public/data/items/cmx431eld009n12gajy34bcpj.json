@@ -12,9 +12,9 @@
     "sourceType": "行业新闻站"
   },
   "sourceId": "thepoultrysite",
-  "species": "poultry",
+  "species": "pig,poultry",
   "category": "livestock",
-  "subcategory": "poultry",
+  "subcategory": "swine-poultry",
   "techTags": "",
   "qualityScore": 58,
   "multiSourceCount": 1,

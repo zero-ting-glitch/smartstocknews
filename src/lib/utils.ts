@@ -1,3 +1,5 @@
+import { SPECIES } from './taxonomy';
+
 /**
  * 相对时间格式化
  */
@@ -89,31 +91,49 @@ export function getDateLabel(date: Date): { main: string; sub: string } {
 
 /**
  * 物种标签颜色映射
+ *
+ * 唯一来源是 taxonomy.ts 的 SPECIES，这里只做扁平化导出，
+ * 避免出现「加了一个物种但 CSS/映射没跟上」的两处维护。
  */
-export const speciesColors: Record<string, string> = {
-  pig: '#f472b6',      // 粉
-  poultry: '#a78bfa',  // 紫
-  cattle: '#34d399',   // 绿
-  sheep: '#fbbf24',    // 黄
-  field: '#fb923c',    // 橙
-  fruit: '#f87171',    // 红
-  horticulture: '#e879f9', // 紫粉
-  general: '#94a3b8',  // 灰
-};
+export const speciesColors: Record<string, string> = Object.fromEntries(
+  Object.entries(SPECIES).map(([key, def]) => [key, def.color]),
+);
 
 /**
  * 物种中文名映射
  */
-export const speciesNames: Record<string, string> = {
-  pig: '猪',
-  poultry: '禽',
-  cattle: '牛',
-  sheep: '羊',
-  field: '大田',
-  fruit: '果蔬',
-  horticulture: '园艺',
-  general: '综合',
-};
+export const speciesNames: Record<string, string> = Object.fromEntries(
+  Object.entries(SPECIES).map(([key, def]) => [key, def.name]),
+);
+
+/** 取物种主题色，未知值回落为中性灰 */
+export function speciesColor(key: string): string {
+  return SPECIES[key]?.color ?? '#94a3b8';
+}
+
+/**
+ * 主题色 → 低透明度底色。
+ * 标签改用内联取色后，新增物种不必再往 globals.css 里补一条 .tag-xxx。
+ */
+export function tint(hex: string, alpha = 0.08): string {
+  const value = hex.replace('#', '');
+  if (value.length !== 6) return `rgba(148, 163, 184, ${alpha})`;
+  const r = parseInt(value.slice(0, 2), 16);
+  const g = parseInt(value.slice(2, 4), 16);
+  const b = parseInt(value.slice(4, 6), 16);
+  return `rgba(${r}, ${g}, ${b}, ${alpha})`;
+}
+
+/** 主题色压暗，保证 11px 小字在白底上可读 */
+export function shade(hex: string, factor = 0.72): string {
+  const value = hex.replace('#', '');
+  if (value.length !== 6) return '#475569';
+  const channel = (start: number) => {
+    const next = Math.round(parseInt(value.slice(start, start + 2), 16) * factor);
+    return Math.min(255, Math.max(0, next)).toString(16).padStart(2, '0');
+  };
+  return `#${channel(0)}${channel(2)}${channel(4)}`;
+}
 
 /**
  * 信源等级标签颜色

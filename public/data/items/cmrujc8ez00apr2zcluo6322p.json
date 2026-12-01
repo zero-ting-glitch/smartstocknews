@@ -13,7 +13,7 @@
   },
   "sourceId": "wx_digits_agri",
   "species": "field",
-  "category": "aggtech",
+  "category": "crop",
   "subcategory": "field",
   "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
   "qualityScore": 59,

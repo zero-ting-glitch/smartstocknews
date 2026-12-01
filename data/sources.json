@@ -563,6 +563,34 @@
       "coreKeywords": "水产养殖|水质监测|物联网|传感器|溶氧|pH|智能增氧|数字化|精准|智慧渔业",
       "excludeKeywords": "价格|行情|批发|补贴|政策文件|通知|公告",
       "sourceType": "微信公众号"
+    },
+    {
+      "id": "tc-pet-tech",
+      "name": "TechCrunch Pet Tech",
+      "nameZh": "TechCrunch 宠物科技",
+      "url": "https://techcrunch.com/tag/pet-tech/",
+      "rssUrl": "https://techcrunch.com/tag/pet-tech/feed/",
+      "tier": "T2",
+      "type": "companion",
+      "defaultCategory": "companion",
+      "defaultSubcategory": "dog-cat",
+      "coreKeywords": "pet|dog|cat|smart collar|tracker|wearable|feeder|litter|aquarium|veterinary|animal health|pet tech|behavior|sensor|camera|app",
+      "excludeKeywords": "coupon|discount|deal of the day|hiring|job opening|weather",
+      "sourceType": "行业新闻站"
+    },
+    {
+      "id": "petfoodindustry",
+      "name": "Petfood Industry",
+      "nameZh": "宠物食品工业",
+      "url": "https://www.petfoodindustry.com",
+      "rssUrl": "https://www.petfoodindustry.com/rss",
+      "tier": "T1.5",
+      "type": "companion",
+      "defaultCategory": "companion",
+      "defaultSubcategory": "dog-cat",
+      "coreKeywords": "automation|automated|equipment|processing line|extrusion|inspection|sensor|software|technology|robotic|AI|machine vision|packaging|plant|scada",
+      "excludeKeywords": "recall|outbreak|lawsuit|obituary|webinar|podcast|calendar|award winner|ingredient price",
+      "sourceType": "行业新闻站"
     }
   ],
   "contentFarmBlacklist": [

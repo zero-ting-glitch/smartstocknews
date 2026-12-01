@@ -12,9 +12,9 @@
     "sourceType": "政府/协会/政策公告"
   },
   "sourceId": "agrinet",
-  "species": "general",
-  "category": "aggtech",
-  "subcategory": "general",
+  "species": "field",
+  "category": "crop",
+  "subcategory": "field",
   "techTags": "",
   "qualityScore": 63,
   "multiSourceCount": 1,

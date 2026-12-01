@@ -12,9 +12,9 @@
     "sourceType": "微信公众号"
   },
   "sourceId": "wx_lvshui",
-  "species": "general",
-  "category": "aggtech",
-  "subcategory": "general",
+  "species": "horticulture",
+  "category": "crop",
+  "subcategory": "horticulture",
   "techTags": "needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape,needs_full_scrape",
   "qualityScore": 84,
   "multiSourceCount": 1,
