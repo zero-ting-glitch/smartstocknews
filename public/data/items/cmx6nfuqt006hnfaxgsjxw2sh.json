@@ -1,0 +1,31 @@
+{
+  "id": "cmx6nfuqt006hnfaxgsjxw2sh",
+  "titleEn": "Now you can quantify your cat’s comings and goings too",
+  "titleZh": "现在你也可以量化猫咪的进出了",
+  "summaryZh": "英国宠物科技公司SureFlap推出一款App控制的宠物门，可推送宠物进出通知，支持远程锁门、设置宵禁、追踪昼夜活动规律，并可通过App共享控制权限。该产品售价160英镑（含Wi-Fi集线器），目前在英国官网开售，今年晚些时候将扩展至美国等七个市场。宠物需植入微芯片或佩戴RFID项圈方可使用。",
+  "featuredReason": "该新闻涉及猫犬智能硬件与数字化健康科技，产品具备远程控制、行为追踪和权限共享功能，与宠物智能硬件品类高度相关；虽材料较短、价格与市场细节有限，但作为新品发布信息，适合持续跟踪其市场扩展与用户反馈。",
+  "url": "https://techcrunch.com/2017/06/28/now-you-can-quantify-your-cats-comings-and-goings-too/",
+  "source": {
+    "name": "TechCrunch Pet Tech",
+    "nameZh": "TechCrunch 宠物科技",
+    "tier": "T2",
+    "sourceType": "行业新闻站"
+  },
+  "sourceId": "tc-pet-tech",
+  "species": "cat,dog",
+  "category": "companion",
+  "subcategory": "dog-cat",
+  "techTags": "",
+  "qualityScore": 76.6,
+  "multiSourceCount": 1,
+  "isFeatured": false,
+  "isHot": false,
+  "heatScore": 0,
+  "publishedAt": "2017-06-28T13:27:27.000Z",
+  "contentFull": "Cat owners rejoice! Now you can quantify the comings and goings of your furry friend — thanks to an app-controlled pet door that can send push notifications when Tibbles enters and leaves your abode.\n\nOther app-enabled features include the ability to remotely lock or unlock the pet door, set curfews, and track the habits of your pet via a visualization of their diurnal and nocturnal routines. Pet door controls can also be shared with others via the app so that, for example, a cat sitter can manage the permissions.\n\n \n \n\n \n \n\nUK pet tech firm SureFlap announced its plan for the gizmo earlier this year. The pet door, which is also suitable for small dogs, is now up for sale in the UK, initially via the company’s website — with an RRP of £160, which includes a wi-fi hub to link the door to your home Internet connection.\n\nSureFlap says it will expand availability to the US and six other markets later this year.\n\nPets either need to be microchipped or else wear a collar with an RFID tag for the door’s features to function. Another general advantage of a microchipped pet door is to prevent neighborhood animals sneaking into your house via the cat flap and snaffling your pet’s food.",
+  "translationZh": "猫主人有福了！现在你可以量化毛孩子进进出出的次数——这要归功于一款App控制的宠物门，当猫咪Tibbles进出你家时，它能推送通知。\n\n其他App功能包括远程锁定或解锁宠物门、设置宵禁，以及通过可视化宠物的昼夜活动规律来追踪其习惯。宠物门的控制权限还可以通过App共享给他人，例如让上门喂猫人管理进出权限。\n\n英国宠物科技公司SureFlap今年早些时候宣布了这款设备的计划。这款宠物门也适用于小型犬，目前已在英国开售，初期通过公司官网销售——建议零售价160英镑，包含一个将门连接到家庭互联网的Wi-Fi集线器。\n\nSureFlap表示，今年晚些时候将把销售范围扩展至美国和其他六个市场。\n\n宠物需要植入微芯片，或佩戴带有RFID标签的项圈，宠物门的功能才能生效。微芯片宠物门的另一个普遍优势是防止邻居家的动物通过猫洞溜进你家，偷吃你家宠物的食物。",
+  "images": [],
+  "author": "Natasha Lomas",
+  "contentHtml": "Cat owners rejoice! Now you can quantify the comings and goings of your furry friend -- thanks to an app-controlled pet door that can send push notifications when Tibbles enters and leaves your abode.",
+  "scrapeMethod": "web_scrape"
+}

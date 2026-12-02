@@ -1,0 +1,31 @@
+{
+  "id": "cmx6nfupl005znfaxu1t1zqcf",
+  "titleEn": "Former Huami employees launch SATELLAI, a satellite pet tracker, at CES 2025",
+  "titleZh": "前华米员工推出SATELLAI卫星宠物追踪器，亮相CES 2025",
+  "summaryZh": "SATELLAI在CES 2025展示了一款可直接连接卫星的宠物追踪器和智能项圈，无需LTE信号，具备健康监测、活动追踪和AI教练功能。公司由前华米员工Mark Mao创立，产品采用高通9205S调制解调器、太阳能充电和双频GPS信号，计划2025年2月推出项圈、春季推出追踪器，价格待定。",
+  "featuredReason": "该新闻涉及宠物智能硬件与数字化健康科技，直接关联猫犬品类。产品创新点突出：首款直接卫星连接的狗追踪器、太阳能充电、双频GPS、健康监测与AI教练，且创始团队有华米背景，对行业有参考价值。信息量适中，但价格和具体上市细节未定，实践价值稍保守。适合作为宠物科技前沿动态跟踪。",
+  "url": "https://techcrunch.com/2025/01/08/former-huami-employees-launch-satellai-a-satellite-pet-tracker-at-ces-2025/",
+  "source": {
+    "name": "TechCrunch Pet Tech",
+    "nameZh": "TechCrunch 宠物科技",
+    "tier": "T2",
+    "sourceType": "行业新闻站"
+  },
+  "sourceId": "tc-pet-tech",
+  "species": "dog",
+  "category": "companion",
+  "subcategory": "dog-cat",
+  "techTags": "",
+  "qualityScore": 82,
+  "multiSourceCount": 1,
+  "isFeatured": false,
+  "isHot": false,
+  "heatScore": 0,
+  "publishedAt": "2025-01-08T16:34:06.000Z",
+  "contentFull": "With the smart pet wearable market estimated at $3.69 billion in 2024, a new startup in the pet tech space is entering the scene with a dog tracker and collar that can directly link with satellite tracking without needing an LTE signal.\n\nAt CES 2025, SATELLAI presented its pet tracker and smart collar, which include features such as health monitoring, activity tracking, and even an AI coach (accessible through the companion app) to give guidance on training and pet care recommendations tailored to your specific dog. \n\n \n \n\n \n \n\nThe company was founded by Mark Mao, now CEO, who previously worked at Huami, the Chinese smart wearables company behind Amazfit, a Fitbit competitor. Mao conceived the idea for SATELLAI after he discovered that his dog had injured its leg while he was away. The smart collar is equipped with seven different sensors that monitor the pet’s health, including breath and heart rate, according to the company.\n\nAlthough there is a wide array of pet trackers and smart collars available, SATELLAI says its offerings stand out in several ways. For example, the tracker uses a Qualcomm 9205S modem, letting it connect directly with satellite tracking without needing a terrestrial signal like LTE. This means it’ll continuously transmit a location, even in remote areas lacking nearby cell towers. The company claims this is the first dog tracker to offer this type of direct satellite connectivity. \n\nThe tracker also features a built-in solar panel, so it can recharge while the dog wears it. SATELLAI offers a harness that the tracker can attach to. \n\nAdditionally, the SATELLAI collar uses dual signal transmitters for L1 (which is the oldest GPS signal) and L5 (the most advanced) signals, which are meant to provide more accurate positioning in cluttered environments. The company explains that using two different bandwidths is helpful when the collar is around many objects — such as trees, walls, and so on — for signals to bounce off of. \n\nIt also offers features like virtual fencing and different types of correctional feedback to minimize barking or prevent dogs from walking up to specific areas, like a swimming pool or thorny rose bushes. \n\n \n\n \n \n\nSATELLAI’s smart collar will be available in February, while the company tentatively plans to launch the tracker sometime in the spring. The final price of either product has yet to be determined.\n\nThis story was updated after publication. \n\nCheck out more CES 2025 coverage, including …\n\n \n \n\n \n \n\nOur ongoing live CES updates\n\nNvidia’s ‘personal AI supercomputer’ reveal\n\nToyota and Nvidia’s new partnership\n\nKirin’s electric salt spoon\n\nSegway’s two new e-bikes",
+  "translationZh": "随着智能宠物可穿戴市场在2024年估值达到36.9亿美元，宠物科技领域的一家新创公司带着一款狗追踪器和项圈进入市场，该产品可直接连接卫星追踪，无需LTE信号。\n\n在CES 2025上，SATELLAI展示了其宠物追踪器和智能项圈，功能包括健康监测、活动追踪，甚至还有一个AI教练（通过配套应用访问），可根据你的特定犬只提供训练和宠物护理建议。\n\n该公司由现任CEO Mark Mao创立，他此前曾在华米工作，华米是推出Amazfit的中国智能可穿戴公司，也是Fitbit的竞争对手。Mao在发现自己的狗在他外出时腿部受伤后，萌生了SATELLAI的想法。据该公司称，这款智能项圈配备了七种不同的传感器，用于监测宠物的健康，包括呼吸和心率。\n\n尽管市面上有各种各样的宠物追踪器和智能项圈，但SATELLAI表示其产品在几个方面脱颖而出。例如，该追踪器使用高通9205S调制解调器，使其能够直接连接卫星追踪，而无需LTE等地面信号。这意味着即使在附近没有蜂窝基站的偏远地区，它也能持续传输位置。该公司声称这是首款提供此类直接卫星连接的狗追踪器。\n\n该追踪器还内置太阳能面板，因此可以在狗佩戴时充电。SATELLAI提供了一种可将追踪器附在其上的胸背带。\n\n此外，SATELLAI项圈使用双信号发射器处理L1（最古老的GPS信号）和L5（最先进的）信号，旨在在杂乱环境中提供更准确的定位。该公司解释说，当项圈周围有许多物体（如树木、墙壁等）导致信号反射时，使用两种不同带宽会有所帮助。\n\n它还提供虚拟围栏和不同类型的纠正反馈等功能，以尽量减少吠叫或防止狗走近特定区域，如游泳池或带刺的玫瑰丛。\n\nSATELLAI的智能项圈将于2月上市，而该公司暂计划在春季某个时候推出追踪器。两款产品的最终价格尚未确定。\n\n本文发布后已更新。\n\n查看更多CES 2025报道，包括……\n\n我们持续的CES现场更新\n\n英伟达的“个人AI超级计算机”发布\n\n丰田与英伟达的新合作\n\n麒麟的电动盐勺\n\nSegway的两款新电动自行车",
+  "images": [],
+  "author": "Lauren Forristal",
+  "contentHtml": "With the smart pet wearable market estimated at $3.69 billion in 2024, a new startup in the pet tech space is entering the scene with a dog tracker and collar that can directly link with satellite tracking without needing an LTE signal. At CES 2025, SATELLAI presented its pet tracker and smart collar, which include […]",
+  "scrapeMethod": "web_scrape"
+}

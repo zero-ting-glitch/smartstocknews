@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "id": "cmx6nfts1004lnfaxwo4d4acl",
+    "titleEn": "From fire to flexibility: Ranches quickly adopt virtual fencing",
+    "titleZh": "从火灾到灵活性：牧场迅速采用虚拟围栏",
+    "summaryZh": "文章报道了美国内布拉斯加州牧场在野火后采用虚拟围栏技术的案例。虚拟围栏项圈可替代昂贵物理围栏，帮助牧场主在崎岖地形和信号薄弱地区管理牛群，并拓展放牧利用。文章还介绍了Monil、NoFence、Halter等公司的产品特点，澄清了关于虚拟围栏的常见误区，包括 perimeter fence 必要性、安装时间、连接方式等。",
+    "featuredReason": "该报道以真实牧场案例说明虚拟围栏在野火后替代物理围栏、提升放牧灵活性的实际价值，并系统澄清成本、安装、连接等常见误区，对牛羊肉牛及羊业生产者具有较强参考意义；技术仍在快速演进，适合持续跟踪。",
+    "url": "https://www.farmprogress.com/livestock/from-fire-to-flexibility-ranches-quickly-adopt-virtual-fencing",
+    "source": {
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "farmprogress",
+    "species": "cattle,sheep",
+    "category": "livestock",
+    "subcategory": "cattle-sheep",
+    "techTags": "",
+    "qualityScore": 84.6,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "heatScore": 27.9,
+    "publishedAt": "2026-12-01T08:00:00.000Z"
+  }
+]

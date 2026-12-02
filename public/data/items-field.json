@@ -1,5 +1,80 @@
 [
   {
+    "id": "cmx6nepo50001nfaxrhsjef6g",
+    "titleEn": "Agrivaux equips Metis hoes with camera-guided InRow technology",
+    "titleZh": "Agrivaux为Metis锄具加装摄像头引导的行内除草模块",
+    "summaryZh": "比利时农机制造商Agrivaux为其Metis锄具推出InRow模块，利用Ullmanna的AI摄像头识别作物，通过液压控制的锄刀在作物行内植株间除草。2021年及以后机型的现有用户可加装该模块。Agrivaux还提供Metis Vario可变行距版本，适用于甜菜和玉米等作物。",
+    "featuredReason": "该新闻涉及大田作物机械除草中的AI摄像头行内除草技术，对关注精准农业和除草自动化的读者有跟踪价值；但材料为单一产品发布，缺乏实测数据与价格信息，重要性有限。",
+    "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/agrivaux-metis-hoes-camera-guided-inrow-technology/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 75.4,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 57.7,
+    "publishedAt": "2026-12-02T10:00:00.000Z"
+  },
+  {
+    "id": "cmx6nftri004dnfaxmp46qyqa",
+    "titleEn": "Satellite data can give farmers an early market edge",
+    "titleZh": "卫星数据助农民抢占市场先机",
+    "summaryZh": "Treefera公司利用卫星影像与AI模型提前预测作物产量，比美国农业部报告更早为农民提供市场信号。创始人Jonathan Horn指出，这种数据优势可帮助农民提前决策销售、期货头寸和仓储，尤其在厄尔尼诺年份重塑小麦和大豆前景时。巴西南部大豆玉米丰收、北部减产可能收紧全球供应并支撑美国出口需求。",
+    "featuredReason": "该新闻展示了卫星+AI产量预测在农业营销中的实际应用，对种植户提前决策具有参考价值，且涉及厄尔尼诺对小麦大豆的潜在影响，适合跟踪农业数据服务与市场策略的结合趋势。",
+    "url": "https://www.farmprogress.com/marketing/satellite-data-can-give-farmers-an-early-market-edge",
+    "source": {
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "farmprogress",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 75,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 54.3,
+    "publishedAt": "2026-12-02T08:00:00.000Z"
+  },
+  {
+    "id": "cmx6nftrn004fnfaxsevddxz5",
+    "titleEn": "New irrigation tech could boost water use efficiency",
+    "titleZh": "新型灌溉技术有望提升用水效率",
+    "summaryZh": "密西西比三角洲地区沟灌面积超500万英亩，主要依赖地下水，含水层年损失约30万英亩英尺。密西西比州立大学和阿肯色大学分别研发出Poly Punch自动打孔技术和无坑尾水回收泵，两者均符合美国农业部EQIP资助条件。田间数据显示，尾水回收泵系统可节水27%、增产15.3蒲式耳/英亩，用水效率提升24%。",
+    "featuredReason": "该报道聚焦大田沟灌节水与尾水回收两项已商业化、可申请EQIP资助的实用技术，并给出三年田间对比数据（节水27%、增产15.3蒲式耳/英亩、用水效率提升24%），对地下水超采区种植者具有直接参考价值；技术细节和联系渠道完整，适合持续跟踪其推广效果与资助落地情况。",
+    "url": "https://www.farmprogress.com/technology/new-irrigation-tech-could-boost-water-use-efficiency",
+    "source": {
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "farmprogress",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 84.6,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "heatScore": 38.8,
+    "publishedAt": "2026-12-01T15:16:20.000Z"
+  },
+  {
     "id": "cmx4324yj00av12ga90vzpt55",
     "titleEn": "Propane tractors could return to farms after 52 years",
     "titleZh": "丙烷拖拉机或时隔52年重返农田",
@@ -21,7 +96,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 37.8,
+    "heatScore": 0,
     "publishedAt": "2026-11-30T13:15:09.000Z"
   },
   {

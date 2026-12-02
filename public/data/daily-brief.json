@@ -1,38 +1,38 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "items": [
     {
-      "id": "cmx2zb0vc01hhni8kg5x8nxvz",
-      "titleEn": "Nov 30InterviewPig ProgressMarianne Kaiser (Aarhus University): 'Sows are telling many  stories that go unnoticed'Targeted information can translate into targeted management and treatments of sows, to make sure the animals’ longevity can be sustainably supported.",
-      "titleZh": "奥胡斯大学Marianne Kaiser：母猪在诉说被忽视的故事",
-      "summaryZh": "丹麦奥胡斯大学助理教授Marianne Kaiser在专访中阐述母猪长寿的三大意义——动物福利、经济效益与环境 impact，并指出精准畜牧技术（PLF）通过唾液、血液生物标志物及行为监测等手段，可实现母猪健康的早期诊断与精准管理。她强调技术是补充而非替代人力，并展望大数据与算法在育种选择中的应用前景。",
-      "featuredReason": "该专访将精准畜牧技术与母猪长寿这一行业热点议题紧密结合，提供了生物标志物监测、大数据诊断等前沿思路，并深入剖析了动物福利、经济效益与环境影响的联动关系，对智慧畜牧从业者具有战略参考价值。",
-      "url": "https://www.foodagribusiness.world/pigs/sows-are-telling-so-many",
+      "id": "cmx6nepo50001nfaxrhsjef6g",
+      "titleEn": "Agrivaux equips Metis hoes with camera-guided InRow technology",
+      "titleZh": "Agrivaux为Metis锄具加装摄像头引导的行内除草模块",
+      "summaryZh": "比利时农机制造商Agrivaux为其Metis锄具推出InRow模块，利用Ullmanna的AI摄像头识别作物，通过液压控制的锄刀在作物行内植株间除草。2021年及以后机型的现有用户可加装该模块。Agrivaux还提供Metis Vario可变行距版本，适用于甜菜和玉米等作物。",
+      "featuredReason": "该新闻涉及大田作物机械除草中的AI摄像头行内除草技术，对关注精准农业和除草自动化的读者有跟踪价值；但材料为单一产品发布，缺乏实测数据与价格信息，重要性有限。",
+      "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/agrivaux-metis-hoes-camera-guided-inrow-technology/",
       "source": {
-        "name": "Pig Progress",
-        "nameZh": "猪业进展",
-        "tier": "T1.5",
+        "name": "Future Farming",
+        "nameZh": "未来农业",
+        "tier": "T1",
         "sourceType": "行业新闻站"
       },
-      "sourceId": "pigprogress",
-      "species": "pig",
-      "category": "livestock",
-      "subcategory": "swine-poultry",
+      "sourceId": "futurefarming",
+      "species": "field",
+      "category": "crop",
+      "subcategory": "field",
       "techTags": "",
-      "qualityScore": 79.4,
+      "qualityScore": 75.4,
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 38.9,
-      "publishedAt": "2026-11-30T06:00:00.068Z"
+      "heatScore": 57.7,
+      "publishedAt": "2026-12-02T10:00:00.000Z"
     },
     {
-      "id": "cmx4324yj00av12ga90vzpt55",
-      "titleEn": "Propane tractors could return to farms after 52 years",
-      "titleZh": "丙烷拖拉机或时隔52年重返农田",
-      "summaryZh": "丙烷教育与研究委员会联合西南研究院及Daedong公司，正在开发100至140马力丙烷拖拉机原型，计划建造两台演示样机并开展为期一年的田间试验。该马力段是美国最大拖拉机类别，且超过80万农场已现场储存丙烷。现代柴油机排放系统复杂，丙烷发动机可 largely 跳过相关设备，为这一沉寂52年的技术带来新机会。",
-      "featuredReason": "该新闻涉及美国最大马力段拖拉机的替代燃料技术验证，且丙烷在农场已有储运基础，对关注农机动力多元化、排放合规成本及柴油价格风险的读者具有跟踪价值；但目前仅为原型和试验计划，尚无性能、成本与排放认证数据，实践参考有限，适合持续关注后续田间试验结果。",
-      "url": "https://www.farmprogress.com/tv-and-radio/propane-tractors-could-return-to-farms-after-52-years",
+      "id": "cmx6nftri004dnfaxmp46qyqa",
+      "titleEn": "Satellite data can give farmers an early market edge",
+      "titleZh": "卫星数据助农民抢占市场先机",
+      "summaryZh": "Treefera公司利用卫星影像与AI模型提前预测作物产量，比美国农业部报告更早为农民提供市场信号。创始人Jonathan Horn指出，这种数据优势可帮助农民提前决策销售、期货头寸和仓储，尤其在厄尔尼诺年份重塑小麦和大豆前景时。巴西南部大豆玉米丰收、北部减产可能收紧全球供应并支撑美国出口需求。",
+      "featuredReason": "该新闻展示了卫星+AI产量预测在农业营销中的实际应用，对种植户提前决策具有参考价值，且涉及厄尔尼诺对小麦大豆的潜在影响，适合跟踪农业数据服务与市场策略的结合趋势。",
+      "url": "https://www.farmprogress.com/marketing/satellite-data-can-give-farmers-an-early-market-edge",
       "source": {
         "name": "Farm Progress",
         "nameZh": "农场进展",
@@ -44,12 +44,37 @@
       "category": "crop",
       "subcategory": "field",
       "techTags": "",
-      "qualityScore": 67.4,
+      "qualityScore": 75,
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 37.8,
-      "publishedAt": "2026-11-30T13:15:09.000Z"
+      "heatScore": 54.3,
+      "publishedAt": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "id": "cmx6nf5ae001tnfaxigpbvpl1",
+      "titleEn": "Poultry labor shortage: why skilled staff are harder to find and what producers can do",
+      "titleZh": "家禽业劳动力短缺：为何熟练员工更难找，生产者能做什么",
+      "summaryZh": "文章指出，现代家禽养殖场规模扩大、技术复杂度提升，员工需兼具动物管理技能与技术专长，但农业劳动力池持续萎缩，且与其他行业争夺技术人才。日常工作中大量时间仍用于人工巡检而非基于数据决策。文章建议通过远程监测与传感器技术减少例行检查，让员工聚焦异常与决策，但强调技术只辅助而非替代养殖经验。该文为dol-sensors赞助内容。",
+      "featuredReason": "该文为赞助内容，核心观点（劳动力短缺、技术辅助管理）在行业内并非新论，新颖性有限；但家禽劳动力结构性短缺是长期趋势，对规模化禽场管理者有跟踪价值，且提供了从人工巡检转向异常管理的可操作思路。材料篇幅较短且含推广性质，实践价值需谨慎看待。",
+      "url": "https://www.thepoultrysite.com/news/2026/12/poultry-labor-shortage-skilled-staff",
+      "source": {
+        "name": "The Poultry Site",
+        "nameZh": "禽业网",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "thepoultrysite",
+      "species": "poultry",
+      "category": "livestock",
+      "subcategory": "swine-poultry",
+      "techTags": "",
+      "qualityScore": 66,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 47.5,
+      "publishedAt": "2026-12-02T09:27:00.000Z"
     }
   ]
 }

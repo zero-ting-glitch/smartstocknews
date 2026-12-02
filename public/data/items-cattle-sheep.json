@@ -1,5 +1,55 @@
 [
   {
+    "id": "cmx6nfts1004lnfaxwo4d4acl",
+    "titleEn": "From fire to flexibility: Ranches quickly adopt virtual fencing",
+    "titleZh": "从火灾到灵活性：牧场迅速采用虚拟围栏",
+    "summaryZh": "文章报道了美国内布拉斯加州牧场在野火后采用虚拟围栏技术的案例。虚拟围栏项圈可替代昂贵物理围栏，帮助牧场主在崎岖地形和信号薄弱地区管理牛群，并拓展放牧利用。文章还介绍了Monil、NoFence、Halter等公司的产品特点，澄清了关于虚拟围栏的常见误区，包括 perimeter fence 必要性、安装时间、连接方式等。",
+    "featuredReason": "该报道以真实牧场案例说明虚拟围栏在野火后替代物理围栏、提升放牧灵活性的实际价值，并系统澄清成本、安装、连接等常见误区，对牛羊肉牛及羊业生产者具有较强参考意义；技术仍在快速演进，适合持续跟踪。",
+    "url": "https://www.farmprogress.com/livestock/from-fire-to-flexibility-ranches-quickly-adopt-virtual-fencing",
+    "source": {
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "farmprogress",
+    "species": "cattle,sheep",
+    "category": "livestock",
+    "subcategory": "cattle-sheep",
+    "techTags": "",
+    "qualityScore": 84.6,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "heatScore": 27.9,
+    "publishedAt": "2026-12-01T08:00:00.000Z"
+  },
+  {
+    "id": "cmx6neq890007nfaxqaukyacu",
+    "titleEn": "How George Lucas’ sheep inspired an ICU nurse to change livestock management",
+    "titleZh": "从ICU护士到羊场创业者：乔治·卢卡斯的羊如何催生LivestockDoc",
+    "summaryZh": "重症监护护士Emily Vincent因养羊遭遇兽医短缺，创立AI辅助护理平台LivestockDoc。该平台通过对话引导农户评估动物健康状况、记录用药并分派护理任务，旨在帮助农户区分紧急情况与可观察情形，而非替代兽医。目前应用处于免费测试阶段，已开展30个试点。",
+    "featuredReason": "该案例将重症监护护理方法论与AI对话工具结合，切入兽医短缺这一结构性痛点，对牛羊养殖健康管理有现实参考价值；但产品尚处测试期，效果数据与规模化验证不足，适合作为农业科技与动物健康交叉领域的跟踪案例。",
+    "url": "https://agfundernews.com/how-george-lucas-sheep-inspired-an-icu-nurse-to-change-livestock-management",
+    "source": {
+      "name": "AgFunderNews",
+      "nameZh": "农业科技投",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "agfundernews",
+    "species": "sheep",
+    "category": "livestock",
+    "subcategory": "cattle-sheep",
+    "techTags": "",
+    "qualityScore": 78.8,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-11-30T16:35:36.000Z"
+  },
+  {
     "id": "cmwsxxpbi000htmmsxv2kq4ir",
     "titleEn": "In pictures | Eima focuses on batteries, autonomy and robotics",
     "titleZh": "Eima展会聚焦电池、自主性与机器人技术",
@@ -669,7 +719,7 @@
     "techTags": "",
     "qualityScore": 88,
     "multiSourceCount": 1,
-    "isFeatured": false,
+    "isFeatured": true,
     "isHot": false,
     "heatScore": 0,
     "publishedAt": ""

@@ -1,0 +1,35 @@
+{
+  "id": "cmx6nffdm003dnfax6fmrwwq2",
+  "titleEn": "Dec 1NewsPoultry WorldComing soon: Webinar on what gut health monitoring revealsPoultry experts will discuss how gut microbiome diagnostics can improve flock health, performance and nutritional management in a 10 December webinar.",
+  "titleZh": "网络研讨会预告：肠道健康监测能揭示什么",
+  "summaryZh": "Poultry World将于12月10日举办网络研讨会，聚焦家禽肠道微生物组诊断。三位专家将分别讲解肠道微生物与免疫系统的关联、通过泄殖腔拭子和靶向DNA标记评估肠道完整性、发酵与微生物平衡，以及如何利用数据驱动洞察在肉鸡养殖周期中支持更早、更有针对性的营养和管理决策。",
+  "featuredReason": "该新闻为行业网络研讨会预告，主题聚焦家禽肠道健康诊断与数据驱动管理，与智慧养殖的健康监测方向相关，但材料仅为活动介绍，缺乏具体研究数据或产品细节，实践价值有限，适合作为行业动态跟踪。",
+  "url": "https://www.foodagribusiness.world/poultry/coming-soon-webinar-on-what-gut-health-monitoring-reveals",
+  "source": {
+    "name": "Poultry World",
+    "nameZh": "禽业世界",
+    "tier": "T1.5",
+    "sourceType": "行业新闻站"
+  },
+  "sourceId": "poultryworld",
+  "species": "poultry",
+  "category": "livestock",
+  "subcategory": "swine-poultry",
+  "techTags": "",
+  "qualityScore": 65,
+  "multiSourceCount": 1,
+  "isFeatured": false,
+  "isHot": false,
+  "heatScore": 15.5,
+  "publishedAt": "2026-12-01T12:47:57.734Z",
+  "contentFull": "Coming soon: Webinar on what gut health monitoring reveals\n\nThe poultry gut microbiome plays a central role in bird health, performance and resilience, yet understanding what is happening inside the flock remains a challenge. New diagnostic tools are now making it possible to measure gut health more accurately and translate complex biological data into practical management decisions.\n\nSunita van Es-SahotaEditor Poultry World\n\nDec 1\n\nNews\n\nIn this Poultry World webinar, which will take place on 10 December at 15:00 CET, you will hear from the following expert speakers: \n\nNadia Everaert, Professor at KU Leuven, will explain the connection between gut microbes and the poultry immune system. \n\nJoost Thijssen, founder and interim CEO at Florates B.V., dives into how Florates assesses gut integrity, fermentation and microbial balance using cloacal swabs and targeted DNA markers, illustrating how individual bird results can reveal important flock-level patterns. \n\nMaría García Suárez, global solution manager – gut health and immunity at Orffa, will discuss how data-driven insights can support earlier, more informed and targeted nutritional and management decisions throughout the broiler cycle. \n\nRegister now to join us live on Thursday, 10 December 2026 at 15:00 CET.",
+  "translationZh": "家禽肠道微生物组在禽类健康、生产性能和抗逆性中发挥着核心作用，但了解鸡群内部正在发生什么仍然是一项挑战。新的诊断工具如今使得更准确地测量肠道健康、并将复杂的生物学数据转化为实用的管理决策成为可能。\n\n在本次Poultry World网络研讨会中（将于欧洲中部时间12月10日15:00举行），您将听到以下专家演讲者的分享：\n\nKU Leuven教授Nadia Everaert将解释肠道微生物与家禽免疫系统之间的联系。\n\nFlorates B.V.创始人兼临时首席执行官Joost Thijssen将深入介绍Florates如何利用泄殖腔拭子和靶向DNA标记评估肠道完整性、发酵和微生物平衡，并说明个体鸡只的结果如何揭示重要的群体层面规律。\n\nOrffa全球解决方案经理——肠道健康与免疫María García Suárez将讨论数据驱动的洞察如何在整个肉鸡养殖周期中支持更早、更明智、更有针对性的营养和管理决策。\n\n立即注册，参加我们于2026年12月10日（星期四）欧洲中部时间15:00进行的直播。",
+  "images": [
+    "https://www.foodagribusiness.world/_next/image?url=%2Fapi%2Fucms-image%3Fpath%3D%252Fapi%252Fmedia%252Ffile%252Fimported-image-2458eb100222238c.png&w=3840&q=75&dpl=e235558fd8a170c57b6f73c973547968fa6e7a0d",
+    "https://www.foodagribusiness.world/_next/image?url=%2Fapi%2Fucms-image%3Fpath%3D%252Fapi%252Fmedia%252Ffile%252FWebinar%252520%252520(1)-resize-2000.jpeg&w=3840&q=75&dpl=e235558fd8a170c57b6f73c973547968fa6e7a0d",
+    "https://www.foodagribusiness.world/_next/image?url=%2Fapi%2Fucms-image%3Fpath%3D%252Fapi%252Fmedia%252Ffile%252FSpeakers%252520horizontal.png&w=3840&q=75&dpl=e235558fd8a170c57b6f73c973547968fa6e7a0d"
+  ],
+  "author": "Sunita van Es-Sahota",
+  "contentHtml": "",
+  "scrapeMethod": "web_scrape"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "cmx6nfuqk006dnfax9ageqgna",
+  "titleEn": "Furbo unveils treat-tossing dog camera with smart alerts, like when your dog is pacing",
+  "titleZh": "Furbo推出可投喂零食的智能狗摄像头，新增行为警报功能",
+  "summaryZh": "Furbo发布新版狗摄像头，号称首款AI驱动产品，利用机器学习和计算机视觉检测狗狗咀嚼、踱步或与其它狗玩耍等行为，并自动拍照、提醒有人进入视野。硬件升级包括1080p高清、4倍变焦、160度广角、夜视和可装100多个零食的容器。产品售价249美元，与Petcube Bites竞争。",
+  "featuredReason": "该新闻涉及宠物智能硬件与数字化健康监测，AI行为识别是宠物科技的重要趋势，但材料较简短，缺乏技术细节和实测数据，适合作为行业动态跟踪。",
+  "url": "https://techcrunch.com/2017/11/14/furbo-unveils-treat-tossing-dog-camera-with-smart-alerts-like-when-your-dog-is-pacing/",
+  "source": {
+    "name": "TechCrunch Pet Tech",
+    "nameZh": "TechCrunch 宠物科技",
+    "tier": "T2",
+    "sourceType": "行业新闻站"
+  },
+  "sourceId": "tc-pet-tech",
+  "species": "dog",
+  "category": "companion",
+  "subcategory": "dog-cat",
+  "techTags": "",
+  "qualityScore": 74.6,
+  "multiSourceCount": 1,
+  "isFeatured": false,
+  "isHot": false,
+  "heatScore": 0,
+  "publishedAt": "2017-11-14T14:00:56.000Z",
+  "contentFull": "Furbo, the dog camera that lets you communicate with your pet and also tosses treats to your dog when you’re away, has launched a new version that provides alerts to help you keep tabs on your pup’s behavior.\n\nFurbo is calling this the “first AI-powered dog camera,” which uses machine learning and computer vision to detect when your dog is chewing, pacing back and forth, or playing with another pup. Furbo will also automatically take a photo of your pup when it’s looking at the camera and let you know when a human (like a dog-walker or puppy thief) comes into view.\n\n \n \n\n \n \n\nThe upgraded Furbo also comes with a 1080p HD camera with 4x zoom, a 160-degree wide-angle lens, night vision and a container that can hold more than 100 treats.\n\nFurbo, which first launched last year following a $511,302 Indiegogo campaign, retails for $249. One competitor in this space includes Petcube, which has raised a total of $14 million. Petcube sells two devices. The first is Petcube Play, a $199.99 product that lets you see and talk to your pet. The other, Petcube Bites, does everything the Play does plus slings treats. Petcube Bites is the same cost as the Furbo, $249.",
+  "translationZh": "Furbo是一款狗摄像头，让你能与宠物交流，并在你外出时向狗狗投掷零食。该公司推出了新版本，可提供警报，帮助你密切关注狗狗的行为。\n\nFurbo称这是“首款AI驱动的狗摄像头”，它利用机器学习和计算机视觉来检测狗狗何时咀嚼、来回踱步或与另一只狗玩耍。当狗狗看向摄像头时，Furbo还会自动拍照，并在有人（如遛狗者或偷狗贼）进入视野时通知你。\n\n升级版Furbo还配备1080p高清摄像头，支持4倍变焦、160度广角镜头、夜视功能，以及一个可容纳100多个零食的容器。\n\nFurbo去年在Indiegogo众筹到511,302美元后首次推出，零售价为249美元。该领域的一个竞争对手是Petcube，该公司已融资总计1400万美元。Petcube销售两款设备。第一款是Petcube Play，售价199.99美元，可让你看到并与宠物交谈。另一款Petcube Bites具备Play的所有功能，还能投掷零食。Petcube Bites的价格与Furbo相同，为249美元。",
+  "images": [],
+  "author": "Megan Rose Dickey",
+  "contentHtml": "Furbo, the dog camera that lets you communicate with your pet and also tosses treats to your dog when you’re away, has launched a new version that provides alerts to help you keep tabs on your pup’s behavior. Furbo is calling this the “first AI-powered dog camera,” which uses machine learning and computer vision to […]",
+  "scrapeMethod": "web_scrape"
+}

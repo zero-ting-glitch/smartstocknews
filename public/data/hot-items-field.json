@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "id": "cmx6nftrn004fnfaxsevddxz5",
+    "titleEn": "New irrigation tech could boost water use efficiency",
+    "titleZh": "新型灌溉技术有望提升用水效率",
+    "summaryZh": "密西西比三角洲地区沟灌面积超500万英亩，主要依赖地下水，含水层年损失约30万英亩英尺。密西西比州立大学和阿肯色大学分别研发出Poly Punch自动打孔技术和无坑尾水回收泵，两者均符合美国农业部EQIP资助条件。田间数据显示，尾水回收泵系统可节水27%、增产15.3蒲式耳/英亩，用水效率提升24%。",
+    "featuredReason": "该报道聚焦大田沟灌节水与尾水回收两项已商业化、可申请EQIP资助的实用技术，并给出三年田间对比数据（节水27%、增产15.3蒲式耳/英亩、用水效率提升24%），对地下水超采区种植者具有直接参考价值；技术细节和联系渠道完整，适合持续跟踪其推广效果与资助落地情况。",
+    "url": "https://www.farmprogress.com/technology/new-irrigation-tech-could-boost-water-use-efficiency",
+    "source": {
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "farmprogress",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 84.6,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "heatScore": 38.8,
+    "publishedAt": "2026-12-01T15:16:20.000Z"
+  }
+]

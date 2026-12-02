@@ -1,0 +1,31 @@
+{
+  "id": "cmx6nfuqy006jnfaxb6cfqo49",
+  "titleEn": "SureFlap has an app-controlled pet door in the pipeline",
+  "titleZh": "SureFlap将推出App控制的宠物门",
+  "summaryZh": "英国公司SureFlap宣布今夏推出可通过App远程控制的微芯片宠物门Microchip Pet Door Connect。该产品允许主人远程锁定/解锁、设置宵禁时间、接收宠物进出通知并记录活动轨迹，还可共享App权限给宠物保姆。产品售价119.99英镑，集线器49.99英镑，套装159.99英镑，需1Mbps宽带和以太网口，使用4节C电池供电，续航超6个月。",
+  "featuredReason": "该新闻涉及猫犬智能硬件与数字化健康科技，产品具备远程控制、活动记录和行为变化监测潜力，与宠物智能硬件及健康管理直接相关。虽然材料未提供健康分析细节，但作为新品发布，具有跟踪价值，尤其关注其后续健康数据功能拓展。",
+  "url": "https://techcrunch.com/2017/04/04/sureflap-has-an-app-controlled-pet-door-in-the-pipeline/",
+  "source": {
+    "name": "TechCrunch Pet Tech",
+    "nameZh": "TechCrunch 宠物科技",
+    "tier": "T2",
+    "sourceType": "行业新闻站"
+  },
+  "sourceId": "tc-pet-tech",
+  "species": "cat,dog",
+  "category": "companion",
+  "subcategory": "dog-cat",
+  "techTags": "",
+  "qualityScore": 77,
+  "multiSourceCount": 1,
+  "isFeatured": false,
+  "isHot": false,
+  "heatScore": 0,
+  "publishedAt": "2017-04-04T14:55:11.000Z",
+  "contentFull": "Finally coming to the pet tech space this summer: an app-controlled cat door that will tell you when your pet has left the building. RIP privacy for pets!\n\nUK firm SureFlap, which already makes a range of microchipped-enabled pet products such as feeders and pet doors which only open for the correctly chipped (or RFID-collared) pet, reckons pet owners are hankering for even more remote-control options with their high tech pet kit — ergo, they’ve announced an app-controlled version of their microchipped pet door will go on sale this summer.\n\n \n \n\n \n \n\nThe forthcoming Microchip Pet Door Connect will have a companion app that enables pet owners to remotely lock or unlock the door from anywhere, and also schedule curfew times to keep their pets in at a specified time of day.\n\nOwners will also be able to receive notifications via the app when their pet leaves or enters the house, and the app will log and track these comings and goings over time — offering a potential route to flag up changes in behavior.\n\nAccess to the app can also be shared with others, such as a pet sitter.\n\nSureFlap is using the Xively platform for the connectivity layer for this, its debut IoT device — and says it will be launching a range of connected products this year.\n\nThe pet door is designed for use by cats and/or small dogs. It’s priced at £119.99 for the pet door and £49.99 for the hub — or £159.99 for both.\n\n \n\n \n \n\nA minimum 1Mbps home broadband connection is required for the pet door to function, plus a spare Ethernet port to plug in the Hub device (pictured above next to the pet door).\n\nThe pet door is powered by 4 x C batteries — with typical battery life being more than six months “in most cases”, and up to a year with “normal use”.\n\nSureFlap says it’s using industry standard encryption scheme TLS for the device, with all public facing servers load balanced through AWS’s ELB service to protect their IP addresses. Comms between the pet door and the hub are also encrypted, it adds.\n\n \n \n\n \n \n\nExisting users of SureFlap pet doors won’t be able to use the app as its earlier products don’t include the necessary comms module but the company tells us they will offer these customers an upgrade option.",
+  "translationZh": "今夏宠物科技领域终于要迎来一款新品：一款可通过App控制的猫门，它能告诉你宠物何时离开家。宠物的隐私就此终结！\n\n英国公司SureFlap已经生产了一系列微芯片宠物产品，如喂食器和仅对正确芯片（或RFID项圈）宠物开放的宠物门。该公司认为，宠物主人渴望高科技宠物套件拥有更多远程控制选项——因此，他们宣布将于今夏推出一款App控制的微芯片宠物门。\n\n即将推出的Microchip Pet Door Connect将配备一款 companion App，让宠物主人可以从任何地方远程锁定或解锁门，并设置宵禁时间，在一天中的指定时间将宠物关在室内。\n\n主人还可以通过App收到宠物进出房屋的通知，App将记录并追踪这些进出活动随时间的变化——这可能成为标记行为变化的途径。\n\nApp的访问权限也可以与他人共享，例如宠物保姆。\n\nSureFlap正在使用Xively平台作为其首款物联网设备的连接层，并表示今年将推出一系列联网产品。\n\n该宠物门专为猫和/或小型犬设计。宠物门售价119.99英镑，集线器售价49.99英镑，两者合计159.99英镑。\n\n宠物门运行需要至少1Mbps的家庭宽带连接，以及一个备用以太网端口来插入集线器设备（如上图所示，位于宠物门旁边）。\n\n宠物门由4节C电池供电，典型电池寿命“在大多数情况下”超过六个月，在“正常使用”下可达一年。\n\nSureFlap表示，该设备采用行业标准加密方案TLS，所有面向公众的服务器通过AWS的ELB服务进行负载均衡以保护其IP地址。该公司补充说，宠物门与集线器之间的通信也经过加密。\n\n现有SureFlap宠物门用户将无法使用该App，因为其早期产品不包含必要的通信模块，但该公司告诉我们，他们将为此类客户提供升级选项。",
+  "images": [],
+  "author": "Natasha Lomas",
+  "contentHtml": "Finally coming to the pet tech space this summer: an app-controlled cat door that will tell you when your pet has left the building. RIP privacy for pets!",
+  "scrapeMethod": "web_scrape"
+}
