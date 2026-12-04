@@ -1,5 +1,55 @@
 [
   {
+    "id": "cmx8acmh6001l6vzd8lua46kl",
+    "titleEn": "DeLaval acquires barn automation specialist HETWIN",
+    "titleZh": "利拉伐收购牛舍自动化专家HETWIN",
+    "summaryZh": "利拉伐于2026年12月1日完成对奥地利HETWIN自动化系统公司的收购，后者专长于饲喂与牛舍自动化。此次收购将饲喂机器人、自动清粪和垫料系统纳入利拉伐产品组合，旨在帮助奶农减少饲喂等日常工作量、优化饲料管理并降低浪费。双方高管均表示，合并有助于将自动化方案推广至全球更多奶农。",
+    "featuredReason": "该新闻涉及奶牛养殖自动化领域的重要并购，利拉伐作为全球牧业设备龙头整合饲喂机器人与清粪系统，反映牛舍自动化集成趋势。但材料为简短公司新闻稿，缺乏交易金额、HETWIN营收规模及具体产品参数，信息深度有限，适合作为行业动态跟踪，暂不宜过度解读。",
+    "url": "https://www.thecattlesite.com/news/delaval-acquires-barn-automation-specialist-hetwin",
+    "source": {
+      "name": "The Cattle Site",
+      "nameZh": "牛业网",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "thecattlesite",
+    "species": "cattle",
+    "category": "livestock",
+    "subcategory": "cattle-sheep",
+    "techTags": "",
+    "qualityScore": 62,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 60.1,
+    "publishedAt": "2026-12-04T00:00:00.000Z"
+  },
+  {
+    "id": "cmx8ac8im000f6vzdugfahe89",
+    "titleEn": "Provectus Algae targets mass-market livestock methane reduction at A$0.08 a day",
+    "titleZh": "Provectus Algae以每日8澳分目标推动牲畜甲烷减排大众化",
+    "summaryZh": "Provectus Algae完成430万美元A轮扩展融资，放弃大规模海藻养殖路线，转而通过工业可扩展的生物同源产品生产甲烷抑制剂。其产品Surf'N'Turf在澳大利亚商业试验中使肉牛甲烷排放平均降低67%，成本低至每头每日8澳分，计划2027年供应25万头牛，并拓展美国、加拿大、南美和中东市场。",
+    "featuredReason": "该报道提供了牲畜甲烷减排领域从海藻养殖转向合成生物学的明确商业信号，并给出具体成本（每头每日8澳分）和减排数据（67%），对牛业养殖具有直接参考价值。产品已进入商业化推广阶段，且企业明确国际扩张计划，适合持续跟踪其成本优势能否兑现及监管准入进展。",
+    "url": "https://agfundernews.com/provectus-algae-targets-mass-market-livestock-methane-reduction-at-a0-08-a-day",
+    "source": {
+      "name": "AgFunderNews",
+      "nameZh": "农业科技投",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "agfundernews",
+    "species": "cattle",
+    "category": "livestock",
+    "subcategory": "cattle-sheep",
+    "techTags": "",
+    "qualityScore": 86.6,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": true,
+    "heatScore": 29.3,
+    "publishedAt": "2026-12-02T11:00:30.000Z"
+  },
+  {
     "id": "cmx6nfts1004lnfaxwo4d4acl",
     "titleEn": "From fire to flexibility: Ranches quickly adopt virtual fencing",
     "titleZh": "从火灾到灵活性：牧场迅速采用虚拟围栏",
@@ -20,8 +70,8 @@
     "qualityScore": 84.6,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
-    "heatScore": 27.9,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-12-01T08:00:00.000Z"
   },
   {

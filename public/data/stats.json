@@ -1,17 +1,17 @@
 {
   "sources": 39,
-  "items": 620,
-  "featured": 144,
-  "hot": 4,
-  "lastUpdated": "2026-12-02T21:48:49.948Z",
+  "items": 626,
+  "featured": 145,
+  "hot": 1,
+  "lastUpdated": "2026-12-04T01:14:09.148Z",
   "domains": {
     "livestock": {
-      "items": 244,
+      "items": 246,
       "featured": 50
     },
     "crop": {
-      "items": 251,
-      "featured": 66
+      "items": 255,
+      "featured": 67
     },
     "companion": {
       "items": 11,

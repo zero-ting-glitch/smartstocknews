@@ -1,80 +1,30 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-04",
   "items": [
     {
-      "id": "cmx6nepo50001nfaxrhsjef6g",
-      "titleEn": "Agrivaux equips Metis hoes with camera-guided InRow technology",
-      "titleZh": "Agrivaux为Metis锄具加装摄像头引导的行内除草模块",
-      "summaryZh": "比利时农机制造商Agrivaux为其Metis锄具推出InRow模块，利用Ullmanna的AI摄像头识别作物，通过液压控制的锄刀在作物行内植株间除草。2021年及以后机型的现有用户可加装该模块。Agrivaux还提供Metis Vario可变行距版本，适用于甜菜和玉米等作物。",
-      "featuredReason": "该新闻涉及大田作物机械除草中的AI摄像头行内除草技术，对关注精准农业和除草自动化的读者有跟踪价值；但材料为单一产品发布，缺乏实测数据与价格信息，重要性有限。",
-      "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/agrivaux-metis-hoes-camera-guided-inrow-technology/",
+      "id": "cmx8acmh6001l6vzd8lua46kl",
+      "titleEn": "DeLaval acquires barn automation specialist HETWIN",
+      "titleZh": "利拉伐收购牛舍自动化专家HETWIN",
+      "summaryZh": "利拉伐于2026年12月1日完成对奥地利HETWIN自动化系统公司的收购，后者专长于饲喂与牛舍自动化。此次收购将饲喂机器人、自动清粪和垫料系统纳入利拉伐产品组合，旨在帮助奶农减少饲喂等日常工作量、优化饲料管理并降低浪费。双方高管均表示，合并有助于将自动化方案推广至全球更多奶农。",
+      "featuredReason": "该新闻涉及奶牛养殖自动化领域的重要并购，利拉伐作为全球牧业设备龙头整合饲喂机器人与清粪系统，反映牛舍自动化集成趋势。但材料为简短公司新闻稿，缺乏交易金额、HETWIN营收规模及具体产品参数，信息深度有限，适合作为行业动态跟踪，暂不宜过度解读。",
+      "url": "https://www.thecattlesite.com/news/delaval-acquires-barn-automation-specialist-hetwin",
       "source": {
-        "name": "Future Farming",
-        "nameZh": "未来农业",
-        "tier": "T1",
-        "sourceType": "行业新闻站"
-      },
-      "sourceId": "futurefarming",
-      "species": "field",
-      "category": "crop",
-      "subcategory": "field",
-      "techTags": "",
-      "qualityScore": 75.4,
-      "multiSourceCount": 1,
-      "isFeatured": false,
-      "isHot": false,
-      "heatScore": 57.7,
-      "publishedAt": "2026-12-02T10:00:00.000Z"
-    },
-    {
-      "id": "cmx6nftri004dnfaxmp46qyqa",
-      "titleEn": "Satellite data can give farmers an early market edge",
-      "titleZh": "卫星数据助农民抢占市场先机",
-      "summaryZh": "Treefera公司利用卫星影像与AI模型提前预测作物产量，比美国农业部报告更早为农民提供市场信号。创始人Jonathan Horn指出，这种数据优势可帮助农民提前决策销售、期货头寸和仓储，尤其在厄尔尼诺年份重塑小麦和大豆前景时。巴西南部大豆玉米丰收、北部减产可能收紧全球供应并支撑美国出口需求。",
-      "featuredReason": "该新闻展示了卫星+AI产量预测在农业营销中的实际应用，对种植户提前决策具有参考价值，且涉及厄尔尼诺对小麦大豆的潜在影响，适合跟踪农业数据服务与市场策略的结合趋势。",
-      "url": "https://www.farmprogress.com/marketing/satellite-data-can-give-farmers-an-early-market-edge",
-      "source": {
-        "name": "Farm Progress",
-        "nameZh": "农场进展",
+        "name": "The Cattle Site",
+        "nameZh": "牛业网",
         "tier": "T1.5",
         "sourceType": "行业新闻站"
       },
-      "sourceId": "farmprogress",
-      "species": "field",
-      "category": "crop",
-      "subcategory": "field",
-      "techTags": "",
-      "qualityScore": 75,
-      "multiSourceCount": 1,
-      "isFeatured": false,
-      "isHot": false,
-      "heatScore": 54.3,
-      "publishedAt": "2026-12-02T08:00:00.000Z"
-    },
-    {
-      "id": "cmx6nf5ae001tnfaxigpbvpl1",
-      "titleEn": "Poultry labor shortage: why skilled staff are harder to find and what producers can do",
-      "titleZh": "家禽业劳动力短缺：为何熟练员工更难找，生产者能做什么",
-      "summaryZh": "文章指出，现代家禽养殖场规模扩大、技术复杂度提升，员工需兼具动物管理技能与技术专长，但农业劳动力池持续萎缩，且与其他行业争夺技术人才。日常工作中大量时间仍用于人工巡检而非基于数据决策。文章建议通过远程监测与传感器技术减少例行检查，让员工聚焦异常与决策，但强调技术只辅助而非替代养殖经验。该文为dol-sensors赞助内容。",
-      "featuredReason": "该文为赞助内容，核心观点（劳动力短缺、技术辅助管理）在行业内并非新论，新颖性有限；但家禽劳动力结构性短缺是长期趋势，对规模化禽场管理者有跟踪价值，且提供了从人工巡检转向异常管理的可操作思路。材料篇幅较短且含推广性质，实践价值需谨慎看待。",
-      "url": "https://www.thepoultrysite.com/news/2026/12/poultry-labor-shortage-skilled-staff",
-      "source": {
-        "name": "The Poultry Site",
-        "nameZh": "禽业网",
-        "tier": "T1.5",
-        "sourceType": "行业新闻站"
-      },
-      "sourceId": "thepoultrysite",
-      "species": "poultry",
+      "sourceId": "thecattlesite",
+      "species": "cattle",
       "category": "livestock",
-      "subcategory": "swine-poultry",
+      "subcategory": "cattle-sheep",
       "techTags": "",
-      "qualityScore": 66,
+      "qualityScore": 62,
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 47.5,
-      "publishedAt": "2026-12-02T09:27:00.000Z"
+      "heatScore": 60.1,
+      "publishedAt": "2026-12-04T00:00:00.000Z"
     }
   ]
 }

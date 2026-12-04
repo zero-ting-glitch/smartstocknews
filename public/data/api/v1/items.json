@@ -1,7 +1,157 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T21:48:49.948Z",
+  "generatedAt": "2026-12-04T01:14:09.148Z",
   "items": [
+    {
+      "id": "cmx8acmh6001l6vzd8lua46kl",
+      "titleEn": "DeLaval acquires barn automation specialist HETWIN",
+      "titleZh": "利拉伐收购牛舍自动化专家HETWIN",
+      "summaryZh": "利拉伐于2026年12月1日完成对奥地利HETWIN自动化系统公司的收购，后者专长于饲喂与牛舍自动化。此次收购将饲喂机器人、自动清粪和垫料系统纳入利拉伐产品组合，旨在帮助奶农减少饲喂等日常工作量、优化饲料管理并降低浪费。双方高管均表示，合并有助于将自动化方案推广至全球更多奶农。",
+      "featuredReason": "该新闻涉及奶牛养殖自动化领域的重要并购，利拉伐作为全球牧业设备龙头整合饲喂机器人与清粪系统，反映牛舍自动化集成趋势。但材料为简短公司新闻稿，缺乏交易金额、HETWIN营收规模及具体产品参数，信息深度有限，适合作为行业动态跟踪，暂不宜过度解读。",
+      "url": "https://www.thecattlesite.com/news/delaval-acquires-barn-automation-specialist-hetwin",
+      "source": {
+        "name": "The Cattle Site",
+        "nameZh": "牛业网",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "thecattlesite",
+      "species": "cattle",
+      "category": "livestock",
+      "subcategory": "cattle-sheep",
+      "techTags": "",
+      "qualityScore": 62,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 60.1,
+      "publishedAt": "2026-12-04T00:00:00.000Z"
+    },
+    {
+      "id": "cmx8ac80t00016vzd2zz3jguh",
+      "titleEn": "Chinese Ironbull spot sprayer heads for the Netherlands and Germany",
+      "titleZh": "中国Ironbull点喷机将进入荷兰和德国市场",
+      "summaryZh": "中国Ironbull点喷机将于明年进入荷兰和德国市场，由荷兰经销商Naber LMB和Ben Schuitert Agrotechniek联合进口。该机配备自研摄像头和算法，可识别洋葱、甜菜、花椰菜等作物和杂草，工作宽度2、6、9米，通过平板操控。首台6米演示机预计2027年3月到货，价格未公布，但预计比欧洲竞品更具竞争力，算法采用统一年度许可费。",
+      "featuredReason": "该新闻涉及中国智能农机出海欧洲，点喷技术代表精准除草方向，对关注大田作物智能装备和杂草防控的读者有跟踪价值；但产品尚未上市、价格和性能数据有限，实践价值暂不宜高估。",
+      "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/chinese-ironbull-spot-sprayer-heads-for-the-netherlands-and-germany/",
+      "source": {
+        "name": "Future Farming",
+        "nameZh": "未来农业",
+        "tier": "T1",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "futurefarming",
+      "species": "field",
+      "category": "crop",
+      "subcategory": "field",
+      "techTags": "",
+      "qualityScore": 68.6,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 51.7,
+      "publishedAt": "2026-12-03T14:00:00.000Z"
+    },
+    {
+      "id": "cmx8ac80y00036vzd3ah75786",
+      "titleEn": "Wijnen shows lightweight Lite Trac tool carrier at Interpom",
+      "titleZh": "Wijnen在Interpom展会上展示轻量化Lite Trac工具 carrier",
+      "summaryZh": "荷兰机械制造商Wijnen Machines在比利时Interpom马铃薯展上展示了轻量化工具 carrier LiteTrac Delta W1000原型机。该机重约5吨，搭载135马力道依茨发动机，四轮转向液压驱动，轮距可在2至3米间无级调节，适用于甜菜、洋葱、芦笋、韭葱等作物的锄草和精准喷药。第二台原型机将换装更重底盘、Claas X11驾驶室和145马力FPT发动机，预计明年底上市，目标售价约20万欧元。",
+      "featuredReason": "该新闻涉及大田作物（尤其是甜菜、洋葱等行栽作物）的轻量化多功能工具 carrier，轮距无级调节和四轮转向设计对精准除草和减药有实际意义，但材料仅基于展会原型机报道，缺乏试验数据和作业效果验证，适合作为技术跟踪线索而非立即决策依据。",
+      "url": "https://www.futurefarming.com/machinery/wijnen-shows-lightweight-lite-trac-tool-carrier-at-interpom/",
+      "source": {
+        "name": "Future Farming",
+        "nameZh": "未来农业",
+        "tier": "T1",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "futurefarming",
+      "species": "field",
+      "category": "crop",
+      "subcategory": "field",
+      "techTags": "",
+      "qualityScore": 67.6,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 49.2,
+      "publishedAt": "2026-12-03T13:00:00.000Z"
+    },
+    {
+      "id": "cmx8ac8db000b6vzdykjpf8q2",
+      "titleEn": "AI takes on very different farming decisions in India and Poland",
+      "titleZh": "AI在印度与波兰承担截然不同的农业决策",
+      "summaryZh": "Terra Oracle AI联合创始人Yuri Gushin和Erez Biton指出，农业AI的价值不在于产生更多数据，而在于将数据转化为针对具体田块的合理农艺决策。在印度古吉拉特邦，小农户马铃薯种植者面临重复种植和过量施肥导致的磷积累问题，AI帮助评估土壤现有养分并减少不必要投入；在波兰，大型商业农场面临田块内变异性挑战，AI通过高分辨率土壤扫描生成变量施肥处方图，并直接发送至约翰迪尔设备执行。技术流程一致，但支持的农艺决策因农场规模和条件而异。",
+      "featuredReason": "该报道通过印度小农户与波兰大型商业农场的对比案例，具体展示了农业AI如何将土壤数据转化为可执行的农艺决策，并集成了约翰迪尔变量施肥设备，对精准农业实践具有参考价值。虽然技术本身并非全新，但跨市场、跨规模的落地经验值得跟踪。",
+      "url": "https://www.freshplaza.com/north-america/article/9898696/ai-takes-on-very-different-farming-decisions-in-india-and-poland/",
+      "source": {
+        "name": "Fresh Plaza",
+        "nameZh": "新鲜广场",
+        "tier": "T2",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "freshplaza",
+      "species": "field",
+      "category": "crop",
+      "subcategory": "field",
+      "techTags": "",
+      "qualityScore": 74,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 54.8,
+      "publishedAt": "2026-12-03T12:27:00.000Z"
+    },
+    {
+      "id": "cmx8ac81100056vzd3159vp8h",
+      "titleEn": "Could smaller autonomous machines save our soils?",
+      "titleZh": "更小的自主机械能拯救我们的土壤吗？",
+      "summaryZh": "文章探讨了农业机械不断大型化导致土壤压实问题加剧的现状，引用研究指出全球约20%耕地面临深层土壤压实高风险。作者以美国肯塔基州农民使用135马力自主改装拖拉机为例，说明自主化可能逆转大型化趋势，并展望了小型自主运输车、传送带系统等收获物流创新方案，同时指出更多小型车辆是否真能减少土壤压实仍需田间验证。",
+      "featuredReason": "文章聚焦农业机械大型化与土壤压实矛盾，结合自主化小型机械案例与前沿概念，对大田作物装备趋势有跟踪价值；但多为观点与概念，缺乏系统数据与实操细节，适合作为趋势观察而非立即决策依据。",
+      "url": "https://www.futurefarming.com/tech-in-focus/autonomous-semiauto-steering/autonomous-vehicles/could-smaller-autonomous-machines-save-our-soils/",
+      "source": {
+        "name": "Future Farming",
+        "nameZh": "未来农业",
+        "tier": "T1",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "futurefarming",
+      "species": "field",
+      "category": "crop",
+      "subcategory": "field",
+      "techTags": "",
+      "qualityScore": 74.4,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 45.5,
+      "publishedAt": "2026-12-03T06:00:00.000Z"
+    },
+    {
+      "id": "cmx8ac8im000f6vzdugfahe89",
+      "titleEn": "Provectus Algae targets mass-market livestock methane reduction at A$0.08 a day",
+      "titleZh": "Provectus Algae以每日8澳分目标推动牲畜甲烷减排大众化",
+      "summaryZh": "Provectus Algae完成430万美元A轮扩展融资，放弃大规模海藻养殖路线，转而通过工业可扩展的生物同源产品生产甲烷抑制剂。其产品Surf'N'Turf在澳大利亚商业试验中使肉牛甲烷排放平均降低67%，成本低至每头每日8澳分，计划2027年供应25万头牛，并拓展美国、加拿大、南美和中东市场。",
+      "featuredReason": "该报道提供了牲畜甲烷减排领域从海藻养殖转向合成生物学的明确商业信号，并给出具体成本（每头每日8澳分）和减排数据（67%），对牛业养殖具有直接参考价值。产品已进入商业化推广阶段，且企业明确国际扩张计划，适合持续跟踪其成本优势能否兑现及监管准入进展。",
+      "url": "https://agfundernews.com/provectus-algae-targets-mass-market-livestock-methane-reduction-at-a0-08-a-day",
+      "source": {
+        "name": "AgFunderNews",
+        "nameZh": "农业科技投",
+        "tier": "T1",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "agfundernews",
+      "species": "cattle",
+      "category": "livestock",
+      "subcategory": "cattle-sheep",
+      "techTags": "",
+      "qualityScore": 86.6,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": true,
+      "heatScore": 29.3,
+      "publishedAt": "2026-12-02T11:00:30.000Z"
+    },
     {
       "id": "cmx6nepo50001nfaxrhsjef6g",
       "titleEn": "Agrivaux equips Metis hoes with camera-guided InRow technology",
@@ -24,7 +174,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 57.7,
+      "heatScore": 16.5,
       "publishedAt": "2026-12-02T10:00:00.000Z"
     },
     {
@@ -49,7 +199,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 47.5,
+      "heatScore": 6.3,
       "publishedAt": "2026-12-02T09:27:00.000Z"
     },
     {
@@ -74,7 +224,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 54.3,
+      "heatScore": 13.1,
       "publishedAt": "2026-12-02T08:00:00.000Z"
     },
     {
@@ -98,8 +248,8 @@
       "qualityScore": 82,
       "multiSourceCount": 1,
       "isFeatured": false,
-      "isHot": true,
-      "heatScore": 37.7,
+      "isHot": false,
+      "heatScore": 0,
       "publishedAt": "2026-12-01T16:16:10.000Z"
     },
     {
@@ -123,8 +273,8 @@
       "qualityScore": 84.6,
       "multiSourceCount": 1,
       "isFeatured": true,
-      "isHot": true,
-      "heatScore": 38.8,
+      "isHot": false,
+      "heatScore": 0,
       "publishedAt": "2026-12-01T15:16:20.000Z"
     },
     {
@@ -148,8 +298,8 @@
       "qualityScore": 83,
       "multiSourceCount": 1,
       "isFeatured": true,
-      "isHot": true,
-      "heatScore": 34.9,
+      "isHot": false,
+      "heatScore": 0,
       "publishedAt": "2026-12-01T13:45:18.322Z"
     },
     {
@@ -174,7 +324,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 15.5,
+      "heatScore": 0,
       "publishedAt": "2026-12-01T12:47:57.734Z"
     },
     {
@@ -199,7 +349,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 25.1,
+      "heatScore": 0,
       "publishedAt": "2026-12-01T11:30:00.000Z"
     },
     {
@@ -223,8 +373,8 @@
       "qualityScore": 84.6,
       "multiSourceCount": 1,
       "isFeatured": true,
-      "isHot": true,
-      "heatScore": 27.9,
+      "isHot": false,
+      "heatScore": 0,
       "publishedAt": "2026-12-01T08:00:00.000Z"
     },
     {
@@ -1072,7 +1222,7 @@
       "techTags": "",
       "qualityScore": 78,
       "multiSourceCount": 1,
-      "isFeatured": false,
+      "isFeatured": true,
       "isHot": false,
       "heatScore": 0,
       "publishedAt": "2026-11-10T11:00:00.000Z"
