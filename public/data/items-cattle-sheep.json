@@ -21,7 +21,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 60.1,
+    "heatScore": 14.2,
     "publishedAt": "2026-12-04T00:00:00.000Z"
   },
   {
@@ -45,8 +45,8 @@
     "qualityScore": 86.6,
     "multiSourceCount": 1,
     "isFeatured": false,
-    "isHot": true,
-    "heatScore": 29.3,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-12-02T11:00:30.000Z"
   },
   {

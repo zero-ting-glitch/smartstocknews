@@ -1,5 +1,30 @@
 [
   {
+    "id": "cmxa45mzr001j4sc8kborupz6",
+    "titleEn": "SharpShooter robot takes aim at weeds, labor costs",
+    "titleZh": "SharpShooter机器人瞄准杂草与劳动力成本",
+    "summaryZh": "Verdant Robotics公司研发的SharpShooter机器人喷雾器，采用24个炮塔式针头喷嘴，可精准对准单株杂草并喷射除草剂，也能施用杀菌剂或营养液。该系统通过摄像头识别作物与杂草，可24小时连续作业，20英尺型号售价约35万美元，投资回报期估计6至18个月。该设备已从直销转向经销商网络，客户涵盖大田作物、蔬菜、草坪和高尔夫球场等。",
+    "featuredReason": "该报道介绍了一款已商业化落地的精准除草机器人，涉及劳动力替代、化学品减量和投资回报等农业自动化核心议题，对关注大田及果蔬精准植保装备的读者具有跟踪价值；但材料以厂商访谈为主，缺乏独立验证数据，实践参考需谨慎。",
+    "url": "https://www.farmprogress.com/weeds/sharpshooter-robot-takes-aim-at-weeds-labor-costs",
+    "source": {
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "farmprogress",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 78.4,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 42.6,
+    "publishedAt": "2026-12-04T08:00:00.000Z"
+  },
+  {
     "id": "cmx8ac80t00016vzd2zz3jguh",
     "titleEn": "Chinese Ironbull spot sprayer heads for the Netherlands and Germany",
     "titleZh": "中国Ironbull点喷机将进入荷兰和德国市场",
@@ -21,7 +46,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 51.7,
+    "heatScore": 5.8,
     "publishedAt": "2026-12-03T14:00:00.000Z"
   },
   {
@@ -46,7 +71,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 49.2,
+    "heatScore": 3.3,
     "publishedAt": "2026-12-03T13:00:00.000Z"
   },
   {
@@ -71,7 +96,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 54.8,
+    "heatScore": 8.8,
     "publishedAt": "2026-12-03T12:27:00.000Z"
   },
   {
@@ -96,7 +121,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 45.5,
+    "heatScore": 0,
     "publishedAt": "2026-12-03T06:00:00.000Z"
   },
   {
@@ -121,7 +146,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 16.5,
+    "heatScore": 0,
     "publishedAt": "2026-12-02T10:00:00.000Z"
   },
   {
@@ -146,7 +171,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 13.1,
+    "heatScore": 0,
     "publishedAt": "2026-12-02T08:00:00.000Z"
   },
   {

@@ -1875,6 +1875,31 @@
     "publishedAt": "2026-05-01T00:00:00.000Z"
   },
   {
+    "id": "cmt6p7mqy019bbr176ai3vken",
+    "titleEn": "Targan and Vetiplus partner to accelerate advanced automation in Colombia’s poultry industry",
+    "titleZh": "Targan与Vetiplus合作加速哥伦比亚家禽业自动化进程",
+    "summaryZh": "Targan与哥伦比亚动物保健公司Vetiplus达成分销合作，共同推广WingScan™等自动化技术，以应对劳动力短缺、法规变化和动物福利压力。此举是Targan在拉丁美洲扩张战略的一部分，旨在提升哥伦比亚家禽业的长期竞争力。合作将结合先进技术与本地支持，帮助孵化场实现更高效、更可持续的生产。",
+    "featuredReason": "该新闻展示了自动化技术（如WingScan™）在禽业中的实际应用与市场拓展，对关注智慧畜牧技术落地和拉美市场机遇的从业者具有重要参考价值。",
+    "url": "https://www.thepoultrysite.com/news/2026/06/targan-and-vetiplus-partner-to-accelerate-advanced-automation-in-colombias-poultry-industry",
+    "source": {
+      "name": "The Poultry Site",
+      "nameZh": "禽业网",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "thepoultrysite",
+    "species": "poultry",
+    "category": "livestock",
+    "subcategory": "swine-poultry",
+    "techTags": "",
+    "qualityScore": 82,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-06-01T14:33:00.000Z"
+  },
+  {
     "id": "cmqt2nv8r000512t0mopzunom",
     "titleEn": "Inside One of America’s Largest Ag Co-Op’s Practical Approach to AI",
     "titleZh": "美国最大农业合作社之一对AI的务实态度：从概念到田间实践",
@@ -2950,6 +2975,31 @@
     "publishedAt": "2026-08-27T06:00:15.000Z"
   },
   {
+    "id": "cmxa45mzr001j4sc8kborupz6",
+    "titleEn": "SharpShooter robot takes aim at weeds, labor costs",
+    "titleZh": "SharpShooter机器人瞄准杂草与劳动力成本",
+    "summaryZh": "Verdant Robotics公司研发的SharpShooter机器人喷雾器，采用24个炮塔式针头喷嘴，可精准对准单株杂草并喷射除草剂，也能施用杀菌剂或营养液。该系统通过摄像头识别作物与杂草，可24小时连续作业，20英尺型号售价约35万美元，投资回报期估计6至18个月。该设备已从直销转向经销商网络，客户涵盖大田作物、蔬菜、草坪和高尔夫球场等。",
+    "featuredReason": "该报道介绍了一款已商业化落地的精准除草机器人，涉及劳动力替代、化学品减量和投资回报等农业自动化核心议题，对关注大田及果蔬精准植保装备的读者具有跟踪价值；但材料以厂商访谈为主，缺乏独立验证数据，实践参考需谨慎。",
+    "url": "https://www.farmprogress.com/weeds/sharpshooter-robot-takes-aim-at-weeds-labor-costs",
+    "source": {
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "farmprogress",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 78.4,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 42.6,
+    "publishedAt": "2026-12-04T08:00:00.000Z"
+  },
+  {
     "id": "cmtgsnhwu00058ahseo7xlrlu",
     "titleEn": "Agtonomy Highlights Expanding Data Capabilities and New Autonomous Maneuvers Across Its Physical AI Platform",
     "titleZh": "Agtonomy扩展数据能力与自主多调头操作，推进物理AI平台在越野场景的应用",
@@ -3548,31 +3598,6 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-07-16T23:30:00.000Z"
-  },
-  {
-    "id": "cmrve74dd00afu8igcom6iv7v",
-    "titleEn": "UK company secures investment to scale berry harvesting robots",
-    "titleZh": "英国公司获投资扩大浆果采摘机器人规模",
-    "summaryZh": "英国Fieldwork Robotics公司获得SEED Innovations投资，作为其250万英镑种子+轮融资的一部分。该公司开发选择性、自适应和模块化的采摘机器人，旨在解决浆果种植业面临的劳动力成本上升、采摘工短缺和供应链压力等问题。资金将用于加速农场采用其自主采摘技术，从技术验证阶段过渡到商业试验。目前已在诺福克和斯塔福德部署生产机器人进行为期两年的试验，预计2027年实现多机器人车队在农场运营，并计划在澳大利亚进行国际试验。",
-    "featuredReason": "该新闻聚焦于智慧农业中机器人采摘技术的商业化突破，直接回应了全球浆果种植业劳动力短缺、成本上升和食物浪费等核心痛点。Fieldwork Robotics获得知名投资者支持并进入商业试验阶段，标志着自主采摘技术从概念验证迈向实际应用，对水果种植领域具有重要参考价值和示范意义。",
-    "url": "https://www.verticalfarmdaily.com/article/9856693/uk-company-secures-investment-to-scale-berry-harvesting-robots/",
-    "source": {
-      "name": "Vertical Farm Daily",
-      "nameZh": "垂直农场日报",
-      "tier": "T1.5",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "verticalfarmdaily",
-    "species": "fruit",
-    "category": "crop",
-    "subcategory": "fruit",
-    "techTags": "",
-    "qualityScore": 77,
-    "multiSourceCount": 1,
-    "isFeatured": true,
-    "isHot": false,
-    "heatScore": 0,
-    "publishedAt": "2026-07-21T13:27:00.000Z"
   },
   {
     "id": "cmt6p853101inbr17r2fpfp5h",
