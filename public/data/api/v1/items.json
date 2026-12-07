@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T07:53:48.916Z",
+  "generatedAt": "2026-12-07T08:21:17.459Z",
   "items": [
     {
       "id": "cmxa457ut000t4sc81jmrtav7",
@@ -24,7 +24,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 40.1,
+      "heatScore": 0,
       "publishedAt": "2026-12-04T12:36:57.935Z"
     },
     {
@@ -49,7 +49,7 @@
       "multiSourceCount": 1,
       "isFeatured": true,
       "isHot": false,
-      "heatScore": 42.6,
+      "heatScore": 0,
       "publishedAt": "2026-12-04T08:00:00.000Z"
     },
     {
@@ -74,7 +74,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 37,
+      "heatScore": 0,
       "publishedAt": "2026-12-04T07:53:01.291Z"
     },
     {
@@ -99,7 +99,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 14.2,
+      "heatScore": 0,
       "publishedAt": "2026-12-04T00:00:00.000Z"
     },
     {
@@ -124,7 +124,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 5.8,
+      "heatScore": 0,
       "publishedAt": "2026-12-03T14:00:00.000Z"
     },
     {
@@ -149,7 +149,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 3.3,
+      "heatScore": 0,
       "publishedAt": "2026-12-03T13:00:00.000Z"
     },
     {
@@ -174,7 +174,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 8.8,
+      "heatScore": 0,
       "publishedAt": "2026-12-03T12:27:00.000Z"
     },
     {
