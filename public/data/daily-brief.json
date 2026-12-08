@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-08",
   "items": [
     {
-      "id": "cmxa45mzr001j4sc8kborupz6",
-      "titleEn": "SharpShooter robot takes aim at weeds, labor costs",
-      "titleZh": "SharpShooter机器人瞄准杂草与劳动力成本",
-      "summaryZh": "Verdant Robotics公司研发的SharpShooter机器人喷雾器，采用24个炮塔式针头喷嘴，可精准对准单株杂草并喷射除草剂，也能施用杀菌剂或营养液。该系统通过摄像头识别作物与杂草，可24小时连续作业，20英尺型号售价约35万美元，投资回报期估计6至18个月。该设备已从直销转向经销商网络，客户涵盖大田作物、蔬菜、草坪和高尔夫球场等。",
-      "featuredReason": "该报道介绍了一款已商业化落地的精准除草机器人，涉及劳动力替代、化学品减量和投资回报等农业自动化核心议题，对关注大田及果蔬精准植保装备的读者具有跟踪价值；但材料以厂商访谈为主，缺乏独立验证数据，实践参考需谨慎。",
-      "url": "https://www.farmprogress.com/weeds/sharpshooter-robot-takes-aim-at-weeds-labor-costs",
+      "id": "cmxel6uzg001jt06mcoyuur0p",
+      "titleEn": "Tech company makes tracking milk simple",
+      "titleZh": "科技公司让牛奶追踪变得简单",
+      "summaryZh": "威斯康星州一家运输公司获得美国农业部10万美元资助，开发出名为Vessey的数字平台，通过手机应用和二维码扫描记录牛奶装运、奶罐清洗和接收信息，取代传统纸质奶票。该系统连接奶农、运输商和加工商，提升记录准确性和可追溯性，加快结算信息传递，并为食品安全监管和产品召回提供即时数据支持。",
+      "featuredReason": "该报道聚焦乳制品供应链数字化追溯，涉及奶牛养殖下游的牛奶收集、运输和加工环节，与牛业养殖的产业配套密切相关。内容详实，包含具体案例、资助信息、竞争格局和监管趋势，对关注牧场数据管理、牛奶结算和食品安全合规的从业者具有参考价值。虽然技术本身并非突破性创新，但反映了乳业数字化和可追溯性监管的明确趋势，适合作为行业动态跟踪。",
+      "url": "https://www.farmprogress.com/dairy-cattle/tech-company-makes-tracking-milk-simple",
       "source": {
         "name": "Farm Progress",
         "nameZh": "农场进展",
@@ -15,91 +15,16 @@
         "sourceType": "行业新闻站"
       },
       "sourceId": "farmprogress",
-      "species": "field",
-      "category": "crop",
-      "subcategory": "field",
-      "techTags": "",
-      "qualityScore": 78.4,
-      "multiSourceCount": 1,
-      "isFeatured": true,
-      "isHot": false,
-      "heatScore": 0,
-      "publishedAt": "2026-12-04T08:00:00.000Z"
-    },
-    {
-      "id": "cmxa4537v000r4sc86jtudgs3",
-      "titleEn": "Dec 4NewsPig ProgressPathogens, precision farming and productivity in Pig Progress 4Explore the latest in pig health, precision farming, sow welfare and production innovations in the new edition of Pig Progress.",
-      "titleZh": "《猪业进展》第4期：病原体、精准养殖与生产力",
-      "summaryZh": "《猪业进展》最新一期上线，涵盖高层猪舍、AI驱动的农场管理、猪流感防控、猪只发声识别、野猪病原体监测、自由分娩栏应用、母猪热应激缓解及母猪长寿研究等议题，展示了从高精尖技术到动物福利的多维度创新，为养猪业者提供前沿参考。",
-      "featuredReason": "本期内容覆盖智能猪舍、AI管理、疾病防控与福利养殖等养猪业前沿话题，信息密度较高，适合作为猪业技术趋势的跟踪素材；但材料为目录式摘要，深度有限，实践操作细节不足，宜结合原文进一步评估。",
-      "url": "https://www.foodagribusiness.world/pigs/pathogens-precision-farming-and-productivity-in-pig-progress-4",
-      "source": {
-        "name": "Pig Progress",
-        "nameZh": "猪业进展",
-        "tier": "T1.5",
-        "sourceType": "行业新闻站"
-      },
-      "sourceId": "pigprogress",
-      "species": "pig",
-      "category": "livestock",
-      "subcategory": "swine-poultry",
-      "techTags": "",
-      "qualityScore": 73,
-      "multiSourceCount": 1,
-      "isFeatured": false,
-      "isHot": false,
-      "heatScore": 0,
-      "publishedAt": "2026-12-04T07:53:01.291Z"
-    },
-    {
-      "id": "cmxa457ut000t4sc81jmrtav7",
-      "titleEn": "Dec 4NewsPoultry WorldAmmonia monitoring and gulf investments in the latest Poultry WorldThe latest edition of Poultry World is now available online, exploring Salmonella control and vaccination, growing investment in Gulf poultry production, trade challenges in Indonesia and practical approaches to reducing ammonia emissions. We also visit an expanding laying hen farm in the Netherlands and look at how technology can help producers better understand individual bird behaviour.\n\nReducing Salmonella to zero is a utopia – an interview with Professor Filip van Immerseel\n\nFilip van Immerseel views the increase in Salmonella-positive laying farms as normal variation. He sees potential in revaccinating hens as soon as a farm tests po...",
-      "titleZh": "最新《Poultry World》：氨气监测与海湾投资",
-      "summaryZh": "最新一期《Poultry World》在线版涵盖沙门氏菌控制与疫苗接种、海湾地区家禽生产投资增长、印度尼西亚贸易挑战以及减少氨排放的实用方法。此外，还走访了荷兰一个扩张中的蛋鸡场，并探讨技术如何帮助生产者更好地理解个体鸡只行为。",
-      "featuredReason": "该新闻汇总了家禽行业多个关键议题，包括沙门氏菌控制、海湾投资、贸易挑战和氨排放监测，对行业从业者具有较高的相关性和一定的实践参考价值，但材料为概览性摘要，深度有限，适合作为行业动态跟踪。",
-      "url": "https://www.foodagribusiness.world/poultry/ammonia-monitoring-and-gulf-investments-in-the-latest-poultry-world",
-      "source": {
-        "name": "Poultry World",
-        "nameZh": "禽业世界",
-        "tier": "T1.5",
-        "sourceType": "行业新闻站"
-      },
-      "sourceId": "poultryworld",
-      "species": "poultry",
-      "category": "livestock",
-      "subcategory": "swine-poultry",
-      "techTags": "",
-      "qualityScore": 69,
-      "multiSourceCount": 1,
-      "isFeatured": false,
-      "isHot": false,
-      "heatScore": 0,
-      "publishedAt": "2026-12-04T12:36:57.935Z"
-    },
-    {
-      "id": "cmx8acmh6001l6vzd8lua46kl",
-      "titleEn": "DeLaval acquires barn automation specialist HETWIN",
-      "titleZh": "利拉伐收购牛舍自动化专家HETWIN",
-      "summaryZh": "利拉伐于2026年12月1日完成对奥地利HETWIN自动化系统公司的收购，后者专长于饲喂与牛舍自动化。此次收购将饲喂机器人、自动清粪和垫料系统纳入利拉伐产品组合，旨在帮助奶农减少饲喂等日常工作量、优化饲料管理并降低浪费。双方高管均表示，合并有助于将自动化方案推广至全球更多奶农。",
-      "featuredReason": "该新闻涉及奶牛养殖自动化领域的重要并购，利拉伐作为全球牧业设备龙头整合饲喂机器人与清粪系统，反映牛舍自动化集成趋势。但材料为简短公司新闻稿，缺乏交易金额、HETWIN营收规模及具体产品参数，信息深度有限，适合作为行业动态跟踪，暂不宜过度解读。",
-      "url": "https://www.thecattlesite.com/news/delaval-acquires-barn-automation-specialist-hetwin",
-      "source": {
-        "name": "The Cattle Site",
-        "nameZh": "牛业网",
-        "tier": "T1.5",
-        "sourceType": "行业新闻站"
-      },
-      "sourceId": "thecattlesite",
       "species": "cattle",
       "category": "livestock",
       "subcategory": "cattle-sheep",
       "techTags": "",
-      "qualityScore": 62,
+      "qualityScore": 77.4,
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 0,
-      "publishedAt": "2026-12-04T00:00:00.000Z"
+      "heatScore": 72.8,
+      "publishedAt": "2026-12-08T08:00:00.000Z"
     }
   ]
 }

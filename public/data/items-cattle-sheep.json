@@ -1,5 +1,55 @@
 [
   {
+    "id": "cmxel6uzg001jt06mcoyuur0p",
+    "titleEn": "Tech company makes tracking milk simple",
+    "titleZh": "科技公司让牛奶追踪变得简单",
+    "summaryZh": "威斯康星州一家运输公司获得美国农业部10万美元资助，开发出名为Vessey的数字平台，通过手机应用和二维码扫描记录牛奶装运、奶罐清洗和接收信息，取代传统纸质奶票。该系统连接奶农、运输商和加工商，提升记录准确性和可追溯性，加快结算信息传递，并为食品安全监管和产品召回提供即时数据支持。",
+    "featuredReason": "该报道聚焦乳制品供应链数字化追溯，涉及奶牛养殖下游的牛奶收集、运输和加工环节，与牛业养殖的产业配套密切相关。内容详实，包含具体案例、资助信息、竞争格局和监管趋势，对关注牧场数据管理、牛奶结算和食品安全合规的从业者具有参考价值。虽然技术本身并非突破性创新，但反映了乳业数字化和可追溯性监管的明确趋势，适合作为行业动态跟踪。",
+    "url": "https://www.farmprogress.com/dairy-cattle/tech-company-makes-tracking-milk-simple",
+    "source": {
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "farmprogress",
+    "species": "cattle",
+    "category": "livestock",
+    "subcategory": "cattle-sheep",
+    "techTags": "",
+    "qualityScore": 77.4,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 72.8,
+    "publishedAt": "2026-12-08T08:00:00.000Z"
+  },
+  {
+    "id": "cmxel64ol000vt06mhi5wv1km",
+    "titleEn": "EFSA panel confirms Bovaer safety for dairy cows",
+    "titleZh": "EFSA专家组确认Bovaer对奶牛安全",
+    "summaryZh": "欧洲食品安全局FEEDAP专家组经复核2026年数据征集提交的补充证据后，维持此前结论，确认3-硝基氧基丙醇（商品名Bovaer）在授权使用条件下对奶牛及繁殖母牛安全，完整科学意见预计数周内发布。dsm-firmenich称该产品自2022年使用以来已避免逾100万吨二氧化碳当量排放，并获中国、印度、印尼批准。",
+    "featuredReason": "EFSA对甲烷减排饲料添加剂Bovaer安全性的再次确认，直接影响欧盟奶牛养殖的合规使用与市场推广，并叠加中国等新市场获批信息，对反刍动物营养与低碳养殖从业者具有跟踪价值；但材料为单一企业转述的监管进展，缺乏原始意见细节，宜作为持续关注节点而非深度分析素材。",
+    "url": "https://www.thecattlesite.com/news/efsa-panel-confirms-bovaer-safety-for-dairy-cows",
+    "source": {
+      "name": "The Cattle Site",
+      "nameZh": "牛业网",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "thecattlesite",
+    "species": "cattle",
+    "category": "livestock",
+    "subcategory": "cattle-sheep",
+    "techTags": "",
+    "qualityScore": 73,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 36.1,
+    "publishedAt": "2026-12-07T10:28:00.000Z"
+  },
+  {
     "id": "cmx8acmh6001l6vzd8lua46kl",
     "titleEn": "DeLaval acquires barn automation specialist HETWIN",
     "titleZh": "利拉伐收购牛舍自动化专家HETWIN",

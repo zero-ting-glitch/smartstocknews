@@ -1,5 +1,30 @@
 [
   {
+    "id": "cmxel6f1d0015t06mjpxkzw59",
+    "titleEn": "Poultry WorldPartnerAnimal welfare: 5 benefits for poultry production and beyondDec 7",
+    "titleZh": "动物福利为家禽生产带来的五大益处",
+    "summaryZh": "文章以家禽生产为背景，阐述动物福利的五大价值：以鸡为本满足其基本需求、支撑更健康强健的鸡群、惠及养殖者减少可避免损失、促进饲料与水资源高效利用以降低环境足迹、并增强消费者信心与食品供应的长期韧性。文中提及安伟捷在育种中选择健康与福利相关性状，并结合CT扫描、脉搏血氧、基因组学和RFID等技术辅助育种决策。",
+    "featuredReason": "该文属企业合作内容，观点以原则性阐述为主，缺乏具体数据与操作细节，新颖性和实践价值有限；但动物福利与生产效率、资源利用和食品安全的关联是家禽业持续关注的话题，且提及育种技术组合，可作为跟踪行业福利育种方向的背景材料。",
+    "url": "https://www.foodagribusiness.world/poultry/animal-welfare-5-benefits-for-poultry-production-and-beyond",
+    "source": {
+      "name": "Poultry World",
+      "nameZh": "禽业世界",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "poultryworld",
+    "species": "poultry",
+    "category": "livestock",
+    "subcategory": "swine-poultry",
+    "techTags": "",
+    "qualityScore": 62.4,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 20.3,
+    "publishedAt": "2026-12-07T07:00:00.000Z"
+  },
+  {
     "id": "cmxa457ut000t4sc81jmrtav7",
     "titleEn": "Dec 4NewsPoultry WorldAmmonia monitoring and gulf investments in the latest Poultry WorldThe latest edition of Poultry World is now available online, exploring Salmonella control and vaccination, growing investment in Gulf poultry production, trade challenges in Indonesia and practical approaches to reducing ammonia emissions. We also visit an expanding laying hen farm in the Netherlands and look at how technology can help producers better understand individual bird behaviour.\n\nReducing Salmonella to zero is a utopia – an interview with Professor Filip van Immerseel\n\nFilip van Immerseel views the increase in Salmonella-positive laying farms as normal variation. He sees potential in revaccinating hens as soon as a farm tests po...",
     "titleZh": "最新《Poultry World》：氨气监测与海湾投资",

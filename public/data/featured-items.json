@@ -3648,5 +3648,30 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-06-11T16:00:00.000Z"
+  },
+  {
+    "id": "cmruikh8x00058jaq0dom66di",
+    "titleEn": "Ag Tech Talk Podcast: Using AI to Unlock the Value of Farm Data",
+    "titleZh": "AI解锁农业数据价值：从碎片化到可操作洞察",
+    "summaryZh": "本期Ag Tech Talk播客探讨了农业数据爆炸式增长背景下，如何通过AI、数据基础设施和空间智能技术将碎片化数据转化为可操作洞察。三位行业领袖——Leaf Agriculture、WheRobots和Felt的负责人——讨论了数据标准化、互操作性、地理空间计算和可视化等关键技术，强调未来不是给用户增加新仪表盘，而是在现有工作流中直接提供答案。",
+    "featuredReason": "该新闻聚焦AI与数据基础设施在农业中的核心应用，虽未直接涉及畜牧场景，但其数据标准化、互操作性及可视化方法论对智慧畜牧领域具有高度借鉴价值，尤其适合跨领域读者了解前沿趋势。",
+    "url": "https://www.globalagtechinitiative.com/digital-farming/data-management/ag-tech-talk-podcast-using-ai-to-unlock-the-value-of-farm-data/",
+    "source": {
+      "name": "PrecisionAg",
+      "nameZh": "精准农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "precisionag",
+    "species": "general",
+    "category": "aggtech",
+    "subcategory": "general",
+    "techTags": "",
+    "qualityScore": 76,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-06-11T16:00:00.000Z"
   }
 ]
