@@ -1625,6 +1625,31 @@
     "publishedAt": "2026-09-04T18:00:00.000Z"
   },
   {
+    "id": "cmxg1pdn50015k0mpjwjdcdgo",
+    "titleEn": "Dec 9ArticlePoultry WorldTake poultry performance to new heightsEssential oils show promise as natural feed additives to combat poultry pathogens and help replace antibiotics in chicken production.",
+    "titleZh": "精油作为天然饲料添加剂：替代抗生素、提升家禽生产性能的新进展",
+    "summaryZh": "文章综述了精油（EOs）作为家禽天然饲料添加剂替代抗生素的研究进展。精油具有抗菌、抗真菌、抗氧化、抗病毒和抗炎活性，其活性成分如百里酚、香芹酚和丁香酚可直接抑制病原体并干扰细菌黏附和生物膜形成。罗勒、薰衣草和迷迭香精油的多项新研究表明，纳米包封和微囊化技术能保护精油活性成分、掩盖不良气味并实现肠道控释，从而提升生物利用度和效果。专家建议未来应进行大规模多批次商业验证，并推动精油配方的精准标准化和组合策略。",
+    "featuredReason": "该文系统梳理了精油替代抗生素在家禽业的最新研究证据，涵盖罗勒、薰衣草、迷迭香等多种精油及纳米包封、微囊化等关键技术，并引述专家对精准复配和商业验证的前瞻建议。内容兼具科学性与产业视角，对关注减抗养殖、天然饲料添加剂和家禽健康的从业者具有较高参考价值，值得持续跟踪其后续商业验证进展。",
+    "url": "https://www.foodagribusiness.world/poultry/take-poultry-performance-to-new-heights",
+    "source": {
+      "name": "Poultry World",
+      "nameZh": "禽业世界",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "poultryworld",
+    "species": "poultry",
+    "category": "livestock",
+    "subcategory": "swine-poultry",
+    "techTags": "",
+    "qualityScore": 83.8,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "heatScore": 78.5,
+    "publishedAt": "2026-12-09T08:00:00.063Z"
+  },
+  {
     "id": "cmvormgm501k56bpnsljxln6v",
     "titleEn": "AI is changing farming: Are farmers asking the right questions?",
     "titleZh": "AI正在改变农业：农民问对问题了吗？",
@@ -1873,31 +1898,6 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-05-01T00:00:00.000Z"
-  },
-  {
-    "id": "cmt6p7mqy019bbr176ai3vken",
-    "titleEn": "Targan and Vetiplus partner to accelerate advanced automation in Colombia’s poultry industry",
-    "titleZh": "Targan与Vetiplus合作加速哥伦比亚家禽业自动化进程",
-    "summaryZh": "Targan与哥伦比亚动物保健公司Vetiplus达成分销合作，共同推广WingScan™等自动化技术，以应对劳动力短缺、法规变化和动物福利压力。此举是Targan在拉丁美洲扩张战略的一部分，旨在提升哥伦比亚家禽业的长期竞争力。合作将结合先进技术与本地支持，帮助孵化场实现更高效、更可持续的生产。",
-    "featuredReason": "该新闻展示了自动化技术（如WingScan™）在禽业中的实际应用与市场拓展，对关注智慧畜牧技术落地和拉美市场机遇的从业者具有重要参考价值。",
-    "url": "https://www.thepoultrysite.com/news/2026/06/targan-and-vetiplus-partner-to-accelerate-advanced-automation-in-colombias-poultry-industry",
-    "source": {
-      "name": "The Poultry Site",
-      "nameZh": "禽业网",
-      "tier": "T1.5",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "thepoultrysite",
-    "species": "poultry",
-    "category": "livestock",
-    "subcategory": "swine-poultry",
-    "techTags": "",
-    "qualityScore": 82,
-    "multiSourceCount": 1,
-    "isFeatured": true,
-    "isHot": false,
-    "heatScore": 0,
-    "publishedAt": "2026-06-01T14:33:00.000Z"
   },
   {
     "id": "cmqt2nv8r000512t0mopzunom",
@@ -2225,6 +2225,31 @@
     "publishedAt": "2026-10-09T07:00:00.000Z"
   },
   {
+    "id": "cmxg1ps4p001lk0mp2oy8dl8b",
+    "titleEn": "Digital twin could ease decisions, save industry money",
+    "titleZh": "数字孪生技术有望简化决策、为棉花产业省钱",
+    "summaryZh": "德克萨斯A&M大学与AgriLife研究人员正在开发棉花数字孪生技术，利用无人机和卫星影像结合天气数据，提前60天预测产量和脱叶时机，并逐格识别病虫害区域。在2026年季的田间测试中，预测产量与实际收获仅差100磅/英亩。该技术不仅帮助种植者优化决策，还能让轧花厂、仓库和推广农艺师提前规划人力、保险和巡查优先级，从而降低成本和风险。",
+    "featuredReason": "该报道提供了数字孪生技术在棉花生产中的田间验证案例和供应链多环节受益的具体数据，对精准农业和棉花产业决策具有参考价值；但技术尚处研究阶段，商业化整合和准确性仍需跟踪，适合作为智慧农业技术落地的持续观察样本。",
+    "url": "https://www.farmprogress.com/technology/digital-twin-could-ease-decisions-save-industry-money",
+    "source": {
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "farmprogress",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 81.4,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 75.6,
+    "publishedAt": "2026-12-09T07:40:00.000Z"
+  },
+  {
     "id": "cmtgsnmt0000n8ahsc0g2ccng",
     "titleEn": "‘The robot does its job, the weather determines the opportunities’",
     "titleZh": "机器人除草，天气定机遇",
@@ -2298,6 +2323,31 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-10-28T07:00:00.000Z"
+  },
+  {
+    "id": "cmxg1ps4t001nk0mparcvzm2d",
+    "titleEn": "John Deere bets on AI-powered crop vision",
+    "titleZh": "约翰迪尔押注AI作物视觉技术",
+    "summaryZh": "约翰迪尔收购旧金山初创公司Orchard AI，将其车载计算机视觉系统与精准农业装备结合。该系统每秒可拍摄多达100张图像，评估单棵果树、藤蔓和植株的健康与生产力，提供产量预测、冠层测量、果实计数及大小颜色数据，替代传统人工计数，并可将喷洒处方直接发送至喷雾机或驾驶室显示屏。",
+    "featuredReason": "该新闻涉及全球农机巨头约翰迪尔通过收购将AI作物视觉技术嵌入精准农业装备，对果蔬种植的智能化管理具有示范意义。材料信息较完整，但技术细节和实际效果数据有限，适合作为智慧农业技术趋势跟踪。",
+    "url": "https://www.farmprogress.com/technology/john-deere-bets-on-ai-powered-crop-vision",
+    "source": {
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "farmprogress",
+    "species": "fruit",
+    "category": "crop",
+    "subcategory": "fruit",
+    "techTags": "",
+    "qualityScore": 81,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 74.2,
+    "publishedAt": "2026-12-09T07:00:00.000Z"
   },
   {
     "id": "cmv4tzbik000fupro51ha8jxx",
@@ -3400,6 +3450,56 @@
     "publishedAt": "2026-11-10T11:00:00.000Z"
   },
   {
+    "id": "cmxg1ps4l001jk0mpsuiizfry",
+    "titleEn": "Digital twin tech helps plan ahead, prescribe answers",
+    "titleZh": "数字孪生技术助力棉花种植提前规划与精准决策",
+    "summaryZh": "德克萨斯A&M农业生命科学研究人员开发的数字孪生技术，利用无人机和卫星影像结合天气数据，通过机器学习模型预测棉花生长和产量。在2026年生长季，该技术帮助棉农Danny May在积水困境中做出保留作物的决策，最终产量预测与实际仅差约100磅/英亩。尽管高温导致产量下降，但技术展现了在种植决策、产量预测和分区管理方面的潜力。",
+    "featuredReason": "该报道以具体农场案例展示了数字孪生技术在棉花生产中的实际应用与局限，包含产量预测误差、极端天气影响等细节，对关注大田作物智能决策工具的读者具有跟踪价值；但材料仅为系列报道第一部分，技术细节和经济效益数据有限，适合作为行业趋势观察而非立即操作指南。",
+    "url": "https://www.farmprogress.com/technology/digital-twin-tech-helps-plan-ahead-prescribe-answers",
+    "source": {
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "farmprogress",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 78,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 72.7,
+    "publishedAt": "2026-12-09T08:00:00.000Z"
+  },
+  {
+    "id": "cmt6p743z000lbr17yqzdm71r",
+    "titleEn": "Sami Robotics scales up broccoli harvesting as it builds towards a multi-crop, multi-task platform",
+    "titleZh": "Sami Robotics扩大西兰花收获规模，打造多作物多任务机器人平台",
+    "summaryZh": "加拿大初创公司Sami Robotics的西兰花收获机器人已从原型走向商业应用，采用12至18个机械臂并行作业，可识别并采摘成熟蔬菜。公司计划将同一平台扩展至生菜、花椰菜等作物，并未来实现除草、间苗、施肥等多项田间任务。该平台强调可扩展性和多任务能力，旨在解决劳动力短缺问题，提高收获效率。",
+    "featuredReason": "该新闻展示了农业机器人从单一作物向多作物、多任务平台演进的趋势，对智慧畜牧行业了解机器人技术跨界应用和劳动力替代方案具有参考价值。",
+    "url": "https://www.futurefarming.com/crop-solutions/sami-robotics-scales-up-broccoli-harvesting-as-it-builds-towards-a-multi-crop-multi-task-platform/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "fruit",
+    "category": "crop",
+    "subcategory": "fruit",
+    "techTags": "",
+    "qualityScore": 77.6,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-08-18T06:30:00.000Z"
+  },
+  {
     "id": "cmu0ribss0003zq982a6jx22e",
     "titleEn": "From Assistance to Autonomy: How AI Is Changing Agricultural Equipment",
     "titleZh": "从辅助到自主：AI如何改变农业装备",
@@ -3498,81 +3598,6 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-04-27T23:00:00.000Z"
-  },
-  {
-    "id": "cmqz24pa8006zdidxsizkrnjp",
-    "titleEn": "Tech-savvy daughter brings AI tools to family farm",
-    "titleZh": "科技女儿为家庭农场引入AI工具",
-    "summaryZh": "一位年轻农民利用人工智能技术减少化学浪费、简化合规记账并生成报告，与父亲共同受益于精准与效率的提升。文章展示了AI在家庭农场中的实际应用，为智慧畜牧行业提供了可借鉴的实践案例。",
-    "featuredReason": "本文展示了AI在家庭农场中的实际落地场景，尤其突出了代际协作与精准农业的结合，对智慧畜牧行业从业者具有实践参考价值。",
-    "url": "https://www.farmprogress.com/technology/tech-savvy-daughter-brings-ai-tools-to-family-farm",
-    "source": {
-      "name": "Farm Progress",
-      "nameZh": "农场进展",
-      "tier": "T1.5",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "farmprogress",
-    "species": "field",
-    "category": "crop",
-    "subcategory": "field",
-    "techTags": "",
-    "qualityScore": 77,
-    "multiSourceCount": 1,
-    "isFeatured": true,
-    "isHot": false,
-    "heatScore": 0,
-    "publishedAt": "2026-06-26T07:00:00.000Z"
-  },
-  {
-    "id": "cmr4bpmx0002950rd3wcd6nor",
-    "titleEn": "Underrated (And Overrated) Trends in Greenhouse Design, and Future Market Shifts",
-    "titleZh": "温室设计中被低估（与高估）的趋势及未来市场转变",
-    "summaryZh": "本文基于对温室制造商协会成员的调查，揭示了当前温室技术中被高估和低估的趋势。受访者指出，无线传感器、垂直农业、AI及复杂全自动化设施常被过度追捧，而气候趋势分析、匹配作物需求的温室设计、结构层面的运营效率、水肥灌溉以及真正懂运营的合作方则被低估。文章强调，简单但设计良好的系统往往比高度复杂的自动化设施更能带来投资回报，数据收集虽快但有效利用仍是挑战。",
-    "featuredReason": "尽管本文聚焦温室园艺，但其中关于自动化、AI、传感器、数据利用及运营效率的讨论，对智慧畜牧行业（如智能环控、精准饲喂、数据驱动决策）具有高度借鉴意义，尤其是对技术落地时避免盲目追求复杂化、重视基础运营效率的警示。",
-    "url": "https://www.greenhousegrower.com/technology/underrated-and-overrated-trends-in-greenhouse-design-and-future-market-shifts/",
-    "source": {
-      "name": "Greenhouse Grower",
-      "nameZh": "温室种植者",
-      "tier": "T1.5",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "greenhousegrower",
-    "species": "horticulture",
-    "category": "crop",
-    "subcategory": "horticulture",
-    "techTags": "",
-    "qualityScore": 77,
-    "multiSourceCount": 1,
-    "isFeatured": true,
-    "isHot": false,
-    "heatScore": 0,
-    "publishedAt": "2026-07-01T16:00:00.000Z"
-  },
-  {
-    "id": "cmruimn2g00jv8jaqehxb2khm",
-    "titleEn": "Mix and match to build your dream drone trailer",
-    "titleZh": "混搭定制：打造你的梦想植保无人机拖车",
-    "summaryZh": "本文报道了印第安纳州植保无人机协会教育日上展示的多种定制无人机拖车方案。从业者分享了从双层平板到封闭式拖车、淡水箱、混合罐、双泵系统及空调指挥中心等配置经验，强调拖车随作业需求不断进化，可大幅提升作业效率和清洁便利性。",
-    "featuredReason": "本文聚焦植保无人机拖车的定制化趋势，提供了从业者从第一代到第二代拖车的真实升级案例，涵盖淡水系统、双泵配置、空调指挥中心等关键组件，对智慧畜牧和精准农业从业者具有实操参考价值，尤其适合大田作物场景下的无人机作业优化。",
-    "url": "https://www.farmprogress.com/farming-equipment/mix-and-match-to-build-your-dream-drone-trailer",
-    "source": {
-      "name": "Farm Progress",
-      "nameZh": "农场进展",
-      "tier": "T1.5",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "farmprogress",
-    "species": "field",
-    "category": "crop",
-    "subcategory": "field",
-    "techTags": "",
-    "qualityScore": 77,
-    "multiSourceCount": 1,
-    "isFeatured": true,
-    "isHot": false,
-    "heatScore": 0,
-    "publishedAt": "2026-07-16T07:00:00.000Z"
   },
   {
     "id": "cmrujc8da00ahr2zcrkoqz2pq",

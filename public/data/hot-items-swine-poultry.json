@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "id": "cmxg1pdn50015k0mpjwjdcdgo",
+    "titleEn": "Dec 9ArticlePoultry WorldTake poultry performance to new heightsEssential oils show promise as natural feed additives to combat poultry pathogens and help replace antibiotics in chicken production.",
+    "titleZh": "精油作为天然饲料添加剂：替代抗生素、提升家禽生产性能的新进展",
+    "summaryZh": "文章综述了精油（EOs）作为家禽天然饲料添加剂替代抗生素的研究进展。精油具有抗菌、抗真菌、抗氧化、抗病毒和抗炎活性，其活性成分如百里酚、香芹酚和丁香酚可直接抑制病原体并干扰细菌黏附和生物膜形成。罗勒、薰衣草和迷迭香精油的多项新研究表明，纳米包封和微囊化技术能保护精油活性成分、掩盖不良气味并实现肠道控释，从而提升生物利用度和效果。专家建议未来应进行大规模多批次商业验证，并推动精油配方的精准标准化和组合策略。",
+    "featuredReason": "该文系统梳理了精油替代抗生素在家禽业的最新研究证据，涵盖罗勒、薰衣草、迷迭香等多种精油及纳米包封、微囊化等关键技术，并引述专家对精准复配和商业验证的前瞻建议。内容兼具科学性与产业视角，对关注减抗养殖、天然饲料添加剂和家禽健康的从业者具有较高参考价值，值得持续跟踪其后续商业验证进展。",
+    "url": "https://www.foodagribusiness.world/poultry/take-poultry-performance-to-new-heights",
+    "source": {
+      "name": "Poultry World",
+      "nameZh": "禽业世界",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "poultryworld",
+    "species": "poultry",
+    "category": "livestock",
+    "subcategory": "swine-poultry",
+    "techTags": "",
+    "qualityScore": 83.8,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "heatScore": 78.5,
+    "publishedAt": "2026-12-09T08:00:00.063Z"
+  }
+]

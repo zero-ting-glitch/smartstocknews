@@ -1,0 +1,35 @@
+{
+  "id": "cmxg1oqck0005k0mp26yphp9r",
+  "titleEn": "Dutch orchard robot maker Aigro working on restart",
+  "titleZh": "荷兰果园机器人制造商Aigro寻求重启",
+  "summaryZh": "荷兰果园机器人制造商Aigro在2025年10月被法院宣告破产后，正推进重启工作。一名投资者已投入11万欧元，公司预计在2026年底前公布更多细节。Aigro开发的紧凑型田间机器人用于果园除草和割草，依靠摄像头和GPS导航，采用可换电池。投资者身份及重启条款尚未披露。",
+  "featuredReason": "该新闻涉及果园自动化装备企业的破产重启，对果蔬种植机械化与农业机器人赛道有一定跟踪价值；但材料信息量有限，投资者身份、重启条款和产品进展均未披露，适合作为后续跟踪线索而非深度分析素材。",
+  "url": "https://www.futurefarming.com/tech-in-focus/field-robots/aigro-orchard-robot-restart/",
+  "source": {
+    "name": "Future Farming",
+    "nameZh": "未来农业",
+    "tier": "T1",
+    "sourceType": "行业新闻站"
+  },
+  "sourceId": "futurefarming",
+  "species": "fruit",
+  "category": "crop",
+  "subcategory": "fruit",
+  "techTags": "",
+  "qualityScore": 50.4,
+  "multiSourceCount": 1,
+  "isFeatured": false,
+  "isHot": false,
+  "heatScore": 42.1,
+  "publishedAt": "2026-12-09T06:00:00.000Z",
+  "contentFull": "Dutch orchard robot maker Aigro working on restart\n\n 07:00 | Field robots | News\n\nLinkedInFacebookXWhatsAppPrint\n\nPhoto: AIGRO\n\nAn investor has put up €110,000 towards a restart of Dutch orchard robot maker Aigro. The company expects to share more details before the end of 2026.\n\nAigro, based in Best in the Netherlands, was declared bankrupt by the District Court of East Brabant on 19 October. Chief executive Wim Reijersen van Buuren told Trekker that work on a restart is under way, with details still to be confirmed.\n\nThe interim financial report puts the investor’s contribution at €110,000. The investor’s identity and the terms of the restart have yet to be disclosed.\n\nRobot designed for orchard mowing and hoeing\n\nAigro developed its compact field robot to hoe and mow in orchards. It uses cameras and GPS to navigate and runs on a swappable battery.\n\nLinkedInFacebookXWhatsAppPrint\n\n \n\n Lucas van de Weijer Future Farming robot expert\n\nad\n\nLEARN MORE\n\n \n\n Buyers guides & Catalogues\n\n \n\n Subscribe to our YouTube channel",
+  "translationZh": "一名投资者已投入11万欧元，用于荷兰果园机器人制造商Aigro的重启。该公司预计将在2026年底前分享更多细节。\n\n总部位于荷兰贝斯特的Aigro于10月19日被东布拉班特地方法院宣告破产。首席执行官Wim Reijersen van Buuren对Trekker表示，重启工作正在进行中，细节仍有待确认。\n\n中期财务报告显示，投资者的出资额为11万欧元。投资者的身份以及重启条款尚未披露。\n\n**机器人专为果园割草和锄草设计**\n\nAigro开发了其紧凑型田间机器人，用于果园锄草和割草。它使用摄像头和GPS进行导航，并采用可更换电池运行。",
+  "images": [
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_848,h_565/https://www.futurefarming.com/app/uploads/2026/10/AIGRO-UP-resize-2000-848x565.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_225,h_300/https://www.futurefarming.com/app/uploads/2025/05/Lucas-van-de-Weijer-225x300-1.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_818,h_619/https://www.futurefarming.com/app/uploads/2025/02/DG-Do-you-want-to-know-whats-happening-2.png"
+  ],
+  "author": "Lucas van de Weijer",
+  "contentHtml": "An investor has put up €110,000 towards a restart of Dutch orchard robot maker Aigro. The company expects to share more details before the end of 2026.",
+  "scrapeMethod": "web_scrape"
+}
