@@ -1,5 +1,30 @@
 [
   {
+    "id": "cmxj4kkwt003l3vmftbdo9fov",
+    "titleEn": "Inside the AI vision tech reshaping farming",
+    "titleZh": "重塑农业的AI视觉技术",
+    "summaryZh": "迪尔公司收购的Orchard AI利用车载计算机视觉系统，在农场车辆上实时识别果实数量、大小、颜色、病害及冠层健康，速度远超人工巡查。该技术可生成大范围果园报告，并联动变量喷洒与采收决策。文章介绍了其边缘计算模型原理、训练方式及对果农管理效率的提升潜力。",
+    "featuredReason": "该报道聚焦迪尔收购Orchard AI后的果园视觉识别技术落地路径，涉及边缘计算、病害图谱与变量作业联动，对果蔬种植智能化有直接参考价值；但材料以产品介绍为主，缺乏实测数据与成本信息，适合作为技术跟踪线索而非立即决策依据。",
+    "url": "https://www.farmprogress.com/technology/inside-the-ai-vision-tech-reshaping-farming",
+    "source": {
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "farmprogress",
+    "species": "fruit",
+    "category": "crop",
+    "subcategory": "fruit",
+    "techTags": "",
+    "qualityScore": 79,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 30.5,
+    "publishedAt": "2026-12-10T07:00:00.000Z"
+  },
+  {
     "id": "cmxg1ps4t001nk0mparcvzm2d",
     "titleEn": "John Deere bets on AI-powered crop vision",
     "titleZh": "约翰迪尔押注AI作物视觉技术",
@@ -21,7 +46,7 @@
     "multiSourceCount": 1,
     "isFeatured": true,
     "isHot": false,
-    "heatScore": 74.2,
+    "heatScore": 0,
     "publishedAt": "2026-12-09T07:00:00.000Z"
   },
   {
@@ -46,7 +71,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 68.1,
+    "heatScore": 0,
     "publishedAt": "2026-12-09T06:00:06.000Z"
   },
   {
@@ -71,7 +96,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 42.1,
+    "heatScore": 0,
     "publishedAt": "2026-12-09T06:00:00.000Z"
   },
   {

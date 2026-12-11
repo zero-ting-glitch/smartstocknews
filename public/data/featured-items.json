@@ -1150,6 +1150,31 @@
     "publishedAt": "2026-11-12T08:11:38.998Z"
   },
   {
+    "id": "cmxj4j9m000073vmfx6qpq9fl",
+    "titleEn": "Where Botrytis and the Heating Bill Meet: Managing Night Climate in Floriculture",
+    "titleZh": "灰霉病与供暖账单的交汇点：花卉温室夜间气候管理",
+    "summaryZh": "花卉温室夜间高湿易导致灰霉病，而夜间供暖占全天能耗70%-80%。文章指出定时器控制加热-通风循环无法区分干冷与湿暖夜晚，建议以VPD（蒸汽压亏缺）和植物温度与露点差为触发指标，按气流、保温幕、加热通风的优先级响应，并列出传感器布置、设定值跨温度套用等常见错误。",
+    "featuredReason": "该文将灰霉病防控与夜间供暖成本统一到VPD和露点管理框架下，给出了可操作的设备响应顺序和常见错误清单，对温室花卉种植者具有直接实践价值；虽非突破性研究，但整合了多所推广机构的量化建议，适合作为夜间气候管理的跟踪参考。",
+    "url": "https://www.greenhousegrower.com/technology/where-botrytis-and-the-heating-bill-meet-managing-night-climate-in-floriculture/",
+    "source": {
+      "name": "Greenhouse Grower",
+      "nameZh": "温室种植者",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "greenhousegrower",
+    "species": "horticulture",
+    "category": "crop",
+    "subcategory": "horticulture",
+    "techTags": "",
+    "qualityScore": 85.4,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
     "id": "cmrve753j00bvu8ig9356sdq0",
     "titleEn": "Tropical greenhouse strategies improve consistency under Thailand's challenging climate",
     "titleZh": "热带温室策略助力泰国恶劣气候下番茄生产稳定性提升",
@@ -1645,8 +1670,8 @@
     "qualityScore": 83.8,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
-    "heatScore": 78.5,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-12-09T08:00:00.063Z"
   },
   {
@@ -1898,6 +1923,31 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-05-01T00:00:00.000Z"
+  },
+  {
+    "id": "cmt6p7mqy019bbr176ai3vken",
+    "titleEn": "Targan and Vetiplus partner to accelerate advanced automation in Colombia’s poultry industry",
+    "titleZh": "Targan与Vetiplus合作加速哥伦比亚家禽业自动化进程",
+    "summaryZh": "Targan与哥伦比亚动物保健公司Vetiplus达成分销合作，共同推广WingScan™等自动化技术，以应对劳动力短缺、法规变化和动物福利压力。此举是Targan在拉丁美洲扩张战略的一部分，旨在提升哥伦比亚家禽业的长期竞争力。合作将结合先进技术与本地支持，帮助孵化场实现更高效、更可持续的生产。",
+    "featuredReason": "该新闻展示了自动化技术（如WingScan™）在禽业中的实际应用与市场拓展，对关注智慧畜牧技术落地和拉美市场机遇的从业者具有重要参考价值。",
+    "url": "https://www.thepoultrysite.com/news/2026/06/targan-and-vetiplus-partner-to-accelerate-advanced-automation-in-colombias-poultry-industry",
+    "source": {
+      "name": "The Poultry Site",
+      "nameZh": "禽业网",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "thepoultrysite",
+    "species": "poultry",
+    "category": "livestock",
+    "subcategory": "swine-poultry",
+    "techTags": "",
+    "qualityScore": 82,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-06-01T14:33:00.000Z"
   },
   {
     "id": "cmqt2nv8r000512t0mopzunom",
@@ -2246,7 +2296,7 @@
     "multiSourceCount": 1,
     "isFeatured": true,
     "isHot": false,
-    "heatScore": 75.6,
+    "heatScore": 0,
     "publishedAt": "2026-12-09T07:40:00.000Z"
   },
   {
@@ -2346,7 +2396,7 @@
     "multiSourceCount": 1,
     "isFeatured": true,
     "isHot": false,
-    "heatScore": 74.2,
+    "heatScore": 0,
     "publishedAt": "2026-12-09T07:00:00.000Z"
   },
   {
@@ -3025,6 +3075,31 @@
     "publishedAt": "2026-08-27T06:00:15.000Z"
   },
   {
+    "id": "cmxj4kkwt003l3vmftbdo9fov",
+    "titleEn": "Inside the AI vision tech reshaping farming",
+    "titleZh": "重塑农业的AI视觉技术",
+    "summaryZh": "迪尔公司收购的Orchard AI利用车载计算机视觉系统，在农场车辆上实时识别果实数量、大小、颜色、病害及冠层健康，速度远超人工巡查。该技术可生成大范围果园报告，并联动变量喷洒与采收决策。文章介绍了其边缘计算模型原理、训练方式及对果农管理效率的提升潜力。",
+    "featuredReason": "该报道聚焦迪尔收购Orchard AI后的果园视觉识别技术落地路径，涉及边缘计算、病害图谱与变量作业联动，对果蔬种植智能化有直接参考价值；但材料以产品介绍为主，缺乏实测数据与成本信息，适合作为技术跟踪线索而非立即决策依据。",
+    "url": "https://www.farmprogress.com/technology/inside-the-ai-vision-tech-reshaping-farming",
+    "source": {
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "farmprogress",
+    "species": "fruit",
+    "category": "crop",
+    "subcategory": "fruit",
+    "techTags": "",
+    "qualityScore": 79,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 30.5,
+    "publishedAt": "2026-12-10T07:00:00.000Z"
+  },
+  {
     "id": "cmxa45mzr001j4sc8kborupz6",
     "titleEn": "SharpShooter robot takes aim at weeds, labor costs",
     "titleZh": "SharpShooter机器人瞄准杂草与劳动力成本",
@@ -3471,7 +3546,7 @@
     "multiSourceCount": 1,
     "isFeatured": true,
     "isHot": false,
-    "heatScore": 72.7,
+    "heatScore": 0,
     "publishedAt": "2026-12-09T08:00:00.000Z"
   },
   {
@@ -3550,31 +3625,6 @@
     "publishedAt": "2026-09-19T09:00:00.000Z"
   },
   {
-    "id": "cmwsxxpkt0019tmmsieq9cwxa",
-    "titleEn": "Why the Future of Grower Software Looks Promising",
-    "titleZh": "AI重塑温室软件：从碎片化工具走向一体化种植者平台",
-    "summaryZh": "Silver Fern高管团队发布《温室软件未来》报告，指出温室行业长期受困于生产、库存、销售、财务等系统碎片化，数据重复录入和核对成本高昂。报告认为AI正大幅降低软件开发与维护成本，使构建覆盖全业务的专用园艺ERP成为经济上可行的选择。文章建议种植者优先选择能消除数据孤岛、打通生产与销售、提供从育苗到出货统一作物库存视图的集成平台，而非继续叠加单点解决方案。",
-    "featuredReason": "该报道虽聚焦温室园艺，但其揭示的软件碎片化痛点、活体库存管理难题以及AI降低专用ERP开发成本的趋势，对智慧畜牧行业同样具有高度参照价值——养殖业同样面临活体库存、多系统割裂和通用ERP不适配的问题，值得畜牧从业者借鉴其系统整合思路。",
-    "url": "https://www.greenhousegrower.com/technology/why-the-future-of-grower-software-looks-promising/",
-    "source": {
-      "name": "Greenhouse Grower",
-      "nameZh": "温室种植者",
-      "tier": "T1.5",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "greenhousegrower",
-    "species": "horticulture",
-    "category": "crop",
-    "subcategory": "horticulture",
-    "techTags": "",
-    "qualityScore": 77.4,
-    "multiSourceCount": 1,
-    "isFeatured": true,
-    "isHot": false,
-    "heatScore": 0,
-    "publishedAt": "2026-11-19T00:00:00.000Z"
-  },
-  {
     "id": "cmt6p7ko200jnbr17qtg5uovq",
     "titleEn": "EuroTier and EnergyDecentral return to Hanover in 2026",
     "titleZh": "EuroTier与EnergyDecentral 2026年重返汉诺威",
@@ -3650,37 +3700,62 @@
     "publishedAt": "2026-08-20T11:54:39.000Z"
   },
   {
+    "id": "cmtgsnx9d00818ahsfn9syybf",
+    "titleEn": "Lineage deploys AI-powered warehouse automation",
+    "titleZh": "Lineage部署AI驱动的仓库自动化系统",
+    "summaryZh": "冷链巨头Lineage与AI视觉系统公司Kargo合作，在阿拉巴马州迪凯特仓库部署自动化收货系统，通过摄像头塔自动捕获入库托盘数据（SKU、批次），直接输入WMS，六个月内自动化处理超6.4万次收货，日处理500+托盘，释放劳动力。此举旨在提升冷库效率和准确性，并计划推出自动装货扫描。",
+    "featuredReason": "该案例展示了AI视觉与自动化在冷链仓储中的实际应用，对智慧畜牧行业中的屠宰加工、冷链物流环节具有直接借鉴意义，可启发养殖企业优化供应链效率。",
+    "url": "https://www.meatpoultry.com/articles/33973-lineage-deploys-ai-powered-warehouse-automation",
+    "source": {
+      "name": "MEAT+POULTRY",
+      "nameZh": "肉禽加工",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "meatpoultry",
+    "species": "general",
+    "category": "aggtech",
+    "subcategory": "general",
+    "techTags": "",
+    "qualityScore": 77,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-08-27T12:03:04.000Z"
+  },
+  {
+    "id": "cmxj4jeco000h3vmfq2unefw6",
+    "titleEn": "Regulatory hurdles ‘the number one killer’ for Europe’s deeptech food and ag startups",
+    "titleZh": "监管壁垒成欧洲农业食品深科技初创企业头号杀手",
+    "summaryZh": "欧洲投资银行集团在AgFunder支持下发布报告，分析2016至2025年间逾7000笔投资交易，指出欧洲擅长发明农业食品深科技却在规模化阶段折戟：近三分之一顶尖初创企业迁往美国，主因是后期资本缺口与欧盟碎片化监管。深科技占欧洲农业食品科技融资比重从2021年38%升至2025年49%，但成长阶段融资较2021年峰值跌超80%，仅三成A轮企业能进入B轮。创始人称逐国审批规则是头号杀手，呼吁统一欧盟监管。",
+    "featuredReason": "该报道基于欧洲投资银行与AgFunder的联合报告，系统揭示欧洲农业食品深科技在资本与监管双重瓶颈下的规模化困境，涉及基因编辑、生物制品、机器人等跨品类议题，对理解全球农业科技投资流向与政策博弈具有参考价值；虽不直接针对养殖端，但监管碎片化与后期资本缺口的分析对农业食品科技创业者与投资者具普遍警示意义，值得持续跟踪欧盟基因编辑立法落地及资本回流情况。",
+    "url": "https://agfundernews.com/regulatory-hurdles-the-number-one-killer-for-europes-deeptech-food-and-ag-startups",
+    "source": {
+      "name": "AgFunderNews",
+      "nameZh": "农业科技投",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "agfundernews",
+    "species": "general",
+    "category": "aggtech",
+    "subcategory": "general",
+    "techTags": "",
+    "qualityScore": 77,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 44.3,
+    "publishedAt": "2026-12-10T17:29:50.000Z"
+  },
+  {
     "id": "cmqt2nv8x000b12t0e4eboxoi",
     "titleEn": "Inside India’s Agricultural Labor Gap: How AgTech Is Digitizing the Farm Workforce",
     "titleZh": "印度农业劳动力缺口：AgTech如何数字化农场劳动力",
     "summaryZh": "本文通过专访Bharat Intelligence CEO Azhaan Merchant，深入分析了印度农业劳动力市场的碎片化与非正式化问题。核心观点是：劳动力本身并非低效根源，缺乏对劳动力技能、可用性、迁移模式等数据的可见性才是关键。文章探讨了通过数据、AI和劳动力智能平台来重塑农业劳动力组织、部署和价值评估的路径，并对比了现有非正式“穆卡丹”模式的局限性。对智慧畜牧行业而言，其劳动力数字化管理思路具有跨领域参考价值。",
     "featuredReason": "本文揭示了农业劳动力数字化管理的核心痛点与解决方案，其“数据可见性优先”的思路对智慧畜牧行业优化牧场人员调度、技能匹配与效率提升具有重要借鉴意义。",
     "url": "https://www.globalagtechinitiative.com/digital-farming/inside-indias-agricultural-labor-gap-how-agtech-is-digitizing-the-farm-workforce/",
-    "source": {
-      "name": "PrecisionAg",
-      "nameZh": "精准农业",
-      "tier": "T1",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "precisionag",
-    "species": "general",
-    "category": "aggtech",
-    "subcategory": "general",
-    "techTags": "",
-    "qualityScore": 76,
-    "multiSourceCount": 1,
-    "isFeatured": true,
-    "isHot": false,
-    "heatScore": 0,
-    "publishedAt": "2026-06-11T16:00:00.000Z"
-  },
-  {
-    "id": "cmruikh8x00058jaq0dom66di",
-    "titleEn": "Ag Tech Talk Podcast: Using AI to Unlock the Value of Farm Data",
-    "titleZh": "AI解锁农业数据价值：从碎片化到可操作洞察",
-    "summaryZh": "本期Ag Tech Talk播客探讨了农业数据爆炸式增长背景下，如何通过AI、数据基础设施和空间智能技术将碎片化数据转化为可操作洞察。三位行业领袖——Leaf Agriculture、WheRobots和Felt的负责人——讨论了数据标准化、互操作性、地理空间计算和可视化等关键技术，强调未来不是给用户增加新仪表盘，而是在现有工作流中直接提供答案。",
-    "featuredReason": "该新闻聚焦AI与数据基础设施在农业中的核心应用，虽未直接涉及畜牧场景，但其数据标准化、互操作性及可视化方法论对智慧畜牧领域具有高度借鉴价值，尤其适合跨领域读者了解前沿趋势。",
-    "url": "https://www.globalagtechinitiative.com/digital-farming/data-management/ag-tech-talk-podcast-using-ai-to-unlock-the-value-of-farm-data/",
     "source": {
       "name": "PrecisionAg",
       "nameZh": "精准农业",

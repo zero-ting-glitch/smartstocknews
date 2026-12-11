@@ -1,7 +1,157 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T11:33:32.615Z",
+  "generatedAt": "2026-12-11T15:19:17.601Z",
   "items": [
+    {
+      "id": "cmxj4kkwj003h3vmf3v80ubt6",
+      "titleEn": "Organic Grower Summit highlights tech, economics and innovation",
+      "titleZh": "有机种植者峰会聚焦技术、经济与创新",
+      "summaryZh": "2026年12月2-3日，有机种植者峰会在加州蒙特雷举行，种植者、顾问和创新者齐聚一堂，探讨有机农业的经济、技术与创新。主旨演讲者Thaddeus Barsotti指出，消费者为有机产品多付约20%，但每英亩仅3000美元到达农场，而零售价值达14000美元，这一差距威胁有机农业生存。峰会展示了AI精准喷雾、激光除草、植物提取除草剂和生物肥料等技术，Vilicus Farms获年度种植者奖。",
+      "featuredReason": "该报道覆盖有机农业的经济结构性问题（溢价分配失衡）与多项田间新技术（AI喷雾、激光除草、生物除草剂/肥料），对关注农业科技与有机种植的读者具有跟踪价值；但材料以会议综述为主，部分技术细节和效果数据有限，适合作为行业趋势跟踪而非深度决策依据。",
+      "url": "https://www.farmprogress.com/organic-grower-summit/organic-grower-summit-highlights-tech-economics-and-innovation",
+      "source": {
+        "name": "Farm Progress",
+        "nameZh": "农场进展",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "farmprogress",
+      "species": "general",
+      "category": "aggtech",
+      "subcategory": "general",
+      "techTags": "",
+      "qualityScore": 75.4,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 64.4,
+      "publishedAt": "2026-12-11T08:00:00.000Z"
+    },
+    {
+      "id": "cmxj4jz5200273vmf9kfwmzw3",
+      "titleEn": "Dec 11ArticlePig ProgressFarm Visit: More piglets and healthier sows in five-star farrowing houseBoth the sows and piglets enjoy excellent conditions in the farrowing house run by Mickaël and Yann Le Hellaye. Every conceivable luxury is provided, and for the piglets, the buffet is open around the clock.\n\nNewborn piglets need a little time to find their bearings on the Le Hellaye brothers’ farm. The free-farrowing pens measure 2.70 × 2.60 metres, providing more than 7 square metres of space. To guide the piglets in the right direction, the creep area is equipped with LED lighting and a red heat lamp. The red light is switched off when the piglets are 36 hours old. By then, they have learnt their way around.\n\nAs well as being spacious,...",
+      "titleZh": "五星级产房：更多仔猪与更健康的母猪",
+      "summaryZh": "法国Le Hellaye兄弟农场新建自由分娩猪舍，每栏面积超7平方米，配备移动地板、沼气加热、自动液态饲喂和垫料降温系统。自2025年3月启用以来，每窝断奶仔猪增加1头，达到15.5头，压死仔猪从0.6头降至0.15头，母猪死亡率仅5%。",
+      "featuredReason": "该报道详细展示了欧洲自由分娩猪舍的工程配置与生产数据，对国内猪场改造产房、降低压死率有直接参考价值；但单场案例、成本较高，需结合本地条件评估。",
+      "url": "https://www.foodagribusiness.world/pigs/farm-visit-more-piglets-and-healthier-sows-in-five-star-farrowing-house",
+      "source": {
+        "name": "Pig Progress",
+        "nameZh": "猪业进展",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "pigprogress",
+      "species": "pig",
+      "category": "livestock",
+      "subcategory": "swine-poultry",
+      "techTags": "",
+      "qualityScore": 82,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": true,
+      "heatScore": 68,
+      "publishedAt": "2026-12-11T06:00:00.075Z"
+    },
+    {
+      "id": "cmxj4jeco000h3vmfq2unefw6",
+      "titleEn": "Regulatory hurdles ‘the number one killer’ for Europe’s deeptech food and ag startups",
+      "titleZh": "监管壁垒成欧洲农业食品深科技初创企业头号杀手",
+      "summaryZh": "欧洲投资银行集团在AgFunder支持下发布报告，分析2016至2025年间逾7000笔投资交易，指出欧洲擅长发明农业食品深科技却在规模化阶段折戟：近三分之一顶尖初创企业迁往美国，主因是后期资本缺口与欧盟碎片化监管。深科技占欧洲农业食品科技融资比重从2021年38%升至2025年49%，但成长阶段融资较2021年峰值跌超80%，仅三成A轮企业能进入B轮。创始人称逐国审批规则是头号杀手，呼吁统一欧盟监管。",
+      "featuredReason": "该报道基于欧洲投资银行与AgFunder的联合报告，系统揭示欧洲农业食品深科技在资本与监管双重瓶颈下的规模化困境，涉及基因编辑、生物制品、机器人等跨品类议题，对理解全球农业科技投资流向与政策博弈具有参考价值；虽不直接针对养殖端，但监管碎片化与后期资本缺口的分析对农业食品科技创业者与投资者具普遍警示意义，值得持续跟踪欧盟基因编辑立法落地及资本回流情况。",
+      "url": "https://agfundernews.com/regulatory-hurdles-the-number-one-killer-for-europes-deeptech-food-and-ag-startups",
+      "source": {
+        "name": "AgFunderNews",
+        "nameZh": "农业科技投",
+        "tier": "T1",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "agfundernews",
+      "species": "general",
+      "category": "aggtech",
+      "subcategory": "general",
+      "techTags": "",
+      "qualityScore": 77,
+      "multiSourceCount": 1,
+      "isFeatured": true,
+      "isHot": false,
+      "heatScore": 44.3,
+      "publishedAt": "2026-12-10T17:29:50.000Z"
+    },
+    {
+      "id": "cmxj4kkwt003l3vmftbdo9fov",
+      "titleEn": "Inside the AI vision tech reshaping farming",
+      "titleZh": "重塑农业的AI视觉技术",
+      "summaryZh": "迪尔公司收购的Orchard AI利用车载计算机视觉系统，在农场车辆上实时识别果实数量、大小、颜色、病害及冠层健康，速度远超人工巡查。该技术可生成大范围果园报告，并联动变量喷洒与采收决策。文章介绍了其边缘计算模型原理、训练方式及对果农管理效率的提升潜力。",
+      "featuredReason": "该报道聚焦迪尔收购Orchard AI后的果园视觉识别技术落地路径，涉及边缘计算、病害图谱与变量作业联动，对果蔬种植智能化有直接参考价值；但材料以产品介绍为主，缺乏实测数据与成本信息，适合作为技术跟踪线索而非立即决策依据。",
+      "url": "https://www.farmprogress.com/technology/inside-the-ai-vision-tech-reshaping-farming",
+      "source": {
+        "name": "Farm Progress",
+        "nameZh": "农场进展",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "farmprogress",
+      "species": "fruit",
+      "category": "crop",
+      "subcategory": "fruit",
+      "techTags": "",
+      "qualityScore": 79,
+      "multiSourceCount": 1,
+      "isFeatured": true,
+      "isHot": false,
+      "heatScore": 30.5,
+      "publishedAt": "2026-12-10T07:00:00.000Z"
+    },
+    {
+      "id": "cmxj4kk34002x3vmff8z1a9bd",
+      "titleEn": "LAMMA 2027 returns to NEC with 800+ exhibitors and a packed programme",
+      "titleZh": "LAMMA 2027重返伯明翰NEC，800余家展商与丰富议程",
+      "summaryZh": "LAMMA 2027将于1月20-21日在伯明翰NEC举办，汇聚800余家展商和超4.5万名观众，覆盖12个展馆。展品包括拖拉机、联合收割机及专业设备，约翰迪尔、麦赛福格森、JCB等品牌参展。展会将与CropTec和低碳农业展同期同地举办，设创新现场演示、商务服务导览、未来燃料中心及多个主题剧场，涵盖可再生能源、畜群健康、作物生产等议题。1月4日前可免费注册。",
+      "featuredReason": "该新闻为英国大型农机展会预告，信息以展商名单和议程框架为主，缺乏具体产品发布或技术细节，新颖性和行业深度有限；但对关注欧洲农机技术趋势和跨品类农业创新的读者具有跟踪价值，尤其同期举办的低碳农业和未来燃料板块值得后续关注。",
+      "url": "https://www.agriland.ie/farming-news/lamma-2027-returns-to-nec-with-800-exhibitors-and-a-packed-programme/",
+      "source": {
+        "name": "Agriland",
+        "nameZh": "爱尔兰农业新闻",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "agriland",
+      "species": "general",
+      "category": "aggtech",
+      "subcategory": "general",
+      "techTags": "",
+      "qualityScore": 60,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 10,
+      "publishedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "cmxj4j9fl00013vmfod2o77zu",
+      "titleEn": "Burro invests $30 million in manufacturing, commercial growth and autonomy",
+      "titleZh": "Burro获3000万美元C轮融资，加速制造、商业增长与自主技术",
+      "summaryZh": "美国机器人公司Burro完成3000万美元C轮融资，总融资额达6300万美元。资金将用于加速商业增长、扩大制造产能、训练Large Ground Model-140基础模型，并拓展欧洲等新区域。公司拥有800多台机器人在17个国家作业，累计超100万自主小时，主打多用途田间机器人，约40%客户一年内回本。",
+      "featuredReason": "该新闻涉及农业机器人企业的大额融资与商业化进展，对果蔬、苗圃等劳动密集型种植领域的自动化投资决策有参考价值；但材料为单一企业新闻稿式报道，缺乏第三方数据与失败案例，适合作为行业趋势跟踪而非立即行动依据。",
+      "url": "https://www.futurefarming.com/tech-in-focus/field-robots/burro-invests-30-million-in-manufacturing-commercial-growth-and-autonomy/",
+      "source": {
+        "name": "Future Farming",
+        "nameZh": "未来农业",
+        "tier": "T1",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "futurefarming",
+      "species": "horticulture",
+      "category": "crop",
+      "subcategory": "horticulture",
+      "techTags": "",
+      "qualityScore": 77.4,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 0,
+      "publishedAt": "2026-12-09T12:49:00.000Z"
+    },
     {
       "id": "cmxg1oqc90001k0mp8fy09k7c",
       "titleEn": "Flikweert targets smaller farms with affordable optical potato grader",
@@ -24,7 +174,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 70.2,
+      "heatScore": 0,
       "publishedAt": "2026-12-09T11:00:00.000Z"
     },
     {
@@ -48,8 +198,8 @@
       "qualityScore": 83.8,
       "multiSourceCount": 1,
       "isFeatured": true,
-      "isHot": true,
-      "heatScore": 78.5,
+      "isHot": false,
+      "heatScore": 0,
       "publishedAt": "2026-12-09T08:00:00.063Z"
     },
     {
@@ -74,7 +224,7 @@
       "multiSourceCount": 1,
       "isFeatured": true,
       "isHot": false,
-      "heatScore": 72.7,
+      "heatScore": 0,
       "publishedAt": "2026-12-09T08:00:00.000Z"
     },
     {
@@ -99,7 +249,7 @@
       "multiSourceCount": 1,
       "isFeatured": true,
       "isHot": false,
-      "heatScore": 75.6,
+      "heatScore": 0,
       "publishedAt": "2026-12-09T07:40:00.000Z"
     },
     {
@@ -124,7 +274,7 @@
       "multiSourceCount": 1,
       "isFeatured": true,
       "isHot": false,
-      "heatScore": 74.2,
+      "heatScore": 0,
       "publishedAt": "2026-12-09T07:00:00.000Z"
     },
     {
@@ -149,7 +299,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 68.1,
+      "heatScore": 0,
       "publishedAt": "2026-12-09T06:00:06.000Z"
     },
     {
@@ -174,8 +324,33 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 42.1,
+      "heatScore": 0,
       "publishedAt": "2026-12-09T06:00:00.000Z"
+    },
+    {
+      "id": "cmxj4j9lu00033vmf1b8zztes",
+      "titleEn": "Burro Raises $30 Million in New Funding to Expand Across Agriculture",
+      "titleZh": "Burro完成3000万美元C轮融资，加速农业自主机器人扩张",
+      "summaryZh": "温室与苗圃自动化公司Burro宣布完成3000万美元C轮融资，由Capri Ventures与Catalyst Investors共同领投，Capagro、Voyager Capital、AT&T Ventures等参投。资金将用于加速商业增长、扩大制造产能、训练其户外自主基础模型Large Ground Model-140，并拓展直销、国际经销商和集成商网络。公司累计融资达6300万美元，已在17个国家部署超800台自主机器人，累计自主作业超100万小时。",
+      "featuredReason": "该新闻涉及温室与苗圃自动化领域的实质性融资与商业化进展，800台机器人、17国部署和100万小时自主作业数据提供了可验证的落地证据，客户名单涵盖Driscoll's等头部企业，对设施园艺和特种作物从业者具有跟踪价值；但材料为单一企业通稿，缺乏第三方数据与财务细节，实践价值需结合后续部署效果观察。",
+      "url": "https://www.greenhousegrower.com/technology/burro-raises-30-million-in-new-funding-to-expand-across-agriculture/",
+      "source": {
+        "name": "Greenhouse Grower",
+        "nameZh": "温室种植者",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "greenhousegrower",
+      "species": "horticulture",
+      "category": "crop",
+      "subcategory": "horticulture",
+      "techTags": "",
+      "qualityScore": 77.4,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 0,
+      "publishedAt": "2026-12-09T00:00:00.000Z"
     },
     {
       "id": "cmxel6uzg001jt06mcoyuur0p",
@@ -199,8 +374,58 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 36.1,
+      "heatScore": 0,
       "publishedAt": "2026-12-08T08:00:00.000Z"
+    },
+    {
+      "id": "cmxj4j9lx00053vmffpaf9y0i",
+      "titleEn": "Grodan and Ridder Expand Collaboration with Root Zone Data Sharing",
+      "titleZh": "Grodan与Ridder深化合作，实现根区数据共享",
+      "summaryZh": "Grodan与Ridder宣布扩大合作，将Grodan GroSens套件的根区数据接入Ridder气候控制平台，使种植者能在同一环境中查看根区、气候与灌溉信息。该集成基于双方在岩棉栽培与温室自动化领域的专长，并已在Botany的节能番茄研究项目中通过API进行实践验证。",
+      "featuredReason": "该新闻涉及温室园艺中根区监测与气候控制系统的数据集成，对关注精准灌溉和温室自动化的种植者具有实际参考价值；但材料以企业合作公告为主，缺乏具体性能数据与成本信息，适合作为行业互联趋势的跟踪线索。",
+      "url": "https://www.greenhousegrower.com/management/grodan-and-ridder-expand-collaboration-with-root-zone-data-sharing/",
+      "source": {
+        "name": "Greenhouse Grower",
+        "nameZh": "温室种植者",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "greenhousegrower",
+      "species": "horticulture",
+      "category": "crop",
+      "subcategory": "horticulture",
+      "techTags": "",
+      "qualityScore": 71,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 0,
+      "publishedAt": "2026-12-08T00:00:00.000Z"
+    },
+    {
+      "id": "cmxj4j9m000073vmfx6qpq9fl",
+      "titleEn": "Where Botrytis and the Heating Bill Meet: Managing Night Climate in Floriculture",
+      "titleZh": "灰霉病与供暖账单的交汇点：花卉温室夜间气候管理",
+      "summaryZh": "花卉温室夜间高湿易导致灰霉病，而夜间供暖占全天能耗70%-80%。文章指出定时器控制加热-通风循环无法区分干冷与湿暖夜晚，建议以VPD（蒸汽压亏缺）和植物温度与露点差为触发指标，按气流、保温幕、加热通风的优先级响应，并列出传感器布置、设定值跨温度套用等常见错误。",
+      "featuredReason": "该文将灰霉病防控与夜间供暖成本统一到VPD和露点管理框架下，给出了可操作的设备响应顺序和常见错误清单，对温室花卉种植者具有直接实践价值；虽非突破性研究，但整合了多所推广机构的量化建议，适合作为夜间气候管理的跟踪参考。",
+      "url": "https://www.greenhousegrower.com/technology/where-botrytis-and-the-heating-bill-meet-managing-night-climate-in-floriculture/",
+      "source": {
+        "name": "Greenhouse Grower",
+        "nameZh": "温室种植者",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "greenhousegrower",
+      "species": "horticulture",
+      "category": "crop",
+      "subcategory": "horticulture",
+      "techTags": "",
+      "qualityScore": 85.4,
+      "multiSourceCount": 1,
+      "isFeatured": true,
+      "isHot": false,
+      "heatScore": 0,
+      "publishedAt": "2026-12-08T00:00:00.000Z"
     },
     {
       "id": "cmxel64ol000vt06mhi5wv1km",
@@ -1172,7 +1397,7 @@
       "techTags": "",
       "qualityScore": 77.4,
       "multiSourceCount": 1,
-      "isFeatured": true,
+      "isFeatured": false,
       "isHot": false,
       "heatScore": 0,
       "publishedAt": "2026-11-19T00:00:00.000Z"
@@ -6222,7 +6447,7 @@
       "techTags": "",
       "qualityScore": 77,
       "multiSourceCount": 1,
-      "isFeatured": false,
+      "isFeatured": true,
       "isHot": false,
       "heatScore": 0,
       "publishedAt": "2026-08-27T12:03:04.000Z"
@@ -11822,7 +12047,7 @@
       "techTags": "",
       "qualityScore": 76,
       "multiSourceCount": 1,
-      "isFeatured": true,
+      "isFeatured": false,
       "isHot": false,
       "heatScore": 0,
       "publishedAt": "2026-06-11T16:00:00.000Z"
@@ -12672,7 +12897,7 @@
       "techTags": "",
       "qualityScore": 82,
       "multiSourceCount": 1,
-      "isFeatured": false,
+      "isFeatured": true,
       "isHot": false,
       "heatScore": 0,
       "publishedAt": "2026-06-01T14:33:00.000Z"

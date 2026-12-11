@@ -1,5 +1,80 @@
 [
   {
+    "id": "cmxj4kkwj003h3vmf3v80ubt6",
+    "titleEn": "Organic Grower Summit highlights tech, economics and innovation",
+    "titleZh": "有机种植者峰会聚焦技术、经济与创新",
+    "summaryZh": "2026年12月2-3日，有机种植者峰会在加州蒙特雷举行，种植者、顾问和创新者齐聚一堂，探讨有机农业的经济、技术与创新。主旨演讲者Thaddeus Barsotti指出，消费者为有机产品多付约20%，但每英亩仅3000美元到达农场，而零售价值达14000美元，这一差距威胁有机农业生存。峰会展示了AI精准喷雾、激光除草、植物提取除草剂和生物肥料等技术，Vilicus Farms获年度种植者奖。",
+    "featuredReason": "该报道覆盖有机农业的经济结构性问题（溢价分配失衡）与多项田间新技术（AI喷雾、激光除草、生物除草剂/肥料），对关注农业科技与有机种植的读者具有跟踪价值；但材料以会议综述为主，部分技术细节和效果数据有限，适合作为行业趋势跟踪而非深度决策依据。",
+    "url": "https://www.farmprogress.com/organic-grower-summit/organic-grower-summit-highlights-tech-economics-and-innovation",
+    "source": {
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "farmprogress",
+    "species": "general",
+    "category": "aggtech",
+    "subcategory": "general",
+    "techTags": "",
+    "qualityScore": 75.4,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 64.4,
+    "publishedAt": "2026-12-11T08:00:00.000Z"
+  },
+  {
+    "id": "cmxj4jeco000h3vmfq2unefw6",
+    "titleEn": "Regulatory hurdles ‘the number one killer’ for Europe’s deeptech food and ag startups",
+    "titleZh": "监管壁垒成欧洲农业食品深科技初创企业头号杀手",
+    "summaryZh": "欧洲投资银行集团在AgFunder支持下发布报告，分析2016至2025年间逾7000笔投资交易，指出欧洲擅长发明农业食品深科技却在规模化阶段折戟：近三分之一顶尖初创企业迁往美国，主因是后期资本缺口与欧盟碎片化监管。深科技占欧洲农业食品科技融资比重从2021年38%升至2025年49%，但成长阶段融资较2021年峰值跌超80%，仅三成A轮企业能进入B轮。创始人称逐国审批规则是头号杀手，呼吁统一欧盟监管。",
+    "featuredReason": "该报道基于欧洲投资银行与AgFunder的联合报告，系统揭示欧洲农业食品深科技在资本与监管双重瓶颈下的规模化困境，涉及基因编辑、生物制品、机器人等跨品类议题，对理解全球农业科技投资流向与政策博弈具有参考价值；虽不直接针对养殖端，但监管碎片化与后期资本缺口的分析对农业食品科技创业者与投资者具普遍警示意义，值得持续跟踪欧盟基因编辑立法落地及资本回流情况。",
+    "url": "https://agfundernews.com/regulatory-hurdles-the-number-one-killer-for-europes-deeptech-food-and-ag-startups",
+    "source": {
+      "name": "AgFunderNews",
+      "nameZh": "农业科技投",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "agfundernews",
+    "species": "general",
+    "category": "aggtech",
+    "subcategory": "general",
+    "techTags": "",
+    "qualityScore": 77,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 44.3,
+    "publishedAt": "2026-12-10T17:29:50.000Z"
+  },
+  {
+    "id": "cmxj4kk34002x3vmff8z1a9bd",
+    "titleEn": "LAMMA 2027 returns to NEC with 800+ exhibitors and a packed programme",
+    "titleZh": "LAMMA 2027重返伯明翰NEC，800余家展商与丰富议程",
+    "summaryZh": "LAMMA 2027将于1月20-21日在伯明翰NEC举办，汇聚800余家展商和超4.5万名观众，覆盖12个展馆。展品包括拖拉机、联合收割机及专业设备，约翰迪尔、麦赛福格森、JCB等品牌参展。展会将与CropTec和低碳农业展同期同地举办，设创新现场演示、商务服务导览、未来燃料中心及多个主题剧场，涵盖可再生能源、畜群健康、作物生产等议题。1月4日前可免费注册。",
+    "featuredReason": "该新闻为英国大型农机展会预告，信息以展商名单和议程框架为主，缺乏具体产品发布或技术细节，新颖性和行业深度有限；但对关注欧洲农机技术趋势和跨品类农业创新的读者具有跟踪价值，尤其同期举办的低碳农业和未来燃料板块值得后续关注。",
+    "url": "https://www.agriland.ie/farming-news/lamma-2027-returns-to-nec-with-800-exhibitors-and-a-packed-programme/",
+    "source": {
+      "name": "Agriland",
+      "nameZh": "爱尔兰农业新闻",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "agriland",
+    "species": "general",
+    "category": "aggtech",
+    "subcategory": "general",
+    "techTags": "",
+    "qualityScore": 60,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 10,
+    "publishedAt": "2026-12-10T06:00:00.000Z"
+  },
+  {
     "id": "cmxel5pgy0001t06mkpyawuk4",
     "titleEn": "Europe wants its own agricultural AI – but who benefits from farmers’ data?",
     "titleZh": "欧洲欲建本土农业AI，但农民数据红利归谁？",
@@ -969,7 +1044,7 @@
     "techTags": "",
     "qualityScore": 77,
     "multiSourceCount": 1,
-    "isFeatured": false,
+    "isFeatured": true,
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-08-27T12:03:04.000Z"
@@ -2119,7 +2194,7 @@
     "techTags": "",
     "qualityScore": 76,
     "multiSourceCount": 1,
-    "isFeatured": true,
+    "isFeatured": false,
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-06-11T16:00:00.000Z"
