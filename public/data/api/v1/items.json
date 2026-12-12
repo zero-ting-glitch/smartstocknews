@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T15:19:17.601Z",
+  "generatedAt": "2026-12-12T14:54:33.589Z",
   "items": [
     {
       "id": "cmxj4kkwj003h3vmf3v80ubt6",
@@ -24,7 +24,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 64.4,
+      "heatScore": 29,
       "publishedAt": "2026-12-11T08:00:00.000Z"
     },
     {
@@ -49,7 +49,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": true,
-      "heatScore": 68,
+      "heatScore": 32.6,
       "publishedAt": "2026-12-11T06:00:00.075Z"
     },
     {
@@ -74,7 +74,7 @@
       "multiSourceCount": 1,
       "isFeatured": true,
       "isHot": false,
-      "heatScore": 44.3,
+      "heatScore": 8.9,
       "publishedAt": "2026-12-10T17:29:50.000Z"
     },
     {
@@ -99,7 +99,7 @@
       "multiSourceCount": 1,
       "isFeatured": true,
       "isHot": false,
-      "heatScore": 30.5,
+      "heatScore": 0,
       "publishedAt": "2026-12-10T07:00:00.000Z"
     },
     {
@@ -124,7 +124,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 10,
+      "heatScore": 0,
       "publishedAt": "2026-12-10T06:00:00.000Z"
     },
     {
