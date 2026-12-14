@@ -1,5 +1,30 @@
 [
   {
+    "id": "cmxncrai6000xhjpzjljlsh95",
+    "titleEn": "Poultry WorldPartnerRoss at 70: 7 things you might not know about modern poultry breedingDec 13",
+    "titleZh": "罗斯肉鸡育种70年：现代家禽育种的7个关键认知",
+    "summaryZh": "安伟捷罗斯肉鸡育种项目迎来70周年。文章回顾了自1956年苏格兰起步以来的平衡育种理念，介绍了骨骼强度、抗病力、饲料效率、胸肉产量等性状的协同选育，以及X光、超声、脉搏血氧仪、RFID、CT扫描和基因组分析等技术在育种中的应用，并展望计算机视觉与人工智能在行为观察和新性状测定中的潜力。",
+    "featuredReason": "该文系统梳理了肉鸡平衡育种70年的技术演进路径，涵盖从X光、超声到基因组分析和AI的育种工具链，对理解家禽遗传改良的长期逻辑具有参考价值；但内容以企业品牌叙事为主，缺乏具体数据与可操作细节，适合作为行业趋势跟踪材料。",
+    "url": "https://www.foodagribusiness.world/poultry/ross-at-70-7-things-you-might-not-know-about-modern-poultry-breeding",
+    "source": {
+      "name": "Poultry World",
+      "nameZh": "禽业世界",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "poultryworld",
+    "species": "poultry",
+    "category": "livestock",
+    "subcategory": "swine-poultry",
+    "techTags": "",
+    "qualityScore": 71,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 46.6,
+    "publishedAt": "2026-12-13T22:00:00.000Z"
+  },
+  {
     "id": "cmxj4jz5200273vmf9kfwmzw3",
     "titleEn": "Dec 11ArticlePig ProgressFarm Visit: More piglets and healthier sows in five-star farrowing houseBoth the sows and piglets enjoy excellent conditions in the farrowing house run by Mickaël and Yann Le Hellaye. Every conceivable luxury is provided, and for the piglets, the buffet is open around the clock.\n\nNewborn piglets need a little time to find their bearings on the Le Hellaye brothers’ farm. The free-farrowing pens measure 2.70 × 2.60 metres, providing more than 7 square metres of space. To guide the piglets in the right direction, the creep area is equipped with LED lighting and a red heat lamp. The red light is switched off when the piglets are 36 hours old. By then, they have learnt their way around.\n\nAs well as being spacious,...",
     "titleZh": "五星级产房：更多仔猪与更健康的母猪",
@@ -20,8 +45,8 @@
     "qualityScore": 82,
     "multiSourceCount": 1,
     "isFeatured": false,
-    "isHot": true,
-    "heatScore": 32.6,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-12-11T06:00:00.075Z"
   },
   {

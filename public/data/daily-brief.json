@@ -1,38 +1,38 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "items": [
     {
-      "id": "cmxj4jz5200273vmf9kfwmzw3",
-      "titleEn": "Dec 11ArticlePig ProgressFarm Visit: More piglets and healthier sows in five-star farrowing houseBoth the sows and piglets enjoy excellent conditions in the farrowing house run by Mickaël and Yann Le Hellaye. Every conceivable luxury is provided, and for the piglets, the buffet is open around the clock.\n\nNewborn piglets need a little time to find their bearings on the Le Hellaye brothers’ farm. The free-farrowing pens measure 2.70 × 2.60 metres, providing more than 7 square metres of space. To guide the piglets in the right direction, the creep area is equipped with LED lighting and a red heat lamp. The red light is switched off when the piglets are 36 hours old. By then, they have learnt their way around.\n\nAs well as being spacious,...",
-      "titleZh": "五星级产房：更多仔猪与更健康的母猪",
-      "summaryZh": "法国Le Hellaye兄弟农场新建自由分娩猪舍，每栏面积超7平方米，配备移动地板、沼气加热、自动液态饲喂和垫料降温系统。自2025年3月启用以来，每窝断奶仔猪增加1头，达到15.5头，压死仔猪从0.6头降至0.15头，母猪死亡率仅5%。",
-      "featuredReason": "该报道详细展示了欧洲自由分娩猪舍的工程配置与生产数据，对国内猪场改造产房、降低压死率有直接参考价值；但单场案例、成本较高，需结合本地条件评估。",
-      "url": "https://www.foodagribusiness.world/pigs/farm-visit-more-piglets-and-healthier-sows-in-five-star-farrowing-house",
+      "id": "cmxncqa110001hjpz6ix7s24b",
+      "titleEn": "New manufacturer aims for market leadership in laser weeders with Artlinum",
+      "titleZh": "荷兰OFB集团推出Artlinum激光除草机，目标欧洲市场领先",
+      "summaryZh": "荷兰家族企业OFB集团（旗下有Vlastuin和D-TEC品牌）正全自主研发Artlinum激光除草机。该机采用10个蓝光二极管激光模块，工作幅宽1.5至3米，激光束3.5毫米、瞄准精度1毫米，作业速度最高1.8公里/小时，日作业能力可达10公顷。公司已收集超2.85万张照片用于算法训练，可识别2毫米以上杂草。下季将由5家荷兰种植者进行预系列测试。",
+      "featuredReason": "该新闻涉及激光除草这一精准农业前沿技术，且OFB集团以成熟机械制造背景全自主研发激光模块与算法，具备一定产业颠覆潜力；但产品尚处预系列测试阶段，实际效果与商业化前景有待验证，适合持续跟踪。",
+      "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/new-manufacturer-aims-for-market-leadership-in-laser-weeders-with-artlinum/",
       "source": {
-        "name": "Pig Progress",
-        "nameZh": "猪业进展",
-        "tier": "T1.5",
+        "name": "Future Farming",
+        "nameZh": "未来农业",
+        "tier": "T1",
         "sourceType": "行业新闻站"
       },
-      "sourceId": "pigprogress",
-      "species": "pig",
-      "category": "livestock",
-      "subcategory": "swine-poultry",
+      "sourceId": "futurefarming",
+      "species": "field",
+      "category": "crop",
+      "subcategory": "field",
       "techTags": "",
-      "qualityScore": 82,
+      "qualityScore": 74.6,
       "multiSourceCount": 1,
       "isFeatured": false,
-      "isHot": true,
-      "heatScore": 32.6,
-      "publishedAt": "2026-12-11T06:00:00.075Z"
+      "isHot": false,
+      "heatScore": 72.6,
+      "publishedAt": "2026-12-14T12:56:00.000Z"
     },
     {
-      "id": "cmxj4kkwj003h3vmf3v80ubt6",
-      "titleEn": "Organic Grower Summit highlights tech, economics and innovation",
-      "titleZh": "有机种植者峰会聚焦技术、经济与创新",
-      "summaryZh": "2026年12月2-3日，有机种植者峰会在加州蒙特雷举行，种植者、顾问和创新者齐聚一堂，探讨有机农业的经济、技术与创新。主旨演讲者Thaddeus Barsotti指出，消费者为有机产品多付约20%，但每英亩仅3000美元到达农场，而零售价值达14000美元，这一差距威胁有机农业生存。峰会展示了AI精准喷雾、激光除草、植物提取除草剂和生物肥料等技术，Vilicus Farms获年度种植者奖。",
-      "featuredReason": "该报道覆盖有机农业的经济结构性问题（溢价分配失衡）与多项田间新技术（AI喷雾、激光除草、生物除草剂/肥料），对关注农业科技与有机种植的读者具有跟踪价值；但材料以会议综述为主，部分技术细节和效果数据有限，适合作为行业趋势跟踪而非深度决策依据。",
-      "url": "https://www.farmprogress.com/organic-grower-summit/organic-grower-summit-highlights-tech-economics-and-innovation",
+      "id": "cmxncrpxt001vhjpzefe2bl3y",
+      "titleEn": "Out of the lab and into farmers’ hands: NC State brings ag tech to the field",
+      "titleZh": "走出实验室，走进农户手中：北卡州立大学将农业科技推向田间",
+      "summaryZh": "北卡罗来纳州立大学通过Seed2Grow项目，帮助师生将农业科研成果转化为面向农户的初创企业。11月5日举办的展示与路演竞赛中，学生和研究人员展示了真菌作物工具、作物保护化学和田间机器人等创新，获奖者获得现金奖励以推进商业化。项目旨在让技术真正落地农场，解决农业生产中的实际问题。",
+      "featuredReason": "该报道展示了高校农业科技成果转化的具体机制和多个早期项目，对关注农业科技商业化、田间机器人、生物制剂和作物保护创新的读者具有跟踪价值；但项目多处于早期阶段，实际田间效果和商业可行性尚待验证，实践价值需持续观察。",
+      "url": "https://www.farmprogress.com/technology/out-of-the-lab-and-into-farmers-hands-nc-state-brings-ag-tech-to-the-field",
       "source": {
         "name": "Farm Progress",
         "nameZh": "农场进展",
@@ -44,12 +44,37 @@
       "category": "aggtech",
       "subcategory": "general",
       "techTags": "",
-      "qualityScore": 75.4,
+      "qualityScore": 73,
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 29,
-      "publishedAt": "2026-12-11T08:00:00.000Z"
+      "heatScore": 63.1,
+      "publishedAt": "2026-12-14T07:40:00.000Z"
+    },
+    {
+      "id": "cmxncqa170003hjpzdmt60eu0",
+      "titleEn": "Irrigation gets smarter – and increasingly autonomous",
+      "titleZh": "灌溉更智能，也更趋自主化",
+      "summaryZh": "文章指出灌溉正成为作物生产中更固定的一环，在干旱期和炎热夏季更频繁的背景下，种植者面临以更少的水和能源产出更多的压力。GPS控制的卷盘式喷灌机、变量灌溉和自主灌溉机器人等技术正使灌溉更精准、更省人工。但所给材料仅为导语和标题，缺少具体技术细节、数据与案例。",
+      "featuredReason": "该文主题契合智慧农业中精准灌溉与自主农机的发展趋势，对干旱频发背景下的节水节能有跟踪价值；但所给材料仅为标题与导语，缺乏具体技术参数、应用数据与案例，信息质量与实践价值有限，建议后续跟踪完整报道。",
+      "url": "https://www.futurefarming.com/crop-solutions/irigation/irrigation-gets-smarter-and-increasingly-autonomous/",
+      "source": {
+        "name": "Future Farming",
+        "nameZh": "未来农业",
+        "tier": "T1",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "futurefarming",
+      "species": "field",
+      "category": "crop",
+      "subcategory": "field",
+      "techTags": "",
+      "qualityScore": 58,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 45.6,
+      "publishedAt": "2026-12-14T06:00:00.000Z"
     }
   ]
 }

@@ -1,7 +1,132 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-12T14:54:33.589Z",
+  "generatedAt": "2026-12-14T14:17:12.791Z",
   "items": [
+    {
+      "id": "cmxncqa110001hjpz6ix7s24b",
+      "titleEn": "New manufacturer aims for market leadership in laser weeders with Artlinum",
+      "titleZh": "荷兰OFB集团推出Artlinum激光除草机，目标欧洲市场领先",
+      "summaryZh": "荷兰家族企业OFB集团（旗下有Vlastuin和D-TEC品牌）正全自主研发Artlinum激光除草机。该机采用10个蓝光二极管激光模块，工作幅宽1.5至3米，激光束3.5毫米、瞄准精度1毫米，作业速度最高1.8公里/小时，日作业能力可达10公顷。公司已收集超2.85万张照片用于算法训练，可识别2毫米以上杂草。下季将由5家荷兰种植者进行预系列测试。",
+      "featuredReason": "该新闻涉及激光除草这一精准农业前沿技术，且OFB集团以成熟机械制造背景全自主研发激光模块与算法，具备一定产业颠覆潜力；但产品尚处预系列测试阶段，实际效果与商业化前景有待验证，适合持续跟踪。",
+      "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/new-manufacturer-aims-for-market-leadership-in-laser-weeders-with-artlinum/",
+      "source": {
+        "name": "Future Farming",
+        "nameZh": "未来农业",
+        "tier": "T1",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "futurefarming",
+      "species": "field",
+      "category": "crop",
+      "subcategory": "field",
+      "techTags": "",
+      "qualityScore": 74.6,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 72.6,
+      "publishedAt": "2026-12-14T12:56:00.000Z"
+    },
+    {
+      "id": "cmxncrpxt001vhjpzefe2bl3y",
+      "titleEn": "Out of the lab and into farmers’ hands: NC State brings ag tech to the field",
+      "titleZh": "走出实验室，走进农户手中：北卡州立大学将农业科技推向田间",
+      "summaryZh": "北卡罗来纳州立大学通过Seed2Grow项目，帮助师生将农业科研成果转化为面向农户的初创企业。11月5日举办的展示与路演竞赛中，学生和研究人员展示了真菌作物工具、作物保护化学和田间机器人等创新，获奖者获得现金奖励以推进商业化。项目旨在让技术真正落地农场，解决农业生产中的实际问题。",
+      "featuredReason": "该报道展示了高校农业科技成果转化的具体机制和多个早期项目，对关注农业科技商业化、田间机器人、生物制剂和作物保护创新的读者具有跟踪价值；但项目多处于早期阶段，实际田间效果和商业可行性尚待验证，实践价值需持续观察。",
+      "url": "https://www.farmprogress.com/technology/out-of-the-lab-and-into-farmers-hands-nc-state-brings-ag-tech-to-the-field",
+      "source": {
+        "name": "Farm Progress",
+        "nameZh": "农场进展",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "farmprogress",
+      "species": "general",
+      "category": "aggtech",
+      "subcategory": "general",
+      "techTags": "",
+      "qualityScore": 73,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 63.1,
+      "publishedAt": "2026-12-14T07:40:00.000Z"
+    },
+    {
+      "id": "cmxncqa170003hjpzdmt60eu0",
+      "titleEn": "Irrigation gets smarter – and increasingly autonomous",
+      "titleZh": "灌溉更智能，也更趋自主化",
+      "summaryZh": "文章指出灌溉正成为作物生产中更固定的一环，在干旱期和炎热夏季更频繁的背景下，种植者面临以更少的水和能源产出更多的压力。GPS控制的卷盘式喷灌机、变量灌溉和自主灌溉机器人等技术正使灌溉更精准、更省人工。但所给材料仅为导语和标题，缺少具体技术细节、数据与案例。",
+      "featuredReason": "该文主题契合智慧农业中精准灌溉与自主农机的发展趋势，对干旱频发背景下的节水节能有跟踪价值；但所给材料仅为标题与导语，缺乏具体技术参数、应用数据与案例，信息质量与实践价值有限，建议后续跟踪完整报道。",
+      "url": "https://www.futurefarming.com/crop-solutions/irigation/irrigation-gets-smarter-and-increasingly-autonomous/",
+      "source": {
+        "name": "Future Farming",
+        "nameZh": "未来农业",
+        "tier": "T1",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "futurefarming",
+      "species": "field",
+      "category": "crop",
+      "subcategory": "field",
+      "techTags": "",
+      "qualityScore": 58,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 45.6,
+      "publishedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "cmxncrai6000xhjpzjljlsh95",
+      "titleEn": "Poultry WorldPartnerRoss at 70: 7 things you might not know about modern poultry breedingDec 13",
+      "titleZh": "罗斯肉鸡育种70年：现代家禽育种的7个关键认知",
+      "summaryZh": "安伟捷罗斯肉鸡育种项目迎来70周年。文章回顾了自1956年苏格兰起步以来的平衡育种理念，介绍了骨骼强度、抗病力、饲料效率、胸肉产量等性状的协同选育，以及X光、超声、脉搏血氧仪、RFID、CT扫描和基因组分析等技术在育种中的应用，并展望计算机视觉与人工智能在行为观察和新性状测定中的潜力。",
+      "featuredReason": "该文系统梳理了肉鸡平衡育种70年的技术演进路径，涵盖从X光、超声到基因组分析和AI的育种工具链，对理解家禽遗传改良的长期逻辑具有参考价值；但内容以企业品牌叙事为主，缺乏具体数据与可操作细节，适合作为行业趋势跟踪材料。",
+      "url": "https://www.foodagribusiness.world/poultry/ross-at-70-7-things-you-might-not-know-about-modern-poultry-breeding",
+      "source": {
+        "name": "Poultry World",
+        "nameZh": "禽业世界",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "poultryworld",
+      "species": "poultry",
+      "category": "livestock",
+      "subcategory": "swine-poultry",
+      "techTags": "",
+      "qualityScore": 71,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 46.6,
+      "publishedAt": "2026-12-13T22:00:00.000Z"
+    },
+    {
+      "id": "cmxncrpf8001rhjpzcddy3pj9",
+      "titleEn": "New AI tool can aid compliance to EU soil monitoring obligations",
+      "titleZh": "新AI工具可助力欧盟土壤监测合规",
+      "summaryZh": "欧盟资助的AI4SoilHealth项目在希腊发布一款AI驱动的土壤健康查看器，结合地球观测、土壤数据与人工智能，帮助成员国履行2025年12月生效的《土壤监测法》义务。项目在13国测试监测方法，并开放指标选择框架、协调监测方法和高分辨率土壤数据集。欧盟约60%–70%土壤被视为不健康，该工具旨在加速决策与行动。",
+      "featuredReason": "该新闻涉及欧盟土壤监测立法与AI农业监测工具的结合，属于智慧农业与政策合规交叉议题，对关注土壤健康数字化、欧盟农业环境监管及农业AI落地的读者具有跟踪价值；但材料未提供工具的具体性能、成本或农户端应用细节，实践价值有限，适合作为政策与技术趋势跟踪。",
+      "url": "https://www.agriland.ie/farming-news/new-ai-tool-can-aid-compliance-to-eu-soil-monitoring-obligations/",
+      "source": {
+        "name": "Agriland",
+        "nameZh": "爱尔兰农业新闻",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "agriland",
+      "species": "general",
+      "category": "aggtech",
+      "subcategory": "general",
+      "techTags": "",
+      "qualityScore": 73.4,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 4,
+      "publishedAt": "2026-12-12T16:00:00.000Z"
+    },
     {
       "id": "cmxj4kkwj003h3vmf3v80ubt6",
       "titleEn": "Organic Grower Summit highlights tech, economics and innovation",
@@ -24,7 +149,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 29,
+      "heatScore": 0,
       "publishedAt": "2026-12-11T08:00:00.000Z"
     },
     {
@@ -48,8 +173,8 @@
       "qualityScore": 82,
       "multiSourceCount": 1,
       "isFeatured": false,
-      "isHot": true,
-      "heatScore": 32.6,
+      "isHot": false,
+      "heatScore": 0,
       "publishedAt": "2026-12-11T06:00:00.075Z"
     },
     {
@@ -74,7 +199,7 @@
       "multiSourceCount": 1,
       "isFeatured": true,
       "isHot": false,
-      "heatScore": 8.9,
+      "heatScore": 0,
       "publishedAt": "2026-12-10T17:29:50.000Z"
     },
     {
@@ -3672,7 +3797,7 @@
       "techTags": "",
       "qualityScore": 77.4,
       "multiSourceCount": 1,
-      "isFeatured": false,
+      "isFeatured": true,
       "isHot": false,
       "heatScore": 0,
       "publishedAt": "2026-10-07T08:00:00.000Z"

@@ -3625,6 +3625,31 @@
     "publishedAt": "2026-09-19T09:00:00.000Z"
   },
   {
+    "id": "cmv4tzbie000buprojftp9zwx",
+    "titleEn": "Croptimal launches mounted selection robot for seed potato production",
+    "titleZh": "Croptimal推出悬挂式种薯分选机器人",
+    "summaryZh": "荷兰农机厂商Croptimal推出Croptiscan 3000悬挂式分选机器人，作为自走式机型的低成本替代方案，用于种薯病害检测。该机工作幅宽3米，作业速度约5公里/小时，每小时可处理1.5公顷，售价9.5万欧元，另需每年4000欧元服务与算法更新许可费。机器采用模块化设计，可标记感染Y病毒、卷叶病等的病株，供后续清除。",
+    "featuredReason": "该新闻展示了AI视觉检测技术在种薯病害早期识别中的商业化落地，其模块化、低成本的产品策略对智慧农业机器人推广具有参考价值，尤其适合关注农业自动化与精准植保的行业人士。",
+    "url": "https://www.futurefarming.com/tech-in-focus/field-robots/croptimal-launches-mounted-selection-robot-for-seed-potato-production/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 77.4,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-10-07T08:00:00.000Z"
+  },
+  {
     "id": "cmt6p7ko200jnbr17qtg5uovq",
     "titleEn": "EuroTier and EnergyDecentral return to Hanover in 2026",
     "titleZh": "EuroTier与EnergyDecentral 2026年重返汉诺威",
@@ -3746,7 +3771,7 @@
     "multiSourceCount": 1,
     "isFeatured": true,
     "isHot": false,
-    "heatScore": 8.9,
+    "heatScore": 0,
     "publishedAt": "2026-12-10T17:29:50.000Z"
   },
   {

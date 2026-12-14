@@ -1,5 +1,55 @@
 [
   {
+    "id": "cmxncqa110001hjpz6ix7s24b",
+    "titleEn": "New manufacturer aims for market leadership in laser weeders with Artlinum",
+    "titleZh": "荷兰OFB集团推出Artlinum激光除草机，目标欧洲市场领先",
+    "summaryZh": "荷兰家族企业OFB集团（旗下有Vlastuin和D-TEC品牌）正全自主研发Artlinum激光除草机。该机采用10个蓝光二极管激光模块，工作幅宽1.5至3米，激光束3.5毫米、瞄准精度1毫米，作业速度最高1.8公里/小时，日作业能力可达10公顷。公司已收集超2.85万张照片用于算法训练，可识别2毫米以上杂草。下季将由5家荷兰种植者进行预系列测试。",
+    "featuredReason": "该新闻涉及激光除草这一精准农业前沿技术，且OFB集团以成熟机械制造背景全自主研发激光模块与算法，具备一定产业颠覆潜力；但产品尚处预系列测试阶段，实际效果与商业化前景有待验证，适合持续跟踪。",
+    "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/new-manufacturer-aims-for-market-leadership-in-laser-weeders-with-artlinum/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 74.6,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 72.6,
+    "publishedAt": "2026-12-14T12:56:00.000Z"
+  },
+  {
+    "id": "cmxncqa170003hjpzdmt60eu0",
+    "titleEn": "Irrigation gets smarter – and increasingly autonomous",
+    "titleZh": "灌溉更智能，也更趋自主化",
+    "summaryZh": "文章指出灌溉正成为作物生产中更固定的一环，在干旱期和炎热夏季更频繁的背景下，种植者面临以更少的水和能源产出更多的压力。GPS控制的卷盘式喷灌机、变量灌溉和自主灌溉机器人等技术正使灌溉更精准、更省人工。但所给材料仅为导语和标题，缺少具体技术细节、数据与案例。",
+    "featuredReason": "该文主题契合智慧农业中精准灌溉与自主农机的发展趋势，对干旱频发背景下的节水节能有跟踪价值；但所给材料仅为标题与导语，缺乏具体技术参数、应用数据与案例，信息质量与实践价值有限，建议后续跟踪完整报道。",
+    "url": "https://www.futurefarming.com/crop-solutions/irigation/irrigation-gets-smarter-and-increasingly-autonomous/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 58,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 45.6,
+    "publishedAt": "2026-12-14T06:00:00.000Z"
+  },
+  {
     "id": "cmxg1oqc90001k0mp8fy09k7c",
     "titleEn": "Flikweert targets smaller farms with affordable optical potato grader",
     "titleZh": "Flikweert推出面向小农场的经济型光学马铃薯分选机",
@@ -1394,7 +1444,7 @@
     "techTags": "",
     "qualityScore": 77.4,
     "multiSourceCount": 1,
-    "isFeatured": false,
+    "isFeatured": true,
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-10-07T08:00:00.000Z"

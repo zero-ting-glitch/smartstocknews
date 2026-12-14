@@ -1,5 +1,55 @@
 [
   {
+    "id": "cmxncrpxt001vhjpzefe2bl3y",
+    "titleEn": "Out of the lab and into farmers’ hands: NC State brings ag tech to the field",
+    "titleZh": "走出实验室，走进农户手中：北卡州立大学将农业科技推向田间",
+    "summaryZh": "北卡罗来纳州立大学通过Seed2Grow项目，帮助师生将农业科研成果转化为面向农户的初创企业。11月5日举办的展示与路演竞赛中，学生和研究人员展示了真菌作物工具、作物保护化学和田间机器人等创新，获奖者获得现金奖励以推进商业化。项目旨在让技术真正落地农场，解决农业生产中的实际问题。",
+    "featuredReason": "该报道展示了高校农业科技成果转化的具体机制和多个早期项目，对关注农业科技商业化、田间机器人、生物制剂和作物保护创新的读者具有跟踪价值；但项目多处于早期阶段，实际田间效果和商业可行性尚待验证，实践价值需持续观察。",
+    "url": "https://www.farmprogress.com/technology/out-of-the-lab-and-into-farmers-hands-nc-state-brings-ag-tech-to-the-field",
+    "source": {
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "farmprogress",
+    "species": "general",
+    "category": "aggtech",
+    "subcategory": "general",
+    "techTags": "",
+    "qualityScore": 73,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 63.1,
+    "publishedAt": "2026-12-14T07:40:00.000Z"
+  },
+  {
+    "id": "cmxncrpf8001rhjpzcddy3pj9",
+    "titleEn": "New AI tool can aid compliance to EU soil monitoring obligations",
+    "titleZh": "新AI工具可助力欧盟土壤监测合规",
+    "summaryZh": "欧盟资助的AI4SoilHealth项目在希腊发布一款AI驱动的土壤健康查看器，结合地球观测、土壤数据与人工智能，帮助成员国履行2025年12月生效的《土壤监测法》义务。项目在13国测试监测方法，并开放指标选择框架、协调监测方法和高分辨率土壤数据集。欧盟约60%–70%土壤被视为不健康，该工具旨在加速决策与行动。",
+    "featuredReason": "该新闻涉及欧盟土壤监测立法与AI农业监测工具的结合，属于智慧农业与政策合规交叉议题，对关注土壤健康数字化、欧盟农业环境监管及农业AI落地的读者具有跟踪价值；但材料未提供工具的具体性能、成本或农户端应用细节，实践价值有限，适合作为政策与技术趋势跟踪。",
+    "url": "https://www.agriland.ie/farming-news/new-ai-tool-can-aid-compliance-to-eu-soil-monitoring-obligations/",
+    "source": {
+      "name": "Agriland",
+      "nameZh": "爱尔兰农业新闻",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "agriland",
+    "species": "general",
+    "category": "aggtech",
+    "subcategory": "general",
+    "techTags": "",
+    "qualityScore": 73.4,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 4,
+    "publishedAt": "2026-12-12T16:00:00.000Z"
+  },
+  {
     "id": "cmxj4kkwj003h3vmf3v80ubt6",
     "titleEn": "Organic Grower Summit highlights tech, economics and innovation",
     "titleZh": "有机种植者峰会聚焦技术、经济与创新",
@@ -21,7 +71,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 29,
+    "heatScore": 0,
     "publishedAt": "2026-12-11T08:00:00.000Z"
   },
   {
@@ -46,7 +96,7 @@
     "multiSourceCount": 1,
     "isFeatured": true,
     "isHot": false,
-    "heatScore": 8.9,
+    "heatScore": 0,
     "publishedAt": "2026-12-10T17:29:50.000Z"
   },
   {
