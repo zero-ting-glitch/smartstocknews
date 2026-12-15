@@ -1,38 +1,13 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "items": [
     {
-      "id": "cmxncqa110001hjpz6ix7s24b",
-      "titleEn": "New manufacturer aims for market leadership in laser weeders with Artlinum",
-      "titleZh": "荷兰OFB集团推出Artlinum激光除草机，目标欧洲市场领先",
-      "summaryZh": "荷兰家族企业OFB集团（旗下有Vlastuin和D-TEC品牌）正全自主研发Artlinum激光除草机。该机采用10个蓝光二极管激光模块，工作幅宽1.5至3米，激光束3.5毫米、瞄准精度1毫米，作业速度最高1.8公里/小时，日作业能力可达10公顷。公司已收集超2.85万张照片用于算法训练，可识别2毫米以上杂草。下季将由5家荷兰种植者进行预系列测试。",
-      "featuredReason": "该新闻涉及激光除草这一精准农业前沿技术，且OFB集团以成熟机械制造背景全自主研发激光模块与算法，具备一定产业颠覆潜力；但产品尚处预系列测试阶段，实际效果与商业化前景有待验证，适合持续跟踪。",
-      "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/new-manufacturer-aims-for-market-leadership-in-laser-weeders-with-artlinum/",
-      "source": {
-        "name": "Future Farming",
-        "nameZh": "未来农业",
-        "tier": "T1",
-        "sourceType": "行业新闻站"
-      },
-      "sourceId": "futurefarming",
-      "species": "field",
-      "category": "crop",
-      "subcategory": "field",
-      "techTags": "",
-      "qualityScore": 74.6,
-      "multiSourceCount": 1,
-      "isFeatured": false,
-      "isHot": false,
-      "heatScore": 72.6,
-      "publishedAt": "2026-12-14T12:56:00.000Z"
-    },
-    {
-      "id": "cmxncrpxt001vhjpzefe2bl3y",
-      "titleEn": "Out of the lab and into farmers’ hands: NC State brings ag tech to the field",
-      "titleZh": "走出实验室，走进农户手中：北卡州立大学将农业科技推向田间",
-      "summaryZh": "北卡罗来纳州立大学通过Seed2Grow项目，帮助师生将农业科研成果转化为面向农户的初创企业。11月5日举办的展示与路演竞赛中，学生和研究人员展示了真菌作物工具、作物保护化学和田间机器人等创新，获奖者获得现金奖励以推进商业化。项目旨在让技术真正落地农场，解决农业生产中的实际问题。",
-      "featuredReason": "该报道展示了高校农业科技成果转化的具体机制和多个早期项目，对关注农业科技商业化、田间机器人、生物制剂和作物保护创新的读者具有跟踪价值；但项目多处于早期阶段，实际田间效果和商业可行性尚待验证，实践价值需持续观察。",
-      "url": "https://www.farmprogress.com/technology/out-of-the-lab-and-into-farmers-hands-nc-state-brings-ag-tech-to-the-field",
+      "id": "cmxp3r5ku002h10hd4728zn07",
+      "titleEn": "Ag drone operator grows to 27,000 acres, then hits FAA wall",
+      "titleZh": "农用无人机运营商扩至2.7万英亩，却撞上FAA审批墙",
+      "summaryZh": "21岁的Nathaniel Denault两年内将无人机喷洒业务从6000英亩扩至2.7万英亩，但FAA空域授权和44807豁免续期严重拖延，导致他被迫放弃数千英亩订单，并借用他人豁免运营、承担额外成本。行业人士称FAA审批能力跟不上农用无人机运营商激增，部分运营商甚至绕过审批违规作业，面临高额罚款风险。",
+      "featuredReason": "该报道聚焦农用无人机喷洒这一快速增长的智慧农业细分领域，揭示了FAA审批瓶颈对运营商扩张、市场竞争力和合规性的实际影响，涉及空域授权、44807豁免、注册制度等具体监管问题，对关注农业无人机商业化落地的读者具有跟踪价值。材料中部分数据（如80%未完整注册）未经独立核实，FAA官方回应与运营商说法存在矛盾，适合持续跟进后续政策变化。",
+      "url": "https://www.farmprogress.com/technology/ag-drone-operator-grows-to-27-000-acres-then-hits-faa-wall",
       "source": {
         "name": "Farm Progress",
         "nameZh": "农场进展",
@@ -40,24 +15,49 @@
         "sourceType": "行业新闻站"
       },
       "sourceId": "farmprogress",
-      "species": "general",
-      "category": "aggtech",
-      "subcategory": "general",
+      "species": "field",
+      "category": "crop",
+      "subcategory": "field",
       "techTags": "",
-      "qualityScore": 73,
+      "qualityScore": 83,
+      "multiSourceCount": 1,
+      "isFeatured": true,
+      "isHot": true,
+      "heatScore": 65.5,
+      "publishedAt": "2026-12-15T08:00:00.000Z"
+    },
+    {
+      "id": "cmxp3r5kh002f10hdvx6f80t2",
+      "titleEn": "Farm Tech Ready: Helping farmers make smarter technology decisions",
+      "titleZh": "Farm Tech Ready：帮助奶农更明智地选择技术",
+      "summaryZh": "威斯康星大学麦迪逊分校推广部门开发了Farm Tech Ready移动应用，帮助奶农在投资新技术前系统评估财务准备、技术能力、劳动力准备和管理实践。应用通过引导式问答生成“准备度轮盘”，并链接相关推广资源，适用于奶农及顾问、贷款方等支持人员，旨在促进投资前的理性讨论与规划。",
+      "featuredReason": "该报道聚焦奶业技术投资前的准备度评估工具，切中当前牧场自动化投资热潮中的关键痛点——技术选择与运营准备不匹配。虽然内容以工具介绍为主、缺乏实证数据，但对奶农及技术服务人员具有实用参考价值，且评估框架可推广至其他农业技术，值得跟踪其后续应用效果。",
+      "url": "https://www.farmprogress.com/dairy-cattle/farm-tech-ready-helping-farmers-make-smarter-technology-decisions",
+      "source": {
+        "name": "Farm Progress",
+        "nameZh": "农场进展",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "farmprogress",
+      "species": "cattle",
+      "category": "livestock",
+      "subcategory": "cattle-sheep",
+      "techTags": "",
+      "qualityScore": 79.2,
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 63.1,
-      "publishedAt": "2026-12-14T07:40:00.000Z"
+      "heatScore": 61.7,
+      "publishedAt": "2026-12-15T08:00:00.000Z"
     },
     {
-      "id": "cmxncqa170003hjpzdmt60eu0",
-      "titleEn": "Irrigation gets smarter – and increasingly autonomous",
-      "titleZh": "灌溉更智能，也更趋自主化",
-      "summaryZh": "文章指出灌溉正成为作物生产中更固定的一环，在干旱期和炎热夏季更频繁的背景下，种植者面临以更少的水和能源产出更多的压力。GPS控制的卷盘式喷灌机、变量灌溉和自主灌溉机器人等技术正使灌溉更精准、更省人工。但所给材料仅为导语和标题，缺少具体技术细节、数据与案例。",
-      "featuredReason": "该文主题契合智慧农业中精准灌溉与自主农机的发展趋势，对干旱频发背景下的节水节能有跟踪价值；但所给材料仅为标题与导语，缺乏具体技术参数、应用数据与案例，信息质量与实践价值有限，建议后续跟踪完整报道。",
-      "url": "https://www.futurefarming.com/crop-solutions/irigation/irrigation-gets-smarter-and-increasingly-autonomous/",
+      "id": "cmxp3ppha000310hdfdek7ivd",
+      "titleEn": "Mounted smart weeder producer? Come forward!",
+      "titleZh": "Future Farming征集拖拉机悬挂式AI智能除草机厂商",
+      "summaryZh": "Future Farming正在编制全球商用拖拉机悬挂式AI智能除草机目录与采购指南，涵盖机械锄草、激光除草、定点喷药和电击除草等技术，要求设备由AI识别并选择单株杂草且2027年已在全球商用。编辑部正联系约30家厂商，并邀请相关企业于12月21日前提交产品与联系方式，免费收录以拓展欧美及澳洲客户、进口商和经销商渠道。",
+      "featuredReason": "该材料本质上是行业媒体征集厂商信息的公告，而非技术或市场新闻，信息量有限、新颖性较低；但其反映了AI智能除草机（机械、激光、定点喷药、电击）正从概念走向商业化目录化，可作为跟踪大田精准除草技术商业化进展和厂商格局的线索，对关注欧洲及美洲市场的读者有一定参考价值。",
+      "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/mounted-smart-weeder-producer-come-forward/",
       "source": {
         "name": "Future Farming",
         "nameZh": "未来农业",
@@ -69,12 +69,12 @@
       "category": "crop",
       "subcategory": "field",
       "techTags": "",
-      "qualityScore": 58,
+      "qualityScore": 64,
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 45.6,
-      "publishedAt": "2026-12-14T06:00:00.000Z"
+      "heatScore": 45.9,
+      "publishedAt": "2026-12-15T07:38:00.000Z"
     }
   ]
 }

@@ -1175,6 +1175,31 @@
     "publishedAt": "2026-12-08T00:00:00.000Z"
   },
   {
+    "id": "cmxp3pxc8000910hd06yfppbd",
+    "titleEn": "智慧农业，从展台走向田野",
+    "titleZh": "智慧农业，从展台走向田野",
+    "summaryZh": "报道以第二十三届中国国际农产品交易会杭州展区为切口，展示激光除草机器狗、智能采摘机器人、种子激光微切仪、种植柜、扦插机及数智渔业工厂等装备，并介绍杭州“一个高地、五大业态”都市农业路线图。全国农业生产信息化率已超30%，智慧农业正从展台走向田野。",
+    "featuredReason": "稿件覆盖除草、采摘、育种、植物工厂、扦插、水产投饵等多场景，并给出识别准确率、损伤率、饵料利用率等量化指标，兼具技术展示与区域路线图信息，适合作为智慧农业跨品类应用进展的跟踪样本；但多为展会演示，田间规模化效果与成本收益仍需后续验证。",
+    "url": "https://www.agri.cn/xxh/zhny/202611/t20261124_8885931.htm",
+    "source": {
+      "name": "中国农业农村信息网-智慧农业",
+      "nameZh": "中国农业农村信息网",
+      "tier": "T1",
+      "sourceType": "政府/协会/政策公告"
+    },
+    "sourceId": "agrinet",
+    "species": "general",
+    "category": "aggtech",
+    "subcategory": "general",
+    "techTags": "",
+    "qualityScore": 85,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": ""
+  },
+  {
     "id": "cmrve753j00bvu8ig9356sdq0",
     "titleEn": "Tropical greenhouse strategies improve consistency under Thailand's challenging climate",
     "titleZh": "热带温室策略助力泰国恶劣气候下番茄生产稳定性提升",
@@ -1898,6 +1923,56 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-12-01T13:45:18.322Z"
+  },
+  {
+    "id": "cmxp3r5ku002h10hd4728zn07",
+    "titleEn": "Ag drone operator grows to 27,000 acres, then hits FAA wall",
+    "titleZh": "农用无人机运营商扩至2.7万英亩，却撞上FAA审批墙",
+    "summaryZh": "21岁的Nathaniel Denault两年内将无人机喷洒业务从6000英亩扩至2.7万英亩，但FAA空域授权和44807豁免续期严重拖延，导致他被迫放弃数千英亩订单，并借用他人豁免运营、承担额外成本。行业人士称FAA审批能力跟不上农用无人机运营商激增，部分运营商甚至绕过审批违规作业，面临高额罚款风险。",
+    "featuredReason": "该报道聚焦农用无人机喷洒这一快速增长的智慧农业细分领域，揭示了FAA审批瓶颈对运营商扩张、市场竞争力和合规性的实际影响，涉及空域授权、44807豁免、注册制度等具体监管问题，对关注农业无人机商业化落地的读者具有跟踪价值。材料中部分数据（如80%未完整注册）未经独立核实，FAA官方回应与运营商说法存在矛盾，适合持续跟进后续政策变化。",
+    "url": "https://www.farmprogress.com/technology/ag-drone-operator-grows-to-27-000-acres-then-hits-faa-wall",
+    "source": {
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "farmprogress",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 83,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "heatScore": 65.5,
+    "publishedAt": "2026-12-15T08:00:00.000Z"
+  },
+  {
+    "id": "cmxp3pxch000b10hd16wsm6dr",
+    "titleEn": "生菜种20天就能端上桌？在农博会看“AI种地”新生活",
+    "titleZh": "生菜种20天就能端上桌？在农博会看“AI种地”新生活",
+    "summaryZh": "2026湖北农业博览会集中展示激光除草、林果采摘、大田表型检测等智慧农机，以及AI调控的立体植物工厂。植物工厂通过恒温恒湿与水肥光气动态调节，使生菜20多天即可采收、全程不用农药，已在湖北、新疆、内蒙古、浙江等地应用；展会同期举办“AI+农业”供需对接，推动技术落地。",
+    "featuredReason": "报道以农博会为窗口，呈现AI与设施种植、智能农机融合的落地进展，植物工厂缩短生菜周期并已多地应用，具备跟踪价值；但材料以展会展示为主，缺少成本、产量与推广数据，实践参考需后续验证。",
+    "url": "https://www.agri.cn/xxh/zhny/202611/t20261124_8885893.htm",
+    "source": {
+      "name": "中国农业农村信息网-智慧农业",
+      "nameZh": "中国农业农村信息网",
+      "tier": "T1",
+      "sourceType": "政府/协会/政策公告"
+    },
+    "sourceId": "agrinet",
+    "species": "horticulture",
+    "category": "crop",
+    "subcategory": "horticulture",
+    "techTags": "",
+    "qualityScore": 82.6,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": ""
   },
   {
     "id": "cmtqqpdel0003eil7gof6t0c4",
@@ -3600,56 +3675,6 @@
     "publishedAt": "2025-12-17T00:00:00.000Z"
   },
   {
-    "id": "cmuarmxy001kr10k072gdr9i4",
-    "titleEn": "Autonomous tractors: Which brands are pushing the boundaries?",
-    "titleZh": "自动驾驶拖拉机：哪些品牌正在突破边界？",
-    "summaryZh": "本文梳理了芬特、约翰迪尔和久保田在自动驾驶拖拉机领域的最新进展。芬特通过PTx OutRun改装套件在900 Vario和1000 Vario系列上实现Level 4自动驾驶，支持无人谷物运输和土壤耕作；约翰迪尔结合StarFire定位、运营中心和AI摄像头推进Level 4级自主作业；久保田计划2027年4月在日本推出Agri Robo Tractor MR系列无人驾驶拖拉机，支持远程监控。文章还介绍了SAE自动驾驶分级标准在农业机械上的应用，指出Level 5尚未有任何企业实现。",
-    "featuredReason": "本文系统梳理了全球主要农机品牌在自动驾驶拖拉机领域的最新进展和SAE分级标准，对于智慧畜牧从业者了解农业自动化技术前沿、评估牧场机械化升级方向具有重要参考价值，尤其是芬特Level 4改装套件和久保田无人拖拉机的商业化时间表值得关注。",
-    "url": "https://www.agriland.ie/farming-news/autonomous-tractors-which-brands-are-pushing-the-boundaries/",
-    "source": {
-      "name": "Agriland",
-      "nameZh": "爱尔兰农业新闻",
-      "tier": "T1.5",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "agriland",
-    "species": "field",
-    "category": "crop",
-    "subcategory": "field",
-    "techTags": "",
-    "qualityScore": 77.4,
-    "multiSourceCount": 1,
-    "isFeatured": true,
-    "isHot": false,
-    "heatScore": 0,
-    "publishedAt": "2026-09-19T09:00:00.000Z"
-  },
-  {
-    "id": "cmv4tzbie000buprojftp9zwx",
-    "titleEn": "Croptimal launches mounted selection robot for seed potato production",
-    "titleZh": "Croptimal推出悬挂式种薯分选机器人",
-    "summaryZh": "荷兰农机厂商Croptimal推出Croptiscan 3000悬挂式分选机器人，作为自走式机型的低成本替代方案，用于种薯病害检测。该机工作幅宽3米，作业速度约5公里/小时，每小时可处理1.5公顷，售价9.5万欧元，另需每年4000欧元服务与算法更新许可费。机器采用模块化设计，可标记感染Y病毒、卷叶病等的病株，供后续清除。",
-    "featuredReason": "该新闻展示了AI视觉检测技术在种薯病害早期识别中的商业化落地，其模块化、低成本的产品策略对智慧农业机器人推广具有参考价值，尤其适合关注农业自动化与精准植保的行业人士。",
-    "url": "https://www.futurefarming.com/tech-in-focus/field-robots/croptimal-launches-mounted-selection-robot-for-seed-potato-production/",
-    "source": {
-      "name": "Future Farming",
-      "nameZh": "未来农业",
-      "tier": "T1",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "futurefarming",
-    "species": "field",
-    "category": "crop",
-    "subcategory": "field",
-    "techTags": "",
-    "qualityScore": 77.4,
-    "multiSourceCount": 1,
-    "isFeatured": true,
-    "isHot": false,
-    "heatScore": 0,
-    "publishedAt": "2026-10-07T08:00:00.000Z"
-  },
-  {
     "id": "cmt6p7ko200jnbr17qtg5uovq",
     "titleEn": "EuroTier and EnergyDecentral return to Hanover in 2026",
     "titleZh": "EuroTier与EnergyDecentral 2026年重返汉诺威",
@@ -3773,30 +3798,5 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-12-10T17:29:50.000Z"
-  },
-  {
-    "id": "cmqt2nv8x000b12t0e4eboxoi",
-    "titleEn": "Inside India’s Agricultural Labor Gap: How AgTech Is Digitizing the Farm Workforce",
-    "titleZh": "印度农业劳动力缺口：AgTech如何数字化农场劳动力",
-    "summaryZh": "本文通过专访Bharat Intelligence CEO Azhaan Merchant，深入分析了印度农业劳动力市场的碎片化与非正式化问题。核心观点是：劳动力本身并非低效根源，缺乏对劳动力技能、可用性、迁移模式等数据的可见性才是关键。文章探讨了通过数据、AI和劳动力智能平台来重塑农业劳动力组织、部署和价值评估的路径，并对比了现有非正式“穆卡丹”模式的局限性。对智慧畜牧行业而言，其劳动力数字化管理思路具有跨领域参考价值。",
-    "featuredReason": "本文揭示了农业劳动力数字化管理的核心痛点与解决方案，其“数据可见性优先”的思路对智慧畜牧行业优化牧场人员调度、技能匹配与效率提升具有重要借鉴意义。",
-    "url": "https://www.globalagtechinitiative.com/digital-farming/inside-indias-agricultural-labor-gap-how-agtech-is-digitizing-the-farm-workforce/",
-    "source": {
-      "name": "PrecisionAg",
-      "nameZh": "精准农业",
-      "tier": "T1",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "precisionag",
-    "species": "general",
-    "category": "aggtech",
-    "subcategory": "general",
-    "techTags": "",
-    "qualityScore": 76,
-    "multiSourceCount": 1,
-    "isFeatured": true,
-    "isHot": false,
-    "heatScore": 0,
-    "publishedAt": "2026-06-11T16:00:00.000Z"
   }
 ]

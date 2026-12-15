@@ -1,7 +1,82 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T14:17:12.791Z",
+  "generatedAt": "2026-12-15T19:41:02.825Z",
   "items": [
+    {
+      "id": "cmxp3r5kh002f10hdvx6f80t2",
+      "titleEn": "Farm Tech Ready: Helping farmers make smarter technology decisions",
+      "titleZh": "Farm Tech Ready：帮助奶农更明智地选择技术",
+      "summaryZh": "威斯康星大学麦迪逊分校推广部门开发了Farm Tech Ready移动应用，帮助奶农在投资新技术前系统评估财务准备、技术能力、劳动力准备和管理实践。应用通过引导式问答生成“准备度轮盘”，并链接相关推广资源，适用于奶农及顾问、贷款方等支持人员，旨在促进投资前的理性讨论与规划。",
+      "featuredReason": "该报道聚焦奶业技术投资前的准备度评估工具，切中当前牧场自动化投资热潮中的关键痛点——技术选择与运营准备不匹配。虽然内容以工具介绍为主、缺乏实证数据，但对奶农及技术服务人员具有实用参考价值，且评估框架可推广至其他农业技术，值得跟踪其后续应用效果。",
+      "url": "https://www.farmprogress.com/dairy-cattle/farm-tech-ready-helping-farmers-make-smarter-technology-decisions",
+      "source": {
+        "name": "Farm Progress",
+        "nameZh": "农场进展",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "farmprogress",
+      "species": "cattle",
+      "category": "livestock",
+      "subcategory": "cattle-sheep",
+      "techTags": "",
+      "qualityScore": 79.2,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 61.7,
+      "publishedAt": "2026-12-15T08:00:00.000Z"
+    },
+    {
+      "id": "cmxp3r5ku002h10hd4728zn07",
+      "titleEn": "Ag drone operator grows to 27,000 acres, then hits FAA wall",
+      "titleZh": "农用无人机运营商扩至2.7万英亩，却撞上FAA审批墙",
+      "summaryZh": "21岁的Nathaniel Denault两年内将无人机喷洒业务从6000英亩扩至2.7万英亩，但FAA空域授权和44807豁免续期严重拖延，导致他被迫放弃数千英亩订单，并借用他人豁免运营、承担额外成本。行业人士称FAA审批能力跟不上农用无人机运营商激增，部分运营商甚至绕过审批违规作业，面临高额罚款风险。",
+      "featuredReason": "该报道聚焦农用无人机喷洒这一快速增长的智慧农业细分领域，揭示了FAA审批瓶颈对运营商扩张、市场竞争力和合规性的实际影响，涉及空域授权、44807豁免、注册制度等具体监管问题，对关注农业无人机商业化落地的读者具有跟踪价值。材料中部分数据（如80%未完整注册）未经独立核实，FAA官方回应与运营商说法存在矛盾，适合持续跟进后续政策变化。",
+      "url": "https://www.farmprogress.com/technology/ag-drone-operator-grows-to-27-000-acres-then-hits-faa-wall",
+      "source": {
+        "name": "Farm Progress",
+        "nameZh": "农场进展",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "farmprogress",
+      "species": "field",
+      "category": "crop",
+      "subcategory": "field",
+      "techTags": "",
+      "qualityScore": 83,
+      "multiSourceCount": 1,
+      "isFeatured": true,
+      "isHot": true,
+      "heatScore": 65.5,
+      "publishedAt": "2026-12-15T08:00:00.000Z"
+    },
+    {
+      "id": "cmxp3ppha000310hdfdek7ivd",
+      "titleEn": "Mounted smart weeder producer? Come forward!",
+      "titleZh": "Future Farming征集拖拉机悬挂式AI智能除草机厂商",
+      "summaryZh": "Future Farming正在编制全球商用拖拉机悬挂式AI智能除草机目录与采购指南，涵盖机械锄草、激光除草、定点喷药和电击除草等技术，要求设备由AI识别并选择单株杂草且2027年已在全球商用。编辑部正联系约30家厂商，并邀请相关企业于12月21日前提交产品与联系方式，免费收录以拓展欧美及澳洲客户、进口商和经销商渠道。",
+      "featuredReason": "该材料本质上是行业媒体征集厂商信息的公告，而非技术或市场新闻，信息量有限、新颖性较低；但其反映了AI智能除草机（机械、激光、定点喷药、电击）正从概念走向商业化目录化，可作为跟踪大田精准除草技术商业化进展和厂商格局的线索，对关注欧洲及美洲市场的读者有一定参考价值。",
+      "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/mounted-smart-weeder-producer-come-forward/",
+      "source": {
+        "name": "Future Farming",
+        "nameZh": "未来农业",
+        "tier": "T1",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "futurefarming",
+      "species": "field",
+      "category": "crop",
+      "subcategory": "field",
+      "techTags": "",
+      "qualityScore": 64,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 45.9,
+      "publishedAt": "2026-12-15T07:38:00.000Z"
+    },
     {
       "id": "cmxncqa110001hjpz6ix7s24b",
       "titleEn": "New manufacturer aims for market leadership in laser weeders with Artlinum",
@@ -24,7 +99,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 72.6,
+      "heatScore": 28.5,
       "publishedAt": "2026-12-14T12:56:00.000Z"
     },
     {
@@ -49,7 +124,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 63.1,
+      "heatScore": 19,
       "publishedAt": "2026-12-14T07:40:00.000Z"
     },
     {
@@ -74,7 +149,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 45.6,
+      "heatScore": 1.5,
       "publishedAt": "2026-12-14T06:00:00.000Z"
     },
     {
@@ -99,7 +174,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 46.6,
+      "heatScore": 2.5,
       "publishedAt": "2026-12-13T22:00:00.000Z"
     },
     {
@@ -124,7 +199,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 4,
+      "heatScore": 0,
       "publishedAt": "2026-12-12T16:00:00.000Z"
     },
     {
@@ -3797,7 +3872,7 @@
       "techTags": "",
       "qualityScore": 77.4,
       "multiSourceCount": 1,
-      "isFeatured": true,
+      "isFeatured": false,
       "isHot": false,
       "heatScore": 0,
       "publishedAt": "2026-10-07T08:00:00.000Z"
@@ -4922,7 +4997,7 @@
       "techTags": "",
       "qualityScore": 77.4,
       "multiSourceCount": 1,
-      "isFeatured": true,
+      "isFeatured": false,
       "isHot": false,
       "heatScore": 0,
       "publishedAt": "2026-09-19T09:00:00.000Z"
@@ -12122,7 +12197,7 @@
       "techTags": "",
       "qualityScore": 76,
       "multiSourceCount": 1,
-      "isFeatured": true,
+      "isFeatured": false,
       "isHot": false,
       "heatScore": 0,
       "publishedAt": "2026-06-11T16:00:00.000Z"
@@ -16346,6 +16421,56 @@
       "subcategory": "field",
       "techTags": "",
       "qualityScore": 83.4,
+      "multiSourceCount": 1,
+      "isFeatured": true,
+      "isHot": false,
+      "heatScore": 0,
+      "publishedAt": ""
+    },
+    {
+      "id": "cmxp3pxc8000910hd06yfppbd",
+      "titleEn": "智慧农业，从展台走向田野",
+      "titleZh": "智慧农业，从展台走向田野",
+      "summaryZh": "报道以第二十三届中国国际农产品交易会杭州展区为切口，展示激光除草机器狗、智能采摘机器人、种子激光微切仪、种植柜、扦插机及数智渔业工厂等装备，并介绍杭州“一个高地、五大业态”都市农业路线图。全国农业生产信息化率已超30%，智慧农业正从展台走向田野。",
+      "featuredReason": "稿件覆盖除草、采摘、育种、植物工厂、扦插、水产投饵等多场景，并给出识别准确率、损伤率、饵料利用率等量化指标，兼具技术展示与区域路线图信息，适合作为智慧农业跨品类应用进展的跟踪样本；但多为展会演示，田间规模化效果与成本收益仍需后续验证。",
+      "url": "https://www.agri.cn/xxh/zhny/202611/t20261124_8885931.htm",
+      "source": {
+        "name": "中国农业农村信息网-智慧农业",
+        "nameZh": "中国农业农村信息网",
+        "tier": "T1",
+        "sourceType": "政府/协会/政策公告"
+      },
+      "sourceId": "agrinet",
+      "species": "general",
+      "category": "aggtech",
+      "subcategory": "general",
+      "techTags": "",
+      "qualityScore": 85,
+      "multiSourceCount": 1,
+      "isFeatured": true,
+      "isHot": false,
+      "heatScore": 0,
+      "publishedAt": ""
+    },
+    {
+      "id": "cmxp3pxch000b10hd16wsm6dr",
+      "titleEn": "生菜种20天就能端上桌？在农博会看“AI种地”新生活",
+      "titleZh": "生菜种20天就能端上桌？在农博会看“AI种地”新生活",
+      "summaryZh": "2026湖北农业博览会集中展示激光除草、林果采摘、大田表型检测等智慧农机，以及AI调控的立体植物工厂。植物工厂通过恒温恒湿与水肥光气动态调节，使生菜20多天即可采收、全程不用农药，已在湖北、新疆、内蒙古、浙江等地应用；展会同期举办“AI+农业”供需对接，推动技术落地。",
+      "featuredReason": "报道以农博会为窗口，呈现AI与设施种植、智能农机融合的落地进展，植物工厂缩短生菜周期并已多地应用，具备跟踪价值；但材料以展会展示为主，缺少成本、产量与推广数据，实践参考需后续验证。",
+      "url": "https://www.agri.cn/xxh/zhny/202611/t20261124_8885893.htm",
+      "source": {
+        "name": "中国农业农村信息网-智慧农业",
+        "nameZh": "中国农业农村信息网",
+        "tier": "T1",
+        "sourceType": "政府/协会/政策公告"
+      },
+      "sourceId": "agrinet",
+      "species": "horticulture",
+      "category": "crop",
+      "subcategory": "horticulture",
+      "techTags": "",
+      "qualityScore": 82.6,
       "multiSourceCount": 1,
       "isFeatured": true,
       "isHot": false,

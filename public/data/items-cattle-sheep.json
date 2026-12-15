@@ -1,5 +1,30 @@
 [
   {
+    "id": "cmxp3r5kh002f10hdvx6f80t2",
+    "titleEn": "Farm Tech Ready: Helping farmers make smarter technology decisions",
+    "titleZh": "Farm Tech Ready：帮助奶农更明智地选择技术",
+    "summaryZh": "威斯康星大学麦迪逊分校推广部门开发了Farm Tech Ready移动应用，帮助奶农在投资新技术前系统评估财务准备、技术能力、劳动力准备和管理实践。应用通过引导式问答生成“准备度轮盘”，并链接相关推广资源，适用于奶农及顾问、贷款方等支持人员，旨在促进投资前的理性讨论与规划。",
+    "featuredReason": "该报道聚焦奶业技术投资前的准备度评估工具，切中当前牧场自动化投资热潮中的关键痛点——技术选择与运营准备不匹配。虽然内容以工具介绍为主、缺乏实证数据，但对奶农及技术服务人员具有实用参考价值，且评估框架可推广至其他农业技术，值得跟踪其后续应用效果。",
+    "url": "https://www.farmprogress.com/dairy-cattle/farm-tech-ready-helping-farmers-make-smarter-technology-decisions",
+    "source": {
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "farmprogress",
+    "species": "cattle",
+    "category": "livestock",
+    "subcategory": "cattle-sheep",
+    "techTags": "",
+    "qualityScore": 79.2,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 61.7,
+    "publishedAt": "2026-12-15T08:00:00.000Z"
+  },
+  {
     "id": "cmxel6uzg001jt06mcoyuur0p",
     "titleEn": "Tech company makes tracking milk simple",
     "titleZh": "科技公司让牛奶追踪变得简单",

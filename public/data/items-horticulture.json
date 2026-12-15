@@ -648,5 +648,30 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2025-04-11T11:56:07.000Z"
+  },
+  {
+    "id": "cmxp3pxch000b10hd16wsm6dr",
+    "titleEn": "生菜种20天就能端上桌？在农博会看“AI种地”新生活",
+    "titleZh": "生菜种20天就能端上桌？在农博会看“AI种地”新生活",
+    "summaryZh": "2026湖北农业博览会集中展示激光除草、林果采摘、大田表型检测等智慧农机，以及AI调控的立体植物工厂。植物工厂通过恒温恒湿与水肥光气动态调节，使生菜20多天即可采收、全程不用农药，已在湖北、新疆、内蒙古、浙江等地应用；展会同期举办“AI+农业”供需对接，推动技术落地。",
+    "featuredReason": "报道以农博会为窗口，呈现AI与设施种植、智能农机融合的落地进展，植物工厂缩短生菜周期并已多地应用，具备跟踪价值；但材料以展会展示为主，缺少成本、产量与推广数据，实践参考需后续验证。",
+    "url": "https://www.agri.cn/xxh/zhny/202611/t20261124_8885893.htm",
+    "source": {
+      "name": "中国农业农村信息网-智慧农业",
+      "nameZh": "中国农业农村信息网",
+      "tier": "T1",
+      "sourceType": "政府/协会/政策公告"
+    },
+    "sourceId": "agrinet",
+    "species": "horticulture",
+    "category": "crop",
+    "subcategory": "horticulture",
+    "techTags": "",
+    "qualityScore": 82.6,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": ""
   }
 ]

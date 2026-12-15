@@ -1,5 +1,55 @@
 [
   {
+    "id": "cmxp3r5ku002h10hd4728zn07",
+    "titleEn": "Ag drone operator grows to 27,000 acres, then hits FAA wall",
+    "titleZh": "农用无人机运营商扩至2.7万英亩，却撞上FAA审批墙",
+    "summaryZh": "21岁的Nathaniel Denault两年内将无人机喷洒业务从6000英亩扩至2.7万英亩，但FAA空域授权和44807豁免续期严重拖延，导致他被迫放弃数千英亩订单，并借用他人豁免运营、承担额外成本。行业人士称FAA审批能力跟不上农用无人机运营商激增，部分运营商甚至绕过审批违规作业，面临高额罚款风险。",
+    "featuredReason": "该报道聚焦农用无人机喷洒这一快速增长的智慧农业细分领域，揭示了FAA审批瓶颈对运营商扩张、市场竞争力和合规性的实际影响，涉及空域授权、44807豁免、注册制度等具体监管问题，对关注农业无人机商业化落地的读者具有跟踪价值。材料中部分数据（如80%未完整注册）未经独立核实，FAA官方回应与运营商说法存在矛盾，适合持续跟进后续政策变化。",
+    "url": "https://www.farmprogress.com/technology/ag-drone-operator-grows-to-27-000-acres-then-hits-faa-wall",
+    "source": {
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "farmprogress",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 83,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "heatScore": 65.5,
+    "publishedAt": "2026-12-15T08:00:00.000Z"
+  },
+  {
+    "id": "cmxp3ppha000310hdfdek7ivd",
+    "titleEn": "Mounted smart weeder producer? Come forward!",
+    "titleZh": "Future Farming征集拖拉机悬挂式AI智能除草机厂商",
+    "summaryZh": "Future Farming正在编制全球商用拖拉机悬挂式AI智能除草机目录与采购指南，涵盖机械锄草、激光除草、定点喷药和电击除草等技术，要求设备由AI识别并选择单株杂草且2027年已在全球商用。编辑部正联系约30家厂商，并邀请相关企业于12月21日前提交产品与联系方式，免费收录以拓展欧美及澳洲客户、进口商和经销商渠道。",
+    "featuredReason": "该材料本质上是行业媒体征集厂商信息的公告，而非技术或市场新闻，信息量有限、新颖性较低；但其反映了AI智能除草机（机械、激光、定点喷药、电击）正从概念走向商业化目录化，可作为跟踪大田精准除草技术商业化进展和厂商格局的线索，对关注欧洲及美洲市场的读者有一定参考价值。",
+    "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/mounted-smart-weeder-producer-come-forward/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 64,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 45.9,
+    "publishedAt": "2026-12-15T07:38:00.000Z"
+  },
+  {
     "id": "cmxncqa110001hjpz6ix7s24b",
     "titleEn": "New manufacturer aims for market leadership in laser weeders with Artlinum",
     "titleZh": "荷兰OFB集团推出Artlinum激光除草机，目标欧洲市场领先",
@@ -21,7 +71,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 72.6,
+    "heatScore": 28.5,
     "publishedAt": "2026-12-14T12:56:00.000Z"
   },
   {
@@ -46,7 +96,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 45.6,
+    "heatScore": 1.5,
     "publishedAt": "2026-12-14T06:00:00.000Z"
   },
   {
@@ -1444,7 +1494,7 @@
     "techTags": "",
     "qualityScore": 77.4,
     "multiSourceCount": 1,
-    "isFeatured": true,
+    "isFeatured": false,
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-10-07T08:00:00.000Z"
@@ -1994,7 +2044,7 @@
     "techTags": "",
     "qualityScore": 77.4,
     "multiSourceCount": 1,
-    "isFeatured": true,
+    "isFeatured": false,
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-09-19T09:00:00.000Z"
