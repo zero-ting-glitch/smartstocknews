@@ -1,0 +1,35 @@
+{
+  "id": "cmxq2efij0001y3eeflisa5hh",
+  "titleEn": "FarmDroid bets on bigger robot despite mounting financial losses",
+  "titleZh": "FarmDroid押注更大机型，亏损压力下寻求增长",
+  "summaryZh": "丹麦公司FarmDroid在Agromek 2026上发布更大的FD60播种除草机器人，首批交付预计在2027年第一季度。该公司自2018年成立以来已在全球部署超过550台自主播种除草机器人，但财务亏损持续扩大。报道提出疑问：新机型能否带来公司所期待的增长。所给材料正文不完整，缺少具体财务数据和FD60技术参数。",
+  "featuredReason": "该新闻涉及大田作物自主播种与除草机器人，属于智慧农业装备的重要细分方向，且提供了厂商规模、新品发布和交付时间等可跟踪信息。但所给材料正文明显不完整，缺少FD60的技术参数、价格、财务亏损的具体数字以及市场反馈，因此信息质量和实践价值评分偏保守。建议持续跟踪其2027年交付进展、亏损原因和大型农场客户采用情况。",
+  "url": "https://www.futurefarming.com/tech-in-focus/field-robots/farmdroid-bets-on-bigger-robot-despite-mounting-financial-losses/",
+  "source": {
+    "name": "Future Farming",
+    "nameZh": "未来农业",
+    "tier": "T1",
+    "sourceType": "行业新闻站"
+  },
+  "sourceId": "futurefarming",
+  "species": "field",
+  "category": "crop",
+  "subcategory": "field",
+  "techTags": "",
+  "qualityScore": 58,
+  "multiSourceCount": 1,
+  "isFeatured": false,
+  "isHot": false,
+  "heatScore": 49.3,
+  "publishedAt": "2026-12-16T06:00:00.000Z",
+  "contentFull": "FarmDroid bets on bigger robot despite mounting financial losses\n\n 07:00 | Field robots | News\n\nLinkedInFacebookXWhatsAppPrint\n\nDanish company FarmDroid presented its new, larger FD60 seeding and weeding robot at Agromek 2026. First deliveries are expected in Q1 2027. Photo: Chris McCullough.\n\n With more than 550 autonomous seeding and weeding robots working in fields worldwide, Danish manufacturer FarmDroid has built a substantial business since its formation in 2018. Now the company is investing heavily in its new FD60, a larger robot aimed at bigger arable farms. But with financial losses mounting, can the new machine deliver the growth FarmDroid is counting on? Born out of a desire to fully automate the laborious processes of seeding and weeding crops, FarmDroid is the creation\n\nLinkedInFacebookXWhatsAppPrint\n\n \n\n Chris Mccullough Freelance multi-media journalist\n\nad\n\nLEARN MORE\n\n \n\n Buyers guides & Catalogues\n\n \n\n Subscribe to our YouTube channel",
+  "translationZh": "丹麦公司FarmDroid在Agromek 2026上展示了其新款、更大的FD60播种和除草机器人。首批交付预计在2027年第一季度。\n\n凭借全球超过550台自主播种和除草机器人正在田间作业，丹麦制造商FarmDroid自2018年成立以来已建立起可观的业务。如今，该公司正大举投资其新款FD60——一款面向更大规模大田农场的更大机器人。但随着财务亏损不断累积，这台新机器能否带来FarmDroid所期待的增长？\n\nFarmDroid源于将播种和除草作物这一繁重流程完全自动化的愿望，它是\n\nLinkedInFacebookXWhatsAppPrint\n\n丹麦公司FarmDroid在Agromek 2026展会上展示了其新款更大的FD60播种和除草机器人。首批交付预计在2027年第一季度。图片：Chris McCullough。\n\n凭借全球范围内超过550台自主播种和除草机器人在田间作业，丹麦制造商FarmDroid自2018年成立以来已建立了可观的业务。如今，该公司正大力投资其新款FD60——一款面向更大规模耕地的更大机器人。但随着财务亏损不断增加，这台新机器能否实现FarmDroid所期望的增长？出于对播种和除草等繁重工序实现全面自动化的愿望，FarmDroid应运而生\n\nLinkedInFacebookXWhatsAppPrint\n\nChris Mccullough 自由多媒体记者\n\n买家指南与目录\n\n订阅我们的YouTube频道",
+  "images": [
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_848,h_565/https://www.futurefarming.com/app/uploads/2026/12/FarmDroid_2-resize-2000-848x565.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_272,h_272/https://www.futurefarming.com/app/uploads/2021/02/CHRIS-McCullough-new.jpg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_818,h_619/https://www.futurefarming.com/app/uploads/2025/02/DG-Do-you-want-to-know-whats-happening-2.png"
+  ],
+  "author": "Chris McCullough",
+  "contentHtml": "Danish manufacturer FarmDroid is investing heavily in its new FD60, a larger seeding and weeding robot aimed at bigger arable farms. But with financial losses mounting, can the new machine deliver the growth the company is counting on?",
+  "scrapeMethod": "web_scrape"
+}

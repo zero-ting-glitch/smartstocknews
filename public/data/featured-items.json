@@ -1946,8 +1946,33 @@
     "multiSourceCount": 1,
     "isFeatured": true,
     "isHot": true,
-    "heatScore": 65.5,
+    "heatScore": 41.3,
     "publishedAt": "2026-12-15T08:00:00.000Z"
+  },
+  {
+    "id": "cmxq2ge070011y3eewa97sbf5",
+    "titleEn": "Organic rice study aims to boost profitability, resolve challenges",
+    "titleZh": "有机水稻研究旨在提升盈利能力并解决生产难题",
+    "summaryZh": "美国德克萨斯农工大学牵头开展多州合作项目，获美国农业部约198万美元资助，旨在培育适应有机生产体系的茉莉香米、巴斯马蒂香米和高直链淀粉水稻品种。项目整合育种、基因组学、无人机表型成像、人工智能、农艺学、经济学和生产者推广，重点解决有机稻田杂草竞争、病虫害抗性、养分利用效率、籽粒品质和产量稳定性等挑战，并通过田间日、示范试验和决策支持工具将成果传递给种植者。",
+    "featuredReason": "该新闻涉及有机特色水稻育种与智慧农业技术（无人机表型、AI决策支持）的融合，获美国农业部近200万美元资助，对有机水稻生产体系具有潜在重要影响。项目尚处研究阶段，实践价值需跟踪后续成果，但主题新颖且与智慧农业编辑方向高度契合，适合持续关注。",
+    "url": "https://www.farmprogress.com/rice/organic-rice-study-aims-to-boost-profitability-resolve-challenges",
+    "source": {
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "farmprogress",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 83,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "heatScore": 77.3,
+    "publishedAt": "2026-12-16T08:00:00.000Z"
   },
   {
     "id": "cmxp3pxch000b10hd16wsm6dr",
@@ -3673,6 +3698,31 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2025-12-17T00:00:00.000Z"
+  },
+  {
+    "id": "cmv4tzbie000buprojftp9zwx",
+    "titleEn": "Croptimal launches mounted selection robot for seed potato production",
+    "titleZh": "Croptimal推出悬挂式种薯分选机器人",
+    "summaryZh": "荷兰农机厂商Croptimal推出Croptiscan 3000悬挂式分选机器人，作为自走式机型的低成本替代方案，用于种薯病害检测。该机工作幅宽3米，作业速度约5公里/小时，每小时可处理1.5公顷，售价9.5万欧元，另需每年4000欧元服务与算法更新许可费。机器采用模块化设计，可标记感染Y病毒、卷叶病等的病株，供后续清除。",
+    "featuredReason": "该新闻展示了AI视觉检测技术在种薯病害早期识别中的商业化落地，其模块化、低成本的产品策略对智慧农业机器人推广具有参考价值，尤其适合关注农业自动化与精准植保的行业人士。",
+    "url": "https://www.futurefarming.com/tech-in-focus/field-robots/croptimal-launches-mounted-selection-robot-for-seed-potato-production/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 77.4,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-10-07T08:00:00.000Z"
   },
   {
     "id": "cmt6p7ko200jnbr17qtg5uovq",

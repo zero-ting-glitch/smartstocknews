@@ -1,7 +1,107 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T19:41:02.825Z",
+  "generatedAt": "2026-12-16T11:49:40.802Z",
   "items": [
+    {
+      "id": "cmxq2ge03000zy3ee1x87j7fh",
+      "titleEn": "Time shows ag industry is always evolving",
+      "titleZh": "时间证明农业行业始终在演进",
+      "summaryZh": "本文是一篇评论文章，作者以汽车取代马车的历史类比，讨论农业技术（如自动转向、无人机、人工智能、机器人）的采用速度。核心观点是：技术创新从出现到广泛采用需要时间，但一旦经济效益和实用性成立，进步型农户会迅速采纳；变化的速度正在加快，但未来仍不确定。文章未提供具体数据或操作建议，属于行业趋势观察。",
+      "featuredReason": "文章为行业评论，缺乏具体数据、案例或可操作建议，新颖性和实践价值有限；但作为跨品类农业技术采用节奏的宏观观察，适合作为趋势跟踪的参考素材，尤其对关注自动转向、AI和农业机器人落地节奏的读者有一定启发。",
+      "url": "https://www.farmprogress.com/technology/time-shows-ag-industry-is-always-evolving",
+      "source": {
+        "name": "Farm Progress",
+        "nameZh": "农场进展",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "farmprogress",
+      "species": "general",
+      "category": "aggtech",
+      "subcategory": "general",
+      "techTags": "",
+      "qualityScore": 56,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 50.3,
+      "publishedAt": "2026-12-16T08:00:00.000Z"
+    },
+    {
+      "id": "cmxq2ge070011y3eewa97sbf5",
+      "titleEn": "Organic rice study aims to boost profitability, resolve challenges",
+      "titleZh": "有机水稻研究旨在提升盈利能力并解决生产难题",
+      "summaryZh": "美国德克萨斯农工大学牵头开展多州合作项目，获美国农业部约198万美元资助，旨在培育适应有机生产体系的茉莉香米、巴斯马蒂香米和高直链淀粉水稻品种。项目整合育种、基因组学、无人机表型成像、人工智能、农艺学、经济学和生产者推广，重点解决有机稻田杂草竞争、病虫害抗性、养分利用效率、籽粒品质和产量稳定性等挑战，并通过田间日、示范试验和决策支持工具将成果传递给种植者。",
+      "featuredReason": "该新闻涉及有机特色水稻育种与智慧农业技术（无人机表型、AI决策支持）的融合，获美国农业部近200万美元资助，对有机水稻生产体系具有潜在重要影响。项目尚处研究阶段，实践价值需跟踪后续成果，但主题新颖且与智慧农业编辑方向高度契合，适合持续关注。",
+      "url": "https://www.farmprogress.com/rice/organic-rice-study-aims-to-boost-profitability-resolve-challenges",
+      "source": {
+        "name": "Farm Progress",
+        "nameZh": "农场进展",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "farmprogress",
+      "species": "field",
+      "category": "crop",
+      "subcategory": "field",
+      "techTags": "",
+      "qualityScore": 83,
+      "multiSourceCount": 1,
+      "isFeatured": true,
+      "isHot": true,
+      "heatScore": 77.3,
+      "publishedAt": "2026-12-16T08:00:00.000Z"
+    },
+    {
+      "id": "cmxq2fbdg000ty3ee1bhqo2yo",
+      "titleEn": "Dec 16Poultry WorldPartnerSmell and taste in poultry: anything new to talk about?Lucta explores how taste and smell influence poultry feeding behaviour and the potential of sensory additives to improve feed intake.",
+      "titleZh": "禽类嗅觉与味觉：感官添加剂能否改善采食行为？",
+      "summaryZh": "Lucta产品经理撰文指出，禽类味觉与嗅觉能力长期被低估。文章梳理了禽类味蕾数量与分布、甜味/苦味/氨基酸味觉的分子机制，以及肠道味觉受体的作用，并讨论了感官添加剂在肉鸡和蛋鸡生产中的潜在应用价值，呼吁行业重新审视禽类对饲料的感官感知。",
+      "featuredReason": "该文系统梳理了禽类味觉与嗅觉的解剖与分子机制，并联系肉鸡生长均匀性和非笼养蛋鸡采食管理等生产痛点，对饲料配方与感官添加剂开发具有参考价值。但材料为行业观点性文章，缺乏具体试验数据与量化效果，实践转化仍需更多验证，适合作为跟踪禽类感官营养研究方向的线索。",
+      "url": "https://www.foodagribusiness.world/poultry/smell-and-taste-in-poultry-anything-new-to-talk-about",
+      "source": {
+        "name": "Poultry World",
+        "nameZh": "禽业世界",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "poultryworld",
+      "species": "poultry",
+      "category": "livestock",
+      "subcategory": "swine-poultry",
+      "techTags": "",
+      "qualityScore": 75.6,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 68.4,
+      "publishedAt": "2026-12-16T07:00:00.000Z"
+    },
+    {
+      "id": "cmxq2efij0001y3eeflisa5hh",
+      "titleEn": "FarmDroid bets on bigger robot despite mounting financial losses",
+      "titleZh": "FarmDroid押注更大机型，亏损压力下寻求增长",
+      "summaryZh": "丹麦公司FarmDroid在Agromek 2026上发布更大的FD60播种除草机器人，首批交付预计在2027年第一季度。该公司自2018年成立以来已在全球部署超过550台自主播种除草机器人，但财务亏损持续扩大。报道提出疑问：新机型能否带来公司所期待的增长。所给材料正文不完整，缺少具体财务数据和FD60技术参数。",
+      "featuredReason": "该新闻涉及大田作物自主播种与除草机器人，属于智慧农业装备的重要细分方向，且提供了厂商规模、新品发布和交付时间等可跟踪信息。但所给材料正文明显不完整，缺少FD60的技术参数、价格、财务亏损的具体数字以及市场反馈，因此信息质量和实践价值评分偏保守。建议持续跟踪其2027年交付进展、亏损原因和大型农场客户采用情况。",
+      "url": "https://www.futurefarming.com/tech-in-focus/field-robots/farmdroid-bets-on-bigger-robot-despite-mounting-financial-losses/",
+      "source": {
+        "name": "Future Farming",
+        "nameZh": "未来农业",
+        "tier": "T1",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "futurefarming",
+      "species": "field",
+      "category": "crop",
+      "subcategory": "field",
+      "techTags": "",
+      "qualityScore": 58,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 49.3,
+      "publishedAt": "2026-12-16T06:00:00.000Z"
+    },
     {
       "id": "cmxp3r5kh002f10hdvx6f80t2",
       "titleEn": "Farm Tech Ready: Helping farmers make smarter technology decisions",
@@ -24,7 +124,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 61.7,
+      "heatScore": 37.5,
       "publishedAt": "2026-12-15T08:00:00.000Z"
     },
     {
@@ -49,7 +149,7 @@
       "multiSourceCount": 1,
       "isFeatured": true,
       "isHot": true,
-      "heatScore": 65.5,
+      "heatScore": 41.3,
       "publishedAt": "2026-12-15T08:00:00.000Z"
     },
     {
@@ -74,7 +174,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 45.9,
+      "heatScore": 21.7,
       "publishedAt": "2026-12-15T07:38:00.000Z"
     },
     {
@@ -99,7 +199,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 28.5,
+      "heatScore": 4.3,
       "publishedAt": "2026-12-14T12:56:00.000Z"
     },
     {
@@ -124,7 +224,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 19,
+      "heatScore": 0,
       "publishedAt": "2026-12-14T07:40:00.000Z"
     },
     {
@@ -149,7 +249,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 1.5,
+      "heatScore": 0,
       "publishedAt": "2026-12-14T06:00:00.000Z"
     },
     {
@@ -174,7 +274,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 2.5,
+      "heatScore": 0,
       "publishedAt": "2026-12-13T22:00:00.000Z"
     },
     {
@@ -3872,7 +3972,7 @@
       "techTags": "",
       "qualityScore": 77.4,
       "multiSourceCount": 1,
-      "isFeatured": false,
+      "isFeatured": true,
       "isHot": false,
       "heatScore": 0,
       "publishedAt": "2026-10-07T08:00:00.000Z"

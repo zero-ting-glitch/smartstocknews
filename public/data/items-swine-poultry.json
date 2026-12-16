@@ -1,5 +1,30 @@
 [
   {
+    "id": "cmxq2fbdg000ty3ee1bhqo2yo",
+    "titleEn": "Dec 16Poultry WorldPartnerSmell and taste in poultry: anything new to talk about?Lucta explores how taste and smell influence poultry feeding behaviour and the potential of sensory additives to improve feed intake.",
+    "titleZh": "禽类嗅觉与味觉：感官添加剂能否改善采食行为？",
+    "summaryZh": "Lucta产品经理撰文指出，禽类味觉与嗅觉能力长期被低估。文章梳理了禽类味蕾数量与分布、甜味/苦味/氨基酸味觉的分子机制，以及肠道味觉受体的作用，并讨论了感官添加剂在肉鸡和蛋鸡生产中的潜在应用价值，呼吁行业重新审视禽类对饲料的感官感知。",
+    "featuredReason": "该文系统梳理了禽类味觉与嗅觉的解剖与分子机制，并联系肉鸡生长均匀性和非笼养蛋鸡采食管理等生产痛点，对饲料配方与感官添加剂开发具有参考价值。但材料为行业观点性文章，缺乏具体试验数据与量化效果，实践转化仍需更多验证，适合作为跟踪禽类感官营养研究方向的线索。",
+    "url": "https://www.foodagribusiness.world/poultry/smell-and-taste-in-poultry-anything-new-to-talk-about",
+    "source": {
+      "name": "Poultry World",
+      "nameZh": "禽业世界",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "poultryworld",
+    "species": "poultry",
+    "category": "livestock",
+    "subcategory": "swine-poultry",
+    "techTags": "",
+    "qualityScore": 75.6,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 68.4,
+    "publishedAt": "2026-12-16T07:00:00.000Z"
+  },
+  {
     "id": "cmxncrai6000xhjpzjljlsh95",
     "titleEn": "Poultry WorldPartnerRoss at 70: 7 things you might not know about modern poultry breedingDec 13",
     "titleZh": "罗斯肉鸡育种70年：现代家禽育种的7个关键认知",
@@ -21,7 +46,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 2.5,
+    "heatScore": 0,
     "publishedAt": "2026-12-13T22:00:00.000Z"
   },
   {

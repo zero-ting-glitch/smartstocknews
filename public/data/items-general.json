@@ -1,5 +1,30 @@
 [
   {
+    "id": "cmxq2ge03000zy3ee1x87j7fh",
+    "titleEn": "Time shows ag industry is always evolving",
+    "titleZh": "时间证明农业行业始终在演进",
+    "summaryZh": "本文是一篇评论文章，作者以汽车取代马车的历史类比，讨论农业技术（如自动转向、无人机、人工智能、机器人）的采用速度。核心观点是：技术创新从出现到广泛采用需要时间，但一旦经济效益和实用性成立，进步型农户会迅速采纳；变化的速度正在加快，但未来仍不确定。文章未提供具体数据或操作建议，属于行业趋势观察。",
+    "featuredReason": "文章为行业评论，缺乏具体数据、案例或可操作建议，新颖性和实践价值有限；但作为跨品类农业技术采用节奏的宏观观察，适合作为趋势跟踪的参考素材，尤其对关注自动转向、AI和农业机器人落地节奏的读者有一定启发。",
+    "url": "https://www.farmprogress.com/technology/time-shows-ag-industry-is-always-evolving",
+    "source": {
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "farmprogress",
+    "species": "general",
+    "category": "aggtech",
+    "subcategory": "general",
+    "techTags": "",
+    "qualityScore": 56,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 50.3,
+    "publishedAt": "2026-12-16T08:00:00.000Z"
+  },
+  {
     "id": "cmxncrpxt001vhjpzefe2bl3y",
     "titleEn": "Out of the lab and into farmers’ hands: NC State brings ag tech to the field",
     "titleZh": "走出实验室，走进农户手中：北卡州立大学将农业科技推向田间",
@@ -21,7 +46,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 19,
+    "heatScore": 0,
     "publishedAt": "2026-12-14T07:40:00.000Z"
   },
   {
