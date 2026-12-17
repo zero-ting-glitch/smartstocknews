@@ -21,7 +21,7 @@
     "multiSourceCount": 1,
     "isFeatured": true,
     "isHot": true,
-    "heatScore": 77.3,
+    "heatScore": 50,
     "publishedAt": "2026-12-16T08:00:00.000Z"
   },
   {
@@ -46,7 +46,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 49.3,
+    "heatScore": 22,
     "publishedAt": "2026-12-16T06:00:00.000Z"
   },
   {
@@ -71,7 +71,7 @@
     "multiSourceCount": 1,
     "isFeatured": true,
     "isHot": true,
-    "heatScore": 41.3,
+    "heatScore": 14,
     "publishedAt": "2026-12-15T08:00:00.000Z"
   },
   {
@@ -96,7 +96,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 21.7,
+    "heatScore": -5.5,
     "publishedAt": "2026-12-15T07:38:00.000Z"
   },
   {
@@ -121,7 +121,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 4.3,
+    "heatScore": 0,
     "publishedAt": "2026-12-14T12:56:00.000Z"
   },
   {
