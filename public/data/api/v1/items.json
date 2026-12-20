@@ -1,7 +1,132 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T05:59:03.729Z",
+  "generatedAt": "2026-12-20T05:13:11.182Z",
   "items": [
+    {
+      "id": "cmxvdvp1x002bvxeuryibxm7p",
+      "titleEn": "More than 1.1m cows milk recorded in 2026",
+      "titleZh": "2026年爱尔兰超110万头奶牛完成产奶记录",
+      "summaryZh": "爱尔兰牛育种联合会数据显示，2026年截至12月18日共有1,141,297头奶牛完成产奶记录，同比下降0.9%；参与记录的牛群8,973个，下降2%。其中4,253个牛群使用电子DIY设备，覆盖今年全部记录奶牛的50%。近10天记录的奶牛平均日产奶18.37公斤，乳脂率4.63%、乳蛋白率3.77%，乳固体1.51公斤/天，体细胞数均值22万/毫升，偏高提示环境性细菌问题。文章建议未记录牛群在2027年投资该工具，用于选择性干奶、淘汰决策和日粮调整。",
+      "featuredReason": "该报道提供了爱尔兰奶牛产奶记录覆盖率、电子记录设备渗透率及近期牛群生产与体细胞数表现的具体数据，对奶牛养殖数字化和牛群健康管理具有参考价值；但材料为单一数据快照，缺乏趋势分析和跨区域比较，适合作为行业跟踪素材而非深度分析。",
+      "url": "https://www.agriland.ie/farming-news/more-than-1-1m-cows-milk-recorded-in-2026/",
+      "source": {
+        "name": "Agriland",
+        "nameZh": "爱尔兰农业新闻",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "agriland",
+      "species": "cattle",
+      "category": "livestock",
+      "subcategory": "cattle-sheep",
+      "techTags": "",
+      "qualityScore": 75,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 56.7,
+      "publishedAt": "2026-12-19T17:00:00.000Z"
+    },
+    {
+      "id": "cmxvdvp2d002jvxeu57j2tnun",
+      "titleEn": "Can livestock be trained to follow drones to feed?",
+      "titleZh": "牲畜能被训练跟随无人机去进食吗？",
+      "summaryZh": "斯旺西大学与班戈大学的研究人员对20只羊进行实验，先训练它们将小型无人机与食物关联，再测试其能否跟随无人机选择正确的饲喂点。结果显示，羊群能可靠地跟随无人机到达正确食槽，但当任务变复杂时，表现有所下降，耗时约翻倍。研究者认为，这是无人机可作为正向线索引导群居动物移动的首个证据，未来或为农民和自然保护者提供非侵入式的动物引导方式，但实际应用仍需进一步研究。",
+      "featuredReason": "该研究首次提供无人机作为正向线索引导群居动物移动的证据，概念新颖，对精准畜牧和自然保护中的动物引导具有潜在意义；但目前仅为小规模试验，任务复杂后表现下降，距离实际农场应用尚远，适合作为前沿技术跟踪。",
+      "url": "https://www.agriland.ie/farming-news/can-livestock-be-trained-to-follow-drones-to-feed/",
+      "source": {
+        "name": "Agriland",
+        "nameZh": "爱尔兰农业新闻",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "agriland",
+      "species": "sheep",
+      "category": "livestock",
+      "subcategory": "cattle-sheep",
+      "techTags": "",
+      "qualityScore": 67,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 39.7,
+      "publishedAt": "2026-12-19T11:00:00.000Z"
+    },
+    {
+      "id": "cmxvdusis0019vxeujr5bjo67",
+      "titleEn": "South Korean vaccine firm targets ASF and FMD markets",
+      "titleZh": "韩国疫苗企业瞄准非洲猪瘟与口蹄疫市场",
+      "summaryZh": "韩国动物疫苗企业计划商业化非洲猪瘟和口蹄疫疫苗并拓展海外市场。其非洲猪瘟疫苗Suishot ASF-X已于去年4月获韩国首个出口产品批准，正寻求越南和菲律宾的监管批准，在菲律宾等待临床试验批准。该疫苗不使用活体转基因生物，可用于仔猪、后备母猪和母猪，并采用DIVA技术区分感染与接种动物。口蹄疫疫苗与Optipharm联合开发，已获临床试验批准，目标占据韩国国内至少15%的口蹄疫疫苗市场。",
+      "featuredReason": "该新闻涉及非洲猪瘟和口蹄疫两种重大动物疫病疫苗的商业化进展，对猪业疫病防控和疫苗供应链具有跟踪价值。韩国企业寻求越南、菲律宾等主要猪肉生产国的监管批准，反映亚洲动物疫苗市场的竞争格局变化。但材料为单一企业股东信来源，缺乏第三方验证和具体时间表，实践价值有限，适合作为行业动态持续跟踪。",
+      "url": "https://www.thepigsite.com/news/2026/12/south-korean-vaccine-firm-targets-asf-and-fmd-markets",
+      "source": {
+        "name": "The Pig Site",
+        "nameZh": "猪业网",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "thepigsite",
+      "species": "pig",
+      "category": "livestock",
+      "subcategory": "swine-poultry",
+      "techTags": "",
+      "qualityScore": 75,
+      "multiSourceCount": 2,
+      "isFeatured": false,
+      "isHot": true,
+      "heatScore": 28,
+      "publishedAt": "2026-12-18T13:55:00.000Z"
+    },
+    {
+      "id": "cmxvdu9rp0003vxeuos8eurnk",
+      "titleEn": "Inside the University of Georgia’s New Automated Greenhouse",
+      "titleZh": "佐治亚大学启用新型自动化温室",
+      "summaryZh": "佐治亚大学格里芬校区启用一座定制化受控环境农业温室，配备室内外传感器与自动气候调节系统，数据实时上传云端供科研分析。温室采用“人在回路”模式，服务于作物育种与昆虫学研究，强调生物安全与产业需求导向。",
+      "featuredReason": "该案例展示了CEA温室在科研育种与昆虫学中的“人在回路”自动化模式，传感器数据云端化与多级降温联动具有一定技术参考价值；但材料为新闻摘要，缺少具体作物、能耗与成本数据，实践可复制性有限，适合作为智慧温室技术趋势跟踪。",
+      "url": "https://www.greenhousegrower.com/production/inside-the-ugas-new-automated-greenhouse/",
+      "source": {
+        "name": "Greenhouse Grower",
+        "nameZh": "温室种植者",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "greenhousegrower",
+      "species": "horticulture",
+      "category": "crop",
+      "subcategory": "horticulture",
+      "techTags": "",
+      "qualityScore": 69,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 0,
+      "publishedAt": "2026-12-17T15:30:00.000Z"
+    },
+    {
+      "id": "cmxvdvp48003jvxeutcvpbu4v",
+      "titleEn": "A smarter Christmas awaits one lucky dairy farmer",
+      "titleZh": "一位幸运奶农将迎来更智能的圣诞节",
+      "summaryZh": "Dairymaster在圣诞节期间推出抽奖活动，一位幸运奶农有机会赢得MooMonitor 360项圈。该产品通过监测奶牛反刍和休息行为，提供发情识别、健康预警和繁殖数据实时追踪，并可与挤奶厅软件及分群门联动，帮助奶农优化配种决策、早期干预疾病并提升团队协作效率。",
+      "featuredReason": "该新闻本质上是Dairymaster的赞助抽奖推广，但MooMonitor 360所代表的奶牛可穿戴监测与繁殖管理集成方案具有行业跟踪价值：它展示了行为监测、挤奶厅数据与分群自动化融合的趋势，以及从单点工具向一体化牧场管理平台演进的路径。材料为厂商宣传稿，缺乏第三方验证和具体价格/效果数据，建议作为产品动态跟踪，不宜作为独立技术评估依据。",
+      "url": "https://www.agriland.ie/farming-news/a-smarter-christmas-awaits-one-lucky-dairy-farmer/",
+      "source": {
+        "name": "Agriland",
+        "nameZh": "爱尔兰农业新闻",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "agriland",
+      "species": "cattle",
+      "category": "livestock",
+      "subcategory": "cattle-sheep",
+      "techTags": "",
+      "qualityScore": 69,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 0,
+      "publishedAt": "2026-12-17T06:00:00.000Z"
+    },
     {
       "id": "cmxq2ge03000zy3ee1x87j7fh",
       "titleEn": "Time shows ag industry is always evolving",
@@ -24,7 +149,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 23,
+      "heatScore": 0,
       "publishedAt": "2026-12-16T08:00:00.000Z"
     },
     {
@@ -48,8 +173,8 @@
       "qualityScore": 83,
       "multiSourceCount": 1,
       "isFeatured": true,
-      "isHot": true,
-      "heatScore": 50,
+      "isHot": false,
+      "heatScore": 0,
       "publishedAt": "2026-12-16T08:00:00.000Z"
     },
     {
@@ -74,7 +199,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 41.1,
+      "heatScore": 0,
       "publishedAt": "2026-12-16T07:00:00.000Z"
     },
     {
@@ -99,7 +224,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 22,
+      "heatScore": 0,
       "publishedAt": "2026-12-16T06:00:00.000Z"
     },
     {
@@ -124,7 +249,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 10.2,
+      "heatScore": 0,
       "publishedAt": "2026-12-15T08:00:00.000Z"
     },
     {
@@ -148,8 +273,8 @@
       "qualityScore": 83,
       "multiSourceCount": 1,
       "isFeatured": true,
-      "isHot": true,
-      "heatScore": 14,
+      "isHot": false,
+      "heatScore": 0,
       "publishedAt": "2026-12-15T08:00:00.000Z"
     },
     {
@@ -174,7 +299,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": -5.5,
+      "heatScore": 0,
       "publishedAt": "2026-12-15T07:38:00.000Z"
     },
     {
@@ -347,7 +472,7 @@
       "techTags": "",
       "qualityScore": 82,
       "multiSourceCount": 1,
-      "isFeatured": false,
+      "isFeatured": true,
       "isHot": false,
       "heatScore": 0,
       "publishedAt": "2026-12-11T06:00:00.075Z"
@@ -3972,7 +4097,7 @@
       "techTags": "",
       "qualityScore": 77.4,
       "multiSourceCount": 1,
-      "isFeatured": true,
+      "isFeatured": false,
       "isHot": false,
       "heatScore": 0,
       "publishedAt": "2026-10-07T08:00:00.000Z"
@@ -16571,6 +16696,31 @@
       "subcategory": "horticulture",
       "techTags": "",
       "qualityScore": 82.6,
+      "multiSourceCount": 1,
+      "isFeatured": true,
+      "isHot": false,
+      "heatScore": 0,
+      "publishedAt": ""
+    },
+    {
+      "id": "cmxvdufyb0009vxeum98ro4bi",
+      "titleEn": "农田装上“AI大脑” 湖北移动“万象耕耘”护丰收",
+      "titleZh": "农田装上“AI大脑” 湖北移动“万象耕耘”护丰收",
+      "summaryZh": "湖北移动在鄂州鄂钢农场2782亩高标准农田部署“万象耕耘”农业大模型，构建“数字底座+监测平台+移动端小程序”智慧农田体系，依托物联网、卫星遥感、无人机巡田实现“空天地”监测，AI病虫害识别准确率超90%，灌溉节水超20%，人工巡田减少60%，并免费开放小程序惠及农户。",
+      "featuredReason": "该案例展示了运营商以AI大模型+物联网+遥感落地大田全流程管护的完整路径，量化成效明确（节水20%、巡田减60%、识别率90%+），且向普通农户免费开放小程序，具备可复制推广价值，适合作为智慧农业大田场景的标杆跟踪。",
+      "url": "https://www.agri.cn/xxh/zhny/202612/t20261215_8890680.htm",
+      "source": {
+        "name": "中国农业农村信息网-智慧农业",
+        "nameZh": "中国农业农村信息网",
+        "tier": "T1",
+        "sourceType": "政府/协会/政策公告"
+      },
+      "sourceId": "agrinet",
+      "species": "field",
+      "category": "crop",
+      "subcategory": "field",
+      "techTags": "",
+      "qualityScore": 88.6,
       "multiSourceCount": 1,
       "isFeatured": true,
       "isHot": false,

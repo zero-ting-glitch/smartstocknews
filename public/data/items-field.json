@@ -20,8 +20,8 @@
     "qualityScore": 83,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
-    "heatScore": 50,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-12-16T08:00:00.000Z"
   },
   {
@@ -46,7 +46,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 22,
+    "heatScore": 0,
     "publishedAt": "2026-12-16T06:00:00.000Z"
   },
   {
@@ -70,8 +70,8 @@
     "qualityScore": 83,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
-    "heatScore": 14,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-12-15T08:00:00.000Z"
   },
   {
@@ -96,7 +96,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": -5.5,
+    "heatScore": 0,
     "publishedAt": "2026-12-15T07:38:00.000Z"
   },
   {
@@ -1544,7 +1544,7 @@
     "techTags": "",
     "qualityScore": 77.4,
     "multiSourceCount": 1,
-    "isFeatured": true,
+    "isFeatured": false,
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-10-07T08:00:00.000Z"
@@ -5043,6 +5043,31 @@
     "subcategory": "field",
     "techTags": "",
     "qualityScore": 83.4,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": ""
+  },
+  {
+    "id": "cmxvdufyb0009vxeum98ro4bi",
+    "titleEn": "农田装上“AI大脑” 湖北移动“万象耕耘”护丰收",
+    "titleZh": "农田装上“AI大脑” 湖北移动“万象耕耘”护丰收",
+    "summaryZh": "湖北移动在鄂州鄂钢农场2782亩高标准农田部署“万象耕耘”农业大模型，构建“数字底座+监测平台+移动端小程序”智慧农田体系，依托物联网、卫星遥感、无人机巡田实现“空天地”监测，AI病虫害识别准确率超90%，灌溉节水超20%，人工巡田减少60%，并免费开放小程序惠及农户。",
+    "featuredReason": "该案例展示了运营商以AI大模型+物联网+遥感落地大田全流程管护的完整路径，量化成效明确（节水20%、巡田减60%、识别率90%+），且向普通农户免费开放小程序，具备可复制推广价值，适合作为智慧农业大田场景的标杆跟踪。",
+    "url": "https://www.agri.cn/xxh/zhny/202612/t20261215_8890680.htm",
+    "source": {
+      "name": "中国农业农村信息网-智慧农业",
+      "nameZh": "中国农业农村信息网",
+      "tier": "T1",
+      "sourceType": "政府/协会/政策公告"
+    },
+    "sourceId": "agrinet",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 88.6,
     "multiSourceCount": 1,
     "isFeatured": true,
     "isHot": false,

@@ -1,5 +1,30 @@
 [
   {
+    "id": "cmxvdu9rp0003vxeuos8eurnk",
+    "titleEn": "Inside the University of Georgia’s New Automated Greenhouse",
+    "titleZh": "佐治亚大学启用新型自动化温室",
+    "summaryZh": "佐治亚大学格里芬校区启用一座定制化受控环境农业温室，配备室内外传感器与自动气候调节系统，数据实时上传云端供科研分析。温室采用“人在回路”模式，服务于作物育种与昆虫学研究，强调生物安全与产业需求导向。",
+    "featuredReason": "该案例展示了CEA温室在科研育种与昆虫学中的“人在回路”自动化模式，传感器数据云端化与多级降温联动具有一定技术参考价值；但材料为新闻摘要，缺少具体作物、能耗与成本数据，实践可复制性有限，适合作为智慧温室技术趋势跟踪。",
+    "url": "https://www.greenhousegrower.com/production/inside-the-ugas-new-automated-greenhouse/",
+    "source": {
+      "name": "Greenhouse Grower",
+      "nameZh": "温室种植者",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "greenhousegrower",
+    "species": "horticulture",
+    "category": "crop",
+    "subcategory": "horticulture",
+    "techTags": "",
+    "qualityScore": 69,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-12-17T15:30:00.000Z"
+  },
+  {
     "id": "cmxj4j9fl00013vmfod2o77zu",
     "titleEn": "Burro invests $30 million in manufacturing, commercial growth and autonomy",
     "titleZh": "Burro获3000万美元C轮融资，加速制造、商业增长与自主技术",

@@ -1,5 +1,80 @@
 [
   {
+    "id": "cmxvdvp1x002bvxeuryibxm7p",
+    "titleEn": "More than 1.1m cows milk recorded in 2026",
+    "titleZh": "2026年爱尔兰超110万头奶牛完成产奶记录",
+    "summaryZh": "爱尔兰牛育种联合会数据显示，2026年截至12月18日共有1,141,297头奶牛完成产奶记录，同比下降0.9%；参与记录的牛群8,973个，下降2%。其中4,253个牛群使用电子DIY设备，覆盖今年全部记录奶牛的50%。近10天记录的奶牛平均日产奶18.37公斤，乳脂率4.63%、乳蛋白率3.77%，乳固体1.51公斤/天，体细胞数均值22万/毫升，偏高提示环境性细菌问题。文章建议未记录牛群在2027年投资该工具，用于选择性干奶、淘汰决策和日粮调整。",
+    "featuredReason": "该报道提供了爱尔兰奶牛产奶记录覆盖率、电子记录设备渗透率及近期牛群生产与体细胞数表现的具体数据，对奶牛养殖数字化和牛群健康管理具有参考价值；但材料为单一数据快照，缺乏趋势分析和跨区域比较，适合作为行业跟踪素材而非深度分析。",
+    "url": "https://www.agriland.ie/farming-news/more-than-1-1m-cows-milk-recorded-in-2026/",
+    "source": {
+      "name": "Agriland",
+      "nameZh": "爱尔兰农业新闻",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "agriland",
+    "species": "cattle",
+    "category": "livestock",
+    "subcategory": "cattle-sheep",
+    "techTags": "",
+    "qualityScore": 75,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 56.7,
+    "publishedAt": "2026-12-19T17:00:00.000Z"
+  },
+  {
+    "id": "cmxvdvp2d002jvxeu57j2tnun",
+    "titleEn": "Can livestock be trained to follow drones to feed?",
+    "titleZh": "牲畜能被训练跟随无人机去进食吗？",
+    "summaryZh": "斯旺西大学与班戈大学的研究人员对20只羊进行实验，先训练它们将小型无人机与食物关联，再测试其能否跟随无人机选择正确的饲喂点。结果显示，羊群能可靠地跟随无人机到达正确食槽，但当任务变复杂时，表现有所下降，耗时约翻倍。研究者认为，这是无人机可作为正向线索引导群居动物移动的首个证据，未来或为农民和自然保护者提供非侵入式的动物引导方式，但实际应用仍需进一步研究。",
+    "featuredReason": "该研究首次提供无人机作为正向线索引导群居动物移动的证据，概念新颖，对精准畜牧和自然保护中的动物引导具有潜在意义；但目前仅为小规模试验，任务复杂后表现下降，距离实际农场应用尚远，适合作为前沿技术跟踪。",
+    "url": "https://www.agriland.ie/farming-news/can-livestock-be-trained-to-follow-drones-to-feed/",
+    "source": {
+      "name": "Agriland",
+      "nameZh": "爱尔兰农业新闻",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "agriland",
+    "species": "sheep",
+    "category": "livestock",
+    "subcategory": "cattle-sheep",
+    "techTags": "",
+    "qualityScore": 67,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 39.7,
+    "publishedAt": "2026-12-19T11:00:00.000Z"
+  },
+  {
+    "id": "cmxvdvp48003jvxeutcvpbu4v",
+    "titleEn": "A smarter Christmas awaits one lucky dairy farmer",
+    "titleZh": "一位幸运奶农将迎来更智能的圣诞节",
+    "summaryZh": "Dairymaster在圣诞节期间推出抽奖活动，一位幸运奶农有机会赢得MooMonitor 360项圈。该产品通过监测奶牛反刍和休息行为，提供发情识别、健康预警和繁殖数据实时追踪，并可与挤奶厅软件及分群门联动，帮助奶农优化配种决策、早期干预疾病并提升团队协作效率。",
+    "featuredReason": "该新闻本质上是Dairymaster的赞助抽奖推广，但MooMonitor 360所代表的奶牛可穿戴监测与繁殖管理集成方案具有行业跟踪价值：它展示了行为监测、挤奶厅数据与分群自动化融合的趋势，以及从单点工具向一体化牧场管理平台演进的路径。材料为厂商宣传稿，缺乏第三方验证和具体价格/效果数据，建议作为产品动态跟踪，不宜作为独立技术评估依据。",
+    "url": "https://www.agriland.ie/farming-news/a-smarter-christmas-awaits-one-lucky-dairy-farmer/",
+    "source": {
+      "name": "Agriland",
+      "nameZh": "爱尔兰农业新闻",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "agriland",
+    "species": "cattle",
+    "category": "livestock",
+    "subcategory": "cattle-sheep",
+    "techTags": "",
+    "qualityScore": 69,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-12-17T06:00:00.000Z"
+  },
+  {
     "id": "cmxp3r5kh002f10hdvx6f80t2",
     "titleEn": "Farm Tech Ready: Helping farmers make smarter technology decisions",
     "titleZh": "Farm Tech Ready：帮助奶农更明智地选择技术",
@@ -21,7 +96,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 10.2,
+    "heatScore": 0,
     "publishedAt": "2026-12-15T08:00:00.000Z"
   },
   {

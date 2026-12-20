@@ -400,6 +400,31 @@
     "publishedAt": "2026-07-13T09:00:00.000Z"
   },
   {
+    "id": "cmxvdufyb0009vxeum98ro4bi",
+    "titleEn": "农田装上“AI大脑” 湖北移动“万象耕耘”护丰收",
+    "titleZh": "农田装上“AI大脑” 湖北移动“万象耕耘”护丰收",
+    "summaryZh": "湖北移动在鄂州鄂钢农场2782亩高标准农田部署“万象耕耘”农业大模型，构建“数字底座+监测平台+移动端小程序”智慧农田体系，依托物联网、卫星遥感、无人机巡田实现“空天地”监测，AI病虫害识别准确率超90%，灌溉节水超20%，人工巡田减少60%，并免费开放小程序惠及农户。",
+    "featuredReason": "该案例展示了运营商以AI大模型+物联网+遥感落地大田全流程管护的完整路径，量化成效明确（节水20%、巡田减60%、识别率90%+），且向普通农户免费开放小程序，具备可复制推广价值，适合作为智慧农业大田场景的标杆跟踪。",
+    "url": "https://www.agri.cn/xxh/zhny/202612/t20261215_8890680.htm",
+    "source": {
+      "name": "中国农业农村信息网-智慧农业",
+      "nameZh": "中国农业农村信息网",
+      "tier": "T1",
+      "sourceType": "政府/协会/政策公告"
+    },
+    "sourceId": "agrinet",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 88.6,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": ""
+  },
+  {
     "id": "cmt6p88y001m1br17v5enbs4z",
     "titleEn": "Offaly dairy farm extends grazing season with Lely Grazeway",
     "titleZh": "奥法利郡奶牛场借助Lely Grazeway延长放牧季节",
@@ -1945,8 +1970,8 @@
     "qualityScore": 83,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
-    "heatScore": 14,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-12-15T08:00:00.000Z"
   },
   {
@@ -1970,8 +1995,8 @@
     "qualityScore": 83,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
-    "heatScore": 50,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-12-16T08:00:00.000Z"
   },
   {
@@ -2298,6 +2323,31 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-07-21T23:30:00.000Z"
+  },
+  {
+    "id": "cmxj4jz5200273vmf9kfwmzw3",
+    "titleEn": "Dec 11ArticlePig ProgressFarm Visit: More piglets and healthier sows in five-star farrowing houseBoth the sows and piglets enjoy excellent conditions in the farrowing house run by Mickaël and Yann Le Hellaye. Every conceivable luxury is provided, and for the piglets, the buffet is open around the clock.\n\nNewborn piglets need a little time to find their bearings on the Le Hellaye brothers’ farm. The free-farrowing pens measure 2.70 × 2.60 metres, providing more than 7 square metres of space. To guide the piglets in the right direction, the creep area is equipped with LED lighting and a red heat lamp. The red light is switched off when the piglets are 36 hours old. By then, they have learnt their way around.\n\nAs well as being spacious,...",
+    "titleZh": "五星级产房：更多仔猪与更健康的母猪",
+    "summaryZh": "法国Le Hellaye兄弟农场新建自由分娩猪舍，每栏面积超7平方米，配备移动地板、沼气加热、自动液态饲喂和垫料降温系统。自2025年3月启用以来，每窝断奶仔猪增加1头，达到15.5头，压死仔猪从0.6头降至0.15头，母猪死亡率仅5%。",
+    "featuredReason": "该报道详细展示了欧洲自由分娩猪舍的工程配置与生产数据，对国内猪场改造产房、降低压死率有直接参考价值；但单场案例、成本较高，需结合本地条件评估。",
+    "url": "https://www.foodagribusiness.world/pigs/farm-visit-more-piglets-and-healthier-sows-in-five-star-farrowing-house",
+    "source": {
+      "name": "Pig Progress",
+      "nameZh": "猪业进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "pigprogress",
+    "species": "pig",
+    "category": "livestock",
+    "subcategory": "swine-poultry",
+    "techTags": "",
+    "qualityScore": 82,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-12-11T06:00:00.075Z"
   },
   {
     "id": "cmuksoaes01nld7bez59nh8av",
@@ -3698,31 +3748,6 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2025-12-17T00:00:00.000Z"
-  },
-  {
-    "id": "cmv4tzbie000buprojftp9zwx",
-    "titleEn": "Croptimal launches mounted selection robot for seed potato production",
-    "titleZh": "Croptimal推出悬挂式种薯分选机器人",
-    "summaryZh": "荷兰农机厂商Croptimal推出Croptiscan 3000悬挂式分选机器人，作为自走式机型的低成本替代方案，用于种薯病害检测。该机工作幅宽3米，作业速度约5公里/小时，每小时可处理1.5公顷，售价9.5万欧元，另需每年4000欧元服务与算法更新许可费。机器采用模块化设计，可标记感染Y病毒、卷叶病等的病株，供后续清除。",
-    "featuredReason": "该新闻展示了AI视觉检测技术在种薯病害早期识别中的商业化落地，其模块化、低成本的产品策略对智慧农业机器人推广具有参考价值，尤其适合关注农业自动化与精准植保的行业人士。",
-    "url": "https://www.futurefarming.com/tech-in-focus/field-robots/croptimal-launches-mounted-selection-robot-for-seed-potato-production/",
-    "source": {
-      "name": "Future Farming",
-      "nameZh": "未来农业",
-      "tier": "T1",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "futurefarming",
-    "species": "field",
-    "category": "crop",
-    "subcategory": "field",
-    "techTags": "",
-    "qualityScore": 77.4,
-    "multiSourceCount": 1,
-    "isFeatured": true,
-    "isHot": false,
-    "heatScore": 0,
-    "publishedAt": "2026-10-07T08:00:00.000Z"
   },
   {
     "id": "cmt6p7ko200jnbr17qtg5uovq",

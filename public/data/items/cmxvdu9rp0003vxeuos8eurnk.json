@@ -1,0 +1,33 @@
+{
+  "id": "cmxvdu9rp0003vxeuos8eurnk",
+  "titleEn": "Inside the University of Georgia’s New Automated Greenhouse",
+  "titleZh": "佐治亚大学启用新型自动化温室",
+  "summaryZh": "佐治亚大学格里芬校区启用一座定制化受控环境农业温室，配备室内外传感器与自动气候调节系统，数据实时上传云端供科研分析。温室采用“人在回路”模式，服务于作物育种与昆虫学研究，强调生物安全与产业需求导向。",
+  "featuredReason": "该案例展示了CEA温室在科研育种与昆虫学中的“人在回路”自动化模式，传感器数据云端化与多级降温联动具有一定技术参考价值；但材料为新闻摘要，缺少具体作物、能耗与成本数据，实践可复制性有限，适合作为智慧温室技术趋势跟踪。",
+  "url": "https://www.greenhousegrower.com/production/inside-the-ugas-new-automated-greenhouse/",
+  "source": {
+    "name": "Greenhouse Grower",
+    "nameZh": "温室种植者",
+    "tier": "T1.5",
+    "sourceType": "行业新闻站"
+  },
+  "sourceId": "greenhousegrower",
+  "species": "horticulture",
+  "category": "crop",
+  "subcategory": "horticulture",
+  "techTags": "",
+  "qualityScore": 69,
+  "multiSourceCount": 1,
+  "isFeatured": false,
+  "isHot": false,
+  "heatScore": 0,
+  "publishedAt": "2026-12-17T15:30:00.000Z",
+  "contentFull": "On the University of Georgia-Griffin campus, a high-tech vision for agriculture has come online with a custom-engineered controlled environment agriculture (CEA) greenhouse designed with biosecurity and industry-driven needs in mind.\n\nWhile automated systems handle minute-by-minute climate adjustments, the technology doesn’t replace the people behind the science. Instead, the facility operates on a human-in-the-loop model, giving College of Agricultural and Environmental Sciences (CAES) assistant professors Andrew Ogden and Erich Schoeller what they consider the greenhouse of their dreams, with the continuous sensor data and precision controls needed to accelerate their crop breeding and entomology programs.\n\nThe Automated Greenhouse’s Technology\n\nOutfitted with an array of indoor and outdoor sensors, including rooftop weather-monitoring equipment that collects information on wind and solar radiation, the greenhouse continuously tracks microclimate shifts and automatically fine-tunes the indoor growing conditions to match parameters set by the researchers.\n\nFrom a purely data-driven perspective, the beauty of the system is that massive amounts of information are logged and stored in the cloud, allowing researchers to download, graph, and analyze historical trends to evaluate experimental results with unprecedented precision.\n\nGreenhouses can become excessively hot, so the facility features higher ceilings and multiple automated cooling mechanisms to help maintain optimal growing temperatures. Predetermined temperature thresholds trigger a series of cooling interventions, including deploying shade cloth, activating the evaporative cooling system, and opening ventilation systems.\n\nFor a closer look inside this autonomous greenhouse, including a gallery of technology in use and ongoing trials, read the original article written by Emily Cabrera on the University of Georgia College of Agricultural & Environmental Sciences website.",
+  "translationZh": "在佐治亚大学格里芬校区，一项高科技农业愿景已正式落地：一座定制设计的受控环境农业（CEA）温室投入运行，其设计兼顾生物安全与产业驱动需求。\n\n尽管自动化系统负责逐分钟的气候调节，但技术并未取代科学背后的人。相反，该设施采用“人在回路”模式，为农业与环境科学学院（CAES）助理教授安德鲁·奥格登和埃里希·舍勒提供了他们心目中的理想温室，配备持续传感器数据和精准控制，以加速他们的作物育种与昆虫学研究项目。\n\n**自动化温室的技术**\n\n温室配备一系列室内外传感器，包括收集风力和太阳辐射信息的屋顶气象监测设备，可持续追踪微气候变化，并自动微调室内生长条件，使其符合研究人员设定的参数。\n\n从纯数据角度看，该系统的优势在于海量信息被记录并存储在云端，研究人员可以下载、绘图并分析历史趋势，以前所未有的精度评估实验结果。\n\n温室可能变得过热，因此该设施采用更高的天花板和多重自动降温机制，以帮助维持最佳生长温度。预设的温度阈值会触发一系列降温干预措施，包括展开遮阳网、启动蒸发冷却系统和开启通风系统。\n\n如需更深入了解这座自主温室，包括在用技术图集和正在进行的试验，请阅读艾米莉·卡布雷拉在佐治亚大学农业与环境科学学院网站上撰写的原文。",
+  "images": [
+    "https://s49987.pcdn.co/wp-content/uploads/2025/11/GG-Enews-Subscribe-2.png"
+  ],
+  "author": "University of Georgia",
+  "contentHtml": "The new custom-built CEA facility pairs sensor-driven precision with human expertise to improve crop quality and yield. The post Inside the University of Georgia’s New Automated Greenhouse appeared first on Greenhouse Grower.",
+  "scrapeMethod": "web_scrape"
+}
