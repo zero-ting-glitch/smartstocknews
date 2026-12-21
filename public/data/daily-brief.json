@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "items": [
     {
-      "id": "cmxvdvp1x002bvxeuryibxm7p",
-      "titleEn": "More than 1.1m cows milk recorded in 2026",
-      "titleZh": "2026年爱尔兰超110万头奶牛完成产奶记录",
-      "summaryZh": "爱尔兰牛育种联合会数据显示，2026年截至12月18日共有1,141,297头奶牛完成产奶记录，同比下降0.9%；参与记录的牛群8,973个，下降2%。其中4,253个牛群使用电子DIY设备，覆盖今年全部记录奶牛的50%。近10天记录的奶牛平均日产奶18.37公斤，乳脂率4.63%、乳蛋白率3.77%，乳固体1.51公斤/天，体细胞数均值22万/毫升，偏高提示环境性细菌问题。文章建议未记录牛群在2027年投资该工具，用于选择性干奶、淘汰决策和日粮调整。",
-      "featuredReason": "该报道提供了爱尔兰奶牛产奶记录覆盖率、电子记录设备渗透率及近期牛群生产与体细胞数表现的具体数据，对奶牛养殖数字化和牛群健康管理具有参考价值；但材料为单一数据快照，缺乏趋势分析和跨区域比较，适合作为行业跟踪素材而非深度分析。",
-      "url": "https://www.agriland.ie/farming-news/more-than-1-1m-cows-milk-recorded-in-2026/",
+      "id": "cmxwupdtz000lly5efuo4y21x",
+      "titleEn": "Watch: From sucklers to dairy in Cork with the help of Lely robots",
+      "titleZh": "科克农场借助Lely机器人从肉牛转向奶牛",
+      "summaryZh": "爱尔兰科克郡Roche家族农场2019年决定从肉牛转向奶牛，2020年成立合伙农场并购入40头青年母牛，安装Lely A5机器人，2021年开始交奶。2024年租用七英里外带Lely A4机器人的地块，现共挤奶140头牛。文章介绍其选择机器人挤奶的原因：地块规模适配、无需新建挤奶厅、三人可兼顾场外工作，并描述ABC放牧与日常管理。",
+      "featuredReason": "该报道以具体农场案例说明机器人挤奶系统在中小规模奶牛场转型中的适配性，涉及从肉牛转奶牛、合伙经营、租赁第二平台、ABC放牧与远程管理，对关注奶牛养殖自动化、家庭农场劳动力安排和新入行者投资路径的读者具有参考价值；但内容为赞助性案例报道，缺乏成本、产奶量、劳动节省等量化数据，适合作为跟踪案例而非直接决策依据。",
+      "url": "https://www.agriland.ie/farming-news/watch-from-sucklers-to-dairy-in-cork-with-the-help-of-lely-robots/",
       "source": {
         "name": "Agriland",
         "nameZh": "爱尔兰农业新闻",
@@ -19,37 +19,12 @@
       "category": "livestock",
       "subcategory": "cattle-sheep",
       "techTags": "",
-      "qualityScore": 75,
+      "qualityScore": 77.6,
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 56.7,
-      "publishedAt": "2026-12-19T17:00:00.000Z"
-    },
-    {
-      "id": "cmxvdvp2d002jvxeu57j2tnun",
-      "titleEn": "Can livestock be trained to follow drones to feed?",
-      "titleZh": "牲畜能被训练跟随无人机去进食吗？",
-      "summaryZh": "斯旺西大学与班戈大学的研究人员对20只羊进行实验，先训练它们将小型无人机与食物关联，再测试其能否跟随无人机选择正确的饲喂点。结果显示，羊群能可靠地跟随无人机到达正确食槽，但当任务变复杂时，表现有所下降，耗时约翻倍。研究者认为，这是无人机可作为正向线索引导群居动物移动的首个证据，未来或为农民和自然保护者提供非侵入式的动物引导方式，但实际应用仍需进一步研究。",
-      "featuredReason": "该研究首次提供无人机作为正向线索引导群居动物移动的证据，概念新颖，对精准畜牧和自然保护中的动物引导具有潜在意义；但目前仅为小规模试验，任务复杂后表现下降，距离实际农场应用尚远，适合作为前沿技术跟踪。",
-      "url": "https://www.agriland.ie/farming-news/can-livestock-be-trained-to-follow-drones-to-feed/",
-      "source": {
-        "name": "Agriland",
-        "nameZh": "爱尔兰农业新闻",
-        "tier": "T1.5",
-        "sourceType": "行业新闻站"
-      },
-      "sourceId": "agriland",
-      "species": "sheep",
-      "category": "livestock",
-      "subcategory": "cattle-sheep",
-      "techTags": "",
-      "qualityScore": 67,
-      "multiSourceCount": 1,
-      "isFeatured": false,
-      "isHot": false,
-      "heatScore": 39.7,
-      "publishedAt": "2026-12-19T11:00:00.000Z"
+      "heatScore": 41.9,
+      "publishedAt": "2026-12-20T06:00:00.000Z"
     }
   ]
 }

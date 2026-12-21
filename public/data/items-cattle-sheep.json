@@ -1,5 +1,30 @@
 [
   {
+    "id": "cmxwupdtz000lly5efuo4y21x",
+    "titleEn": "Watch: From sucklers to dairy in Cork with the help of Lely robots",
+    "titleZh": "科克农场借助Lely机器人从肉牛转向奶牛",
+    "summaryZh": "爱尔兰科克郡Roche家族农场2019年决定从肉牛转向奶牛，2020年成立合伙农场并购入40头青年母牛，安装Lely A5机器人，2021年开始交奶。2024年租用七英里外带Lely A4机器人的地块，现共挤奶140头牛。文章介绍其选择机器人挤奶的原因：地块规模适配、无需新建挤奶厅、三人可兼顾场外工作，并描述ABC放牧与日常管理。",
+    "featuredReason": "该报道以具体农场案例说明机器人挤奶系统在中小规模奶牛场转型中的适配性，涉及从肉牛转奶牛、合伙经营、租赁第二平台、ABC放牧与远程管理，对关注奶牛养殖自动化、家庭农场劳动力安排和新入行者投资路径的读者具有参考价值；但内容为赞助性案例报道，缺乏成本、产奶量、劳动节省等量化数据，适合作为跟踪案例而非直接决策依据。",
+    "url": "https://www.agriland.ie/farming-news/watch-from-sucklers-to-dairy-in-cork-with-the-help-of-lely-robots/",
+    "source": {
+      "name": "Agriland",
+      "nameZh": "爱尔兰农业新闻",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "agriland",
+    "species": "cattle",
+    "category": "livestock",
+    "subcategory": "cattle-sheep",
+    "techTags": "",
+    "qualityScore": 77.6,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 41.9,
+    "publishedAt": "2026-12-20T06:00:00.000Z"
+  },
+  {
     "id": "cmxvdvp1x002bvxeuryibxm7p",
     "titleEn": "More than 1.1m cows milk recorded in 2026",
     "titleZh": "2026年爱尔兰超110万头奶牛完成产奶记录",
@@ -21,7 +46,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 56.7,
+    "heatScore": 19.8,
     "publishedAt": "2026-12-19T17:00:00.000Z"
   },
   {
@@ -46,7 +71,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 39.7,
+    "heatScore": 2.8,
     "publishedAt": "2026-12-19T11:00:00.000Z"
   },
   {
