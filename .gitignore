@@ -66,3 +66,15 @@ HANDOFF.md
 # 数据库备份与本地临时库（40MB 级，不进仓库）；根目录 dev.db 是 CI 存档，必须保留追踪
 /dev.db-bak-*
 /prisma/dev.local-before-merge.db
+
+# python 缓存
+__pycache__/
+*.pyc
+.DS_Store
+
+# 本地数据/参考/记忆（不进公开仓库，走坚果云 workspace-private/smartstock-local/）
+/.reference/
+/artifacts/
+/reports/
+/personal-memory-source/
+/SMARTSTOCK_MEMORY.md
