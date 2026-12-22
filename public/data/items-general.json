@@ -1,5 +1,30 @@
 [
   {
+    "id": "cmxycclu7000dbiag7hr8mopw",
+    "titleEn": "The race to build better crops: 15 plant breeding startups to watch in 2027",
+    "titleZh": "2027年值得关注的15家植物育种初创公司：更优作物的竞赛",
+    "summaryZh": "文章介绍了15家植物育种初创公司，涵盖AI设计酶、大片段DNA精准编辑、细胞培养阶段高通量筛选、淀粉合成调控、条件性激活抗病基因、编辑非编码调控区、多基因网络编辑、AI靶点发现、数字孪生预测及快速室内育种等方向，展示了作物育种工具箱的扩展趋势。",
+    "featuredReason": "该报道系统梳理了植物育种领域15家初创公司的技术路线，涵盖AI设计酶、大片段DNA编辑、细胞培养筛选、调控元件编辑、多基因网络编辑、AI靶点发现和数字孪生等前沿方向，对理解作物育种技术演进具有较高参考价值。但材料为初创公司自述，缺乏独立验证和商业化数据，实践价值需谨慎评估，适合作为行业趋势跟踪。",
+    "url": "https://agfundernews.com/the-race-to-build-better-crops-15-plant-breeding-startups-to-watch-in-2027",
+    "source": {
+      "name": "AgFunderNews",
+      "nameZh": "农业科技投",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "agfundernews",
+    "species": "general",
+    "category": "aggtech",
+    "subcategory": "general",
+    "techTags": "",
+    "qualityScore": 79,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-12-18T11:00:30.000Z"
+  },
+  {
     "id": "cmxq2ge03000zy3ee1x87j7fh",
     "titleEn": "Time shows ag industry is always evolving",
     "titleZh": "时间证明农业行业始终在演进",

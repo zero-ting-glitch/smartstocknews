@@ -1200,6 +1200,31 @@
     "publishedAt": "2026-12-08T00:00:00.000Z"
   },
   {
+    "id": "cmxycch100005biagxj7debp5",
+    "titleEn": "Why the Senate Farm Bill Approval Is an Early Christmas Gift for Horticulture",
+    "titleZh": "参议院通过农业法案，为园艺业送上“提前的圣诞礼物”",
+    "summaryZh": "美国国会以两党支持通过《2026年农业、食品与国家安全法案》，众议院12月11日以376比43、参议院12月18日以88比9通过，法案正等待总统签署。该五年期法案将关键USDA项目延长至2031财年，为温室、苗圃及特种作物种植者建立紧急援助框架，扩大树木援助计划覆盖范围，每年拨款3000万美元用于机械化与自动化研究，并支持特种作物保险、农场信贷和市场开发。",
+    "featuredReason": "该法案为温室、苗圃和特种作物种植者建立了常设紧急援助框架，并每年拨付3000万美元用于机械化与自动化研究，直接回应园艺业在灾害恢复和劳动力短缺方面的核心痛点。法案已获两院通过、等待总统签署，政策落地确定性较高，值得园艺从业者持续跟踪具体实施细则和资金申请窗口。",
+    "url": "https://www.greenhousegrower.com/management/why-the-senate-farm-bill-approval-is-an-early-christmas-gift-for-horticulture/",
+    "source": {
+      "name": "Greenhouse Grower",
+      "nameZh": "温室种植者",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "greenhousegrower",
+    "species": "horticulture",
+    "category": "crop",
+    "subcategory": "horticulture",
+    "techTags": "",
+    "qualityScore": 85.2,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "heatScore": 65.3,
+    "publishedAt": "2026-12-21T17:36:49.000Z"
+  },
+  {
     "id": "cmxp3pxc8000910hd06yfppbd",
     "titleEn": "智慧农业，从展台走向田野",
     "titleZh": "智慧农业，从展台走向田野",
@@ -3250,6 +3275,31 @@
     "publishedAt": "2026-12-10T07:00:00.000Z"
   },
   {
+    "id": "cmxycclu7000dbiag7hr8mopw",
+    "titleEn": "The race to build better crops: 15 plant breeding startups to watch in 2027",
+    "titleZh": "2027年值得关注的15家植物育种初创公司：更优作物的竞赛",
+    "summaryZh": "文章介绍了15家植物育种初创公司，涵盖AI设计酶、大片段DNA精准编辑、细胞培养阶段高通量筛选、淀粉合成调控、条件性激活抗病基因、编辑非编码调控区、多基因网络编辑、AI靶点发现、数字孪生预测及快速室内育种等方向，展示了作物育种工具箱的扩展趋势。",
+    "featuredReason": "该报道系统梳理了植物育种领域15家初创公司的技术路线，涵盖AI设计酶、大片段DNA编辑、细胞培养筛选、调控元件编辑、多基因网络编辑、AI靶点发现和数字孪生等前沿方向，对理解作物育种技术演进具有较高参考价值。但材料为初创公司自述，缺乏独立验证和商业化数据，实践价值需谨慎评估，适合作为行业趋势跟踪。",
+    "url": "https://agfundernews.com/the-race-to-build-better-crops-15-plant-breeding-startups-to-watch-in-2027",
+    "source": {
+      "name": "AgFunderNews",
+      "nameZh": "农业科技投",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "agfundernews",
+    "species": "general",
+    "category": "aggtech",
+    "subcategory": "general",
+    "techTags": "",
+    "qualityScore": 79,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-12-18T11:00:30.000Z"
+  },
+  {
     "id": "cmxa45mzr001j4sc8kborupz6",
     "titleEn": "SharpShooter robot takes aim at weeds, labor costs",
     "titleZh": "SharpShooter机器人瞄准杂草与劳动力成本",
@@ -3673,31 +3723,6 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-11-10T11:00:00.000Z"
-  },
-  {
-    "id": "cmxg1ps4l001jk0mpsuiizfry",
-    "titleEn": "Digital twin tech helps plan ahead, prescribe answers",
-    "titleZh": "数字孪生技术助力棉花种植提前规划与精准决策",
-    "summaryZh": "德克萨斯A&M农业生命科学研究人员开发的数字孪生技术，利用无人机和卫星影像结合天气数据，通过机器学习模型预测棉花生长和产量。在2026年生长季，该技术帮助棉农Danny May在积水困境中做出保留作物的决策，最终产量预测与实际仅差约100磅/英亩。尽管高温导致产量下降，但技术展现了在种植决策、产量预测和分区管理方面的潜力。",
-    "featuredReason": "该报道以具体农场案例展示了数字孪生技术在棉花生产中的实际应用与局限，包含产量预测误差、极端天气影响等细节，对关注大田作物智能决策工具的读者具有跟踪价值；但材料仅为系列报道第一部分，技术细节和经济效益数据有限，适合作为行业趋势观察而非立即操作指南。",
-    "url": "https://www.farmprogress.com/technology/digital-twin-tech-helps-plan-ahead-prescribe-answers",
-    "source": {
-      "name": "Farm Progress",
-      "nameZh": "农场进展",
-      "tier": "T1.5",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "farmprogress",
-    "species": "field",
-    "category": "crop",
-    "subcategory": "field",
-    "techTags": "",
-    "qualityScore": 78,
-    "multiSourceCount": 1,
-    "isFeatured": true,
-    "isHot": false,
-    "heatScore": 0,
-    "publishedAt": "2026-12-09T08:00:00.000Z"
   },
   {
     "id": "cmt6p743z000lbr17yqzdm71r",

@@ -1,5 +1,55 @@
 [
   {
+    "id": "cmxycch100005biagxj7debp5",
+    "titleEn": "Why the Senate Farm Bill Approval Is an Early Christmas Gift for Horticulture",
+    "titleZh": "参议院通过农业法案，为园艺业送上“提前的圣诞礼物”",
+    "summaryZh": "美国国会以两党支持通过《2026年农业、食品与国家安全法案》，众议院12月11日以376比43、参议院12月18日以88比9通过，法案正等待总统签署。该五年期法案将关键USDA项目延长至2031财年，为温室、苗圃及特种作物种植者建立紧急援助框架，扩大树木援助计划覆盖范围，每年拨款3000万美元用于机械化与自动化研究，并支持特种作物保险、农场信贷和市场开发。",
+    "featuredReason": "该法案为温室、苗圃和特种作物种植者建立了常设紧急援助框架，并每年拨付3000万美元用于机械化与自动化研究，直接回应园艺业在灾害恢复和劳动力短缺方面的核心痛点。法案已获两院通过、等待总统签署，政策落地确定性较高，值得园艺从业者持续跟踪具体实施细则和资金申请窗口。",
+    "url": "https://www.greenhousegrower.com/management/why-the-senate-farm-bill-approval-is-an-early-christmas-gift-for-horticulture/",
+    "source": {
+      "name": "Greenhouse Grower",
+      "nameZh": "温室种植者",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "greenhousegrower",
+    "species": "horticulture",
+    "category": "crop",
+    "subcategory": "horticulture",
+    "techTags": "",
+    "qualityScore": 85.2,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "heatScore": 65.3,
+    "publishedAt": "2026-12-21T17:36:49.000Z"
+  },
+  {
+    "id": "cmxyccgsg0001biag1hv4nh18",
+    "titleEn": "AgXeed raises €20 million to grow AgBot market share",
+    "titleZh": "AgXeed融资2000万欧元，扩大AgBot市场份额",
+    "summaryZh": "荷兰自主农机厂商AgXeed从Navus、Invest-NL和Astanor获得2000万欧元投资，用于技术创新、国际扩张和提升产能。公司目前在全球20多个国家运行约160台AgBot，预计今年营收接近翻倍。资金还将用于扩展TraXwise软件平台，并推进农机自动化与传感器集成。",
+    "featuredReason": "该新闻反映大田自主农机赛道获得资本加注，AgXeed的AgBot已进入20多国、约160台在运行，并推进TraXwise平台与农具传感器集成，对关注大田无人化作业、农机自动化商业模式及欧洲市场动向的读者具有跟踪价值；但材料未披露估值、具体技术参数和财务细节，实践参考需结合后续报道。",
+    "url": "https://www.futurefarming.com/tech-in-focus/field-robots/agxeed-raises-20-million-to-grow-agbot-market-share/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 75.4,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 44.7,
+    "publishedAt": "2026-12-21T10:23:00.000Z"
+  },
+  {
     "id": "cmxwupdtz000lly5efuo4y21x",
     "titleEn": "Watch: From sucklers to dairy in Cork with the help of Lely robots",
     "titleZh": "科克农场借助Lely机器人从肉牛转向奶牛",
@@ -21,7 +71,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 41.9,
+    "heatScore": 0,
     "publishedAt": "2026-12-20T06:00:00.000Z"
   },
   {
@@ -46,7 +96,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 19.8,
+    "heatScore": 0,
     "publishedAt": "2026-12-19T17:00:00.000Z"
   },
   {
@@ -71,7 +121,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 2.8,
+    "heatScore": 0,
     "publishedAt": "2026-12-19T11:00:00.000Z"
   },
   {
@@ -98,6 +148,31 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-12-18T13:55:00.000Z"
+  },
+  {
+    "id": "cmxycclu7000dbiag7hr8mopw",
+    "titleEn": "The race to build better crops: 15 plant breeding startups to watch in 2027",
+    "titleZh": "2027年值得关注的15家植物育种初创公司：更优作物的竞赛",
+    "summaryZh": "文章介绍了15家植物育种初创公司，涵盖AI设计酶、大片段DNA精准编辑、细胞培养阶段高通量筛选、淀粉合成调控、条件性激活抗病基因、编辑非编码调控区、多基因网络编辑、AI靶点发现、数字孪生预测及快速室内育种等方向，展示了作物育种工具箱的扩展趋势。",
+    "featuredReason": "该报道系统梳理了植物育种领域15家初创公司的技术路线，涵盖AI设计酶、大片段DNA编辑、细胞培养筛选、调控元件编辑、多基因网络编辑、AI靶点发现和数字孪生等前沿方向，对理解作物育种技术演进具有较高参考价值。但材料为初创公司自述，缺乏独立验证和商业化数据，实践价值需谨慎评估，适合作为行业趋势跟踪。",
+    "url": "https://agfundernews.com/the-race-to-build-better-crops-15-plant-breeding-startups-to-watch-in-2027",
+    "source": {
+      "name": "AgFunderNews",
+      "nameZh": "农业科技投",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "agfundernews",
+    "species": "general",
+    "category": "aggtech",
+    "subcategory": "general",
+    "techTags": "",
+    "qualityScore": 79,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-12-18T11:00:30.000Z"
   },
   {
     "id": "cmxvdu9rp0003vxeuos8eurnk",
@@ -669,7 +744,7 @@
     "techTags": "",
     "qualityScore": 78,
     "multiSourceCount": 1,
-    "isFeatured": true,
+    "isFeatured": false,
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-12-09T08:00:00.000Z"

@@ -2,51 +2,51 @@
   "swine-poultry": {
     "items": 94,
     "sources": 9,
-    "lastUpdated": "2026-12-21T05:47:06.874Z"
+    "lastUpdated": "2026-12-22T06:52:45.631Z"
   },
   "cattle-sheep": {
     "items": 44,
     "sources": 9,
-    "lastUpdated": "2026-12-21T05:47:06.874Z"
+    "lastUpdated": "2026-12-22T06:52:45.631Z"
   },
   "aquaculture": {
     "items": 123,
     "sources": 2,
-    "lastUpdated": "2026-12-21T05:47:06.874Z"
+    "lastUpdated": "2026-12-22T06:52:45.631Z"
   },
   "field": {
-    "items": 203,
+    "items": 204,
     "sources": 11,
-    "lastUpdated": "2026-12-21T05:47:06.874Z"
+    "lastUpdated": "2026-12-22T06:52:45.631Z"
   },
   "fruit": {
     "items": 45,
     "sources": 10,
-    "lastUpdated": "2026-12-21T05:47:06.874Z"
+    "lastUpdated": "2026-12-22T06:52:45.631Z"
   },
   "horticulture": {
-    "items": 28,
+    "items": 29,
     "sources": 8,
-    "lastUpdated": "2026-12-21T05:47:06.874Z"
+    "lastUpdated": "2026-12-22T06:52:45.631Z"
   },
   "dog-cat": {
     "items": 11,
     "sources": 1,
-    "lastUpdated": "2026-12-21T05:47:06.874Z"
+    "lastUpdated": "2026-12-22T06:52:45.631Z"
   },
   "aquatics": {
     "items": 0,
     "sources": 0,
-    "lastUpdated": "2026-12-21T05:47:06.874Z"
+    "lastUpdated": "2026-12-22T06:52:45.631Z"
   },
   "exotic": {
     "items": 0,
     "sources": 0,
-    "lastUpdated": "2026-12-21T05:47:06.874Z"
+    "lastUpdated": "2026-12-22T06:52:45.631Z"
   },
   "general": {
-    "items": 122,
+    "items": 123,
     "sources": 18,
-    "lastUpdated": "2026-12-21T05:47:06.874Z"
+    "lastUpdated": "2026-12-22T06:52:45.631Z"
   }
 }

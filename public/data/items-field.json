@@ -1,5 +1,30 @@
 [
   {
+    "id": "cmxyccgsg0001biag1hv4nh18",
+    "titleEn": "AgXeed raises €20 million to grow AgBot market share",
+    "titleZh": "AgXeed融资2000万欧元，扩大AgBot市场份额",
+    "summaryZh": "荷兰自主农机厂商AgXeed从Navus、Invest-NL和Astanor获得2000万欧元投资，用于技术创新、国际扩张和提升产能。公司目前在全球20多个国家运行约160台AgBot，预计今年营收接近翻倍。资金还将用于扩展TraXwise软件平台，并推进农机自动化与传感器集成。",
+    "featuredReason": "该新闻反映大田自主农机赛道获得资本加注，AgXeed的AgBot已进入20多国、约160台在运行，并推进TraXwise平台与农具传感器集成，对关注大田无人化作业、农机自动化商业模式及欧洲市场动向的读者具有跟踪价值；但材料未披露估值、具体技术参数和财务细节，实践参考需结合后续报道。",
+    "url": "https://www.futurefarming.com/tech-in-focus/field-robots/agxeed-raises-20-million-to-grow-agbot-market-share/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 75.4,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 44.7,
+    "publishedAt": "2026-12-21T10:23:00.000Z"
+  },
+  {
     "id": "cmxq2ge070011y3eewa97sbf5",
     "titleEn": "Organic rice study aims to boost profitability, resolve challenges",
     "titleZh": "有机水稻研究旨在提升盈利能力并解决生产难题",
@@ -194,7 +219,7 @@
     "techTags": "",
     "qualityScore": 78,
     "multiSourceCount": 1,
-    "isFeatured": true,
+    "isFeatured": false,
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-12-09T08:00:00.000Z"

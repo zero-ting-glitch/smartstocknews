@@ -1,30 +1,55 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "items": [
     {
-      "id": "cmxwupdtz000lly5efuo4y21x",
-      "titleEn": "Watch: From sucklers to dairy in Cork with the help of Lely robots",
-      "titleZh": "科克农场借助Lely机器人从肉牛转向奶牛",
-      "summaryZh": "爱尔兰科克郡Roche家族农场2019年决定从肉牛转向奶牛，2020年成立合伙农场并购入40头青年母牛，安装Lely A5机器人，2021年开始交奶。2024年租用七英里外带Lely A4机器人的地块，现共挤奶140头牛。文章介绍其选择机器人挤奶的原因：地块规模适配、无需新建挤奶厅、三人可兼顾场外工作，并描述ABC放牧与日常管理。",
-      "featuredReason": "该报道以具体农场案例说明机器人挤奶系统在中小规模奶牛场转型中的适配性，涉及从肉牛转奶牛、合伙经营、租赁第二平台、ABC放牧与远程管理，对关注奶牛养殖自动化、家庭农场劳动力安排和新入行者投资路径的读者具有参考价值；但内容为赞助性案例报道，缺乏成本、产奶量、劳动节省等量化数据，适合作为跟踪案例而非直接决策依据。",
-      "url": "https://www.agriland.ie/farming-news/watch-from-sucklers-to-dairy-in-cork-with-the-help-of-lely-robots/",
+      "id": "cmxycch100005biagxj7debp5",
+      "titleEn": "Why the Senate Farm Bill Approval Is an Early Christmas Gift for Horticulture",
+      "titleZh": "参议院通过农业法案，为园艺业送上“提前的圣诞礼物”",
+      "summaryZh": "美国国会以两党支持通过《2026年农业、食品与国家安全法案》，众议院12月11日以376比43、参议院12月18日以88比9通过，法案正等待总统签署。该五年期法案将关键USDA项目延长至2031财年，为温室、苗圃及特种作物种植者建立紧急援助框架，扩大树木援助计划覆盖范围，每年拨款3000万美元用于机械化与自动化研究，并支持特种作物保险、农场信贷和市场开发。",
+      "featuredReason": "该法案为温室、苗圃和特种作物种植者建立了常设紧急援助框架，并每年拨付3000万美元用于机械化与自动化研究，直接回应园艺业在灾害恢复和劳动力短缺方面的核心痛点。法案已获两院通过、等待总统签署，政策落地确定性较高，值得园艺从业者持续跟踪具体实施细则和资金申请窗口。",
+      "url": "https://www.greenhousegrower.com/management/why-the-senate-farm-bill-approval-is-an-early-christmas-gift-for-horticulture/",
       "source": {
-        "name": "Agriland",
-        "nameZh": "爱尔兰农业新闻",
+        "name": "Greenhouse Grower",
+        "nameZh": "温室种植者",
         "tier": "T1.5",
         "sourceType": "行业新闻站"
       },
-      "sourceId": "agriland",
-      "species": "cattle",
-      "category": "livestock",
-      "subcategory": "cattle-sheep",
+      "sourceId": "greenhousegrower",
+      "species": "horticulture",
+      "category": "crop",
+      "subcategory": "horticulture",
       "techTags": "",
-      "qualityScore": 77.6,
+      "qualityScore": 85.2,
+      "multiSourceCount": 1,
+      "isFeatured": true,
+      "isHot": true,
+      "heatScore": 65.3,
+      "publishedAt": "2026-12-21T17:36:49.000Z"
+    },
+    {
+      "id": "cmxyccgsg0001biag1hv4nh18",
+      "titleEn": "AgXeed raises €20 million to grow AgBot market share",
+      "titleZh": "AgXeed融资2000万欧元，扩大AgBot市场份额",
+      "summaryZh": "荷兰自主农机厂商AgXeed从Navus、Invest-NL和Astanor获得2000万欧元投资，用于技术创新、国际扩张和提升产能。公司目前在全球20多个国家运行约160台AgBot，预计今年营收接近翻倍。资金还将用于扩展TraXwise软件平台，并推进农机自动化与传感器集成。",
+      "featuredReason": "该新闻反映大田自主农机赛道获得资本加注，AgXeed的AgBot已进入20多国、约160台在运行，并推进TraXwise平台与农具传感器集成，对关注大田无人化作业、农机自动化商业模式及欧洲市场动向的读者具有跟踪价值；但材料未披露估值、具体技术参数和财务细节，实践参考需结合后续报道。",
+      "url": "https://www.futurefarming.com/tech-in-focus/field-robots/agxeed-raises-20-million-to-grow-agbot-market-share/",
+      "source": {
+        "name": "Future Farming",
+        "nameZh": "未来农业",
+        "tier": "T1",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "futurefarming",
+      "species": "field",
+      "category": "crop",
+      "subcategory": "field",
+      "techTags": "",
+      "qualityScore": 75.4,
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 41.9,
-      "publishedAt": "2026-12-20T06:00:00.000Z"
+      "heatScore": 44.7,
+      "publishedAt": "2026-12-21T10:23:00.000Z"
     }
   ]
 }

@@ -21,7 +21,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 41.9,
+    "heatScore": 0,
     "publishedAt": "2026-12-20T06:00:00.000Z"
   },
   {
@@ -46,7 +46,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 19.8,
+    "heatScore": 0,
     "publishedAt": "2026-12-19T17:00:00.000Z"
   },
   {
@@ -71,7 +71,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 2.8,
+    "heatScore": 0,
     "publishedAt": "2026-12-19T11:00:00.000Z"
   },
   {

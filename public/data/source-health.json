@@ -4,8 +4,8 @@
     "name": "PrecisionAg",
     "status": "ok",
     "itemCount": 10,
-    "lastAttemptAt": "2026-12-21T05:44:12.824Z",
-    "lastSuccessAt": "2026-12-21T05:44:12.824Z",
+    "lastAttemptAt": "2026-12-22T06:46:45.834Z",
+    "lastSuccessAt": "2026-12-22T06:46:45.834Z",
     "error": null
   },
   {
@@ -13,8 +13,8 @@
     "name": "Future Farming",
     "status": "ok",
     "itemCount": 30,
-    "lastAttemptAt": "2026-12-21T05:44:19.534Z",
-    "lastSuccessAt": "2026-12-21T05:44:19.534Z",
+    "lastAttemptAt": "2026-12-22T06:46:52.368Z",
+    "lastSuccessAt": "2026-12-22T06:46:52.368Z",
     "error": null
   },
   {
@@ -22,17 +22,17 @@
     "name": "Greenhouse Grower",
     "status": "ok",
     "itemCount": 10,
-    "lastAttemptAt": "2026-12-21T05:44:21.129Z",
-    "lastSuccessAt": "2026-12-21T05:44:21.129Z",
+    "lastAttemptAt": "2026-12-22T06:46:54.271Z",
+    "lastSuccessAt": "2026-12-22T06:46:54.271Z",
     "error": null
   },
   {
     "id": "freshplaza",
     "name": "Fresh Plaza",
     "status": "ok",
-    "itemCount": 41,
-    "lastAttemptAt": "2026-12-21T05:44:21.220Z",
-    "lastSuccessAt": "2026-12-21T05:44:21.220Z",
+    "itemCount": 44,
+    "lastAttemptAt": "2026-12-22T06:46:54.522Z",
+    "lastSuccessAt": "2026-12-22T06:46:54.522Z",
     "error": null
   },
   {
@@ -40,8 +40,8 @@
     "name": "AgFunderNews",
     "status": "ok",
     "itemCount": 24,
-    "lastAttemptAt": "2026-12-21T05:44:21.498Z",
-    "lastSuccessAt": "2026-12-21T05:44:21.498Z",
+    "lastAttemptAt": "2026-12-22T06:46:55.134Z",
+    "lastSuccessAt": "2026-12-22T06:46:55.134Z",
     "error": null
   },
   {
@@ -49,8 +49,8 @@
     "name": "中国农业农村信息网-智慧农业",
     "status": "ok",
     "itemCount": 10,
-    "lastAttemptAt": "2026-12-21T05:44:27.031Z",
-    "lastSuccessAt": "2026-12-21T05:44:27.031Z",
+    "lastAttemptAt": "2026-12-22T06:47:00.766Z",
+    "lastSuccessAt": "2026-12-22T06:47:00.766Z",
     "error": null
   },
   {
@@ -58,8 +58,8 @@
     "name": "中国农业农村信息网-信息化",
     "status": "empty",
     "itemCount": 0,
-    "lastAttemptAt": "2026-12-21T05:44:29.910Z",
-    "lastSuccessAt": "2026-12-21T05:44:29.910Z",
+    "lastAttemptAt": "2026-12-22T06:47:03.183Z",
+    "lastSuccessAt": "2026-12-22T06:47:03.183Z",
     "error": null
   },
   {
@@ -67,17 +67,17 @@
     "name": "Global Ag Tech Initiative",
     "status": "ok",
     "itemCount": 10,
-    "lastAttemptAt": "2026-12-21T05:44:30.540Z",
-    "lastSuccessAt": "2026-12-21T05:44:30.540Z",
+    "lastAttemptAt": "2026-12-22T06:47:03.659Z",
+    "lastSuccessAt": "2026-12-22T06:47:03.659Z",
     "error": null
   },
   {
     "id": "agripulse",
     "name": "Agri-Pulse",
     "status": "ok",
-    "itemCount": 8,
-    "lastAttemptAt": "2026-12-21T05:44:30.639Z",
-    "lastSuccessAt": "2026-12-21T05:44:30.639Z",
+    "itemCount": 7,
+    "lastAttemptAt": "2026-12-22T06:47:03.811Z",
+    "lastSuccessAt": "2026-12-22T06:47:03.811Z",
     "error": null
   },
   {
@@ -85,8 +85,8 @@
     "name": "National Hog Farmer",
     "status": "ok",
     "itemCount": 50,
-    "lastAttemptAt": "2026-12-21T05:44:36.332Z",
-    "lastSuccessAt": "2026-12-21T05:44:36.332Z",
+    "lastAttemptAt": "2026-12-22T06:47:09.900Z",
+    "lastSuccessAt": "2026-12-22T06:47:09.900Z",
     "error": null
   },
   {
@@ -94,8 +94,8 @@
     "name": "Pork.org",
     "status": "empty",
     "itemCount": 0,
-    "lastAttemptAt": "2026-12-21T05:44:36.765Z",
-    "lastSuccessAt": "2026-12-21T05:44:36.765Z",
+    "lastAttemptAt": "2026-12-22T06:47:11.206Z",
+    "lastSuccessAt": "2026-12-22T06:47:11.206Z",
     "error": null
   },
   {
@@ -103,8 +103,8 @@
     "name": "Beef Magazine",
     "status": "ok",
     "itemCount": 50,
-    "lastAttemptAt": "2026-12-21T05:44:36.825Z",
-    "lastSuccessAt": "2026-12-21T05:44:36.825Z",
+    "lastAttemptAt": "2026-12-22T06:47:11.356Z",
+    "lastSuccessAt": "2026-12-22T06:47:11.356Z",
     "error": null
   },
   {
@@ -112,8 +112,8 @@
     "name": "Poultry Times",
     "status": "ok",
     "itemCount": 10,
-    "lastAttemptAt": "2026-12-21T05:44:37.250Z",
-    "lastSuccessAt": "2026-12-21T05:44:37.250Z",
+    "lastAttemptAt": "2026-12-22T06:47:12.067Z",
+    "lastSuccessAt": "2026-12-22T06:47:12.067Z",
     "error": null
   },
   {
@@ -121,8 +121,8 @@
     "name": "MEAT+POULTRY",
     "status": "ok",
     "itemCount": 30,
-    "lastAttemptAt": "2026-12-21T05:44:37.375Z",
-    "lastSuccessAt": "2026-12-21T05:44:37.375Z",
+    "lastAttemptAt": "2026-12-22T06:47:12.431Z",
+    "lastSuccessAt": "2026-12-22T06:47:12.431Z",
     "error": null
   },
   {
@@ -130,17 +130,17 @@
     "name": "Feedstuffs",
     "status": "error",
     "itemCount": 0,
-    "lastAttemptAt": "2026-12-21T05:44:37.511Z",
+    "lastAttemptAt": "2026-12-22T06:47:12.788Z",
     "lastSuccessAt": null,
-    "error": "RSS 与浏览器回退均失败: Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: v"
+    "error": "RSS 与浏览器回退均失败: Non-whitespace before first tag.\nLine: 0\nColumn: 1\nChar: G"
   },
   {
     "id": "thepigsite",
     "name": "The Pig Site",
     "status": "ok",
     "itemCount": 500,
-    "lastAttemptAt": "2026-12-21T05:44:42.745Z",
-    "lastSuccessAt": "2026-12-21T05:44:42.745Z",
+    "lastAttemptAt": "2026-12-22T06:47:19.134Z",
+    "lastSuccessAt": "2026-12-22T06:47:19.134Z",
     "error": null
   },
   {
@@ -148,8 +148,8 @@
     "name": "The Cattle Site",
     "status": "ok",
     "itemCount": 500,
-    "lastAttemptAt": "2026-12-21T05:44:43.649Z",
-    "lastSuccessAt": "2026-12-21T05:44:43.649Z",
+    "lastAttemptAt": "2026-12-22T06:47:20.939Z",
+    "lastSuccessAt": "2026-12-22T06:47:20.939Z",
     "error": null
   },
   {
@@ -157,8 +157,8 @@
     "name": "The Poultry Site",
     "status": "ok",
     "itemCount": 500,
-    "lastAttemptAt": "2026-12-21T05:44:44.535Z",
-    "lastSuccessAt": "2026-12-21T05:44:44.535Z",
+    "lastAttemptAt": "2026-12-22T06:47:22.032Z",
+    "lastSuccessAt": "2026-12-22T06:47:22.032Z",
     "error": null
   },
   {
@@ -166,17 +166,17 @@
     "name": "Pig Progress",
     "status": "ok",
     "itemCount": 26,
-    "lastAttemptAt": "2026-12-21T05:44:45.386Z",
-    "lastSuccessAt": "2026-12-21T05:44:45.386Z",
+    "lastAttemptAt": "2026-12-22T06:47:22.918Z",
+    "lastSuccessAt": "2026-12-22T06:47:22.918Z",
     "error": null
   },
   {
     "id": "poultryworld",
     "name": "Poultry World",
     "status": "ok",
-    "itemCount": 28,
-    "lastAttemptAt": "2026-12-21T05:44:51.605Z",
-    "lastSuccessAt": "2026-12-21T05:44:51.605Z",
+    "itemCount": 27,
+    "lastAttemptAt": "2026-12-22T06:47:29.704Z",
+    "lastSuccessAt": "2026-12-22T06:47:29.704Z",
     "error": null
   },
   {
@@ -184,8 +184,8 @@
     "name": "Nedap Livestock Management",
     "status": "ok",
     "itemCount": 1,
-    "lastAttemptAt": "2026-12-21T05:44:57.471Z",
-    "lastSuccessAt": "2026-12-21T05:44:57.471Z",
+    "lastAttemptAt": "2026-12-22T06:47:35.940Z",
+    "lastSuccessAt": "2026-12-22T06:47:35.940Z",
     "error": null
   },
   {
@@ -193,8 +193,8 @@
     "name": "Lely",
     "status": "ok",
     "itemCount": 34,
-    "lastAttemptAt": "2026-12-21T05:44:58.515Z",
-    "lastSuccessAt": "2026-12-21T05:44:58.515Z",
+    "lastAttemptAt": "2026-12-22T06:47:38.214Z",
+    "lastSuccessAt": "2026-12-22T06:47:38.214Z",
     "error": null
   },
   {
@@ -202,8 +202,8 @@
     "name": "DeLaval",
     "status": "empty",
     "itemCount": 0,
-    "lastAttemptAt": "2026-12-21T05:44:58.930Z",
-    "lastSuccessAt": "2026-12-21T05:44:58.930Z",
+    "lastAttemptAt": "2026-12-22T06:47:38.437Z",
+    "lastSuccessAt": "2026-12-22T06:47:38.437Z",
     "error": null
   },
   {
@@ -211,8 +211,8 @@
     "name": "中国畜牧业协会",
     "status": "empty",
     "itemCount": 0,
-    "lastAttemptAt": "2026-12-21T05:45:01.457Z",
-    "lastSuccessAt": "2026-12-21T05:45:01.457Z",
+    "lastAttemptAt": "2026-12-22T06:47:38.960Z",
+    "lastSuccessAt": "2026-12-22T06:47:38.960Z",
     "error": null
   },
   {
@@ -220,8 +220,8 @@
     "name": "中科智牧",
     "status": "empty",
     "itemCount": 0,
-    "lastAttemptAt": "2026-12-21T05:45:03.421Z",
-    "lastSuccessAt": "2026-12-21T05:45:03.421Z",
+    "lastAttemptAt": "2026-12-22T06:47:40.729Z",
+    "lastSuccessAt": "2026-12-22T06:47:40.729Z",
     "error": null
   },
   {
@@ -229,26 +229,26 @@
     "name": "精讯畅通",
     "status": "ok",
     "itemCount": 32,
-    "lastAttemptAt": "2026-12-21T05:45:04.568Z",
-    "lastSuccessAt": "2026-12-21T05:45:04.568Z",
+    "lastAttemptAt": "2026-12-22T06:47:41.532Z",
+    "lastSuccessAt": "2026-12-22T06:47:41.532Z",
     "error": null
   },
   {
     "id": "agrivi",
     "name": "AGRIVI",
-    "status": "empty",
+    "status": "error",
     "itemCount": 0,
-    "lastAttemptAt": "2026-12-21T05:45:07.837Z",
-    "lastSuccessAt": "2026-12-21T05:45:07.837Z",
-    "error": null
+    "lastAttemptAt": "2026-12-22T06:47:44.357Z",
+    "lastSuccessAt": null,
+    "error": "RSS 与浏览器回退均失败: Feed not recognized as RSS 1 or 2."
   },
   {
     "id": "agritechnz",
     "name": "AgriTech New Zealand",
     "status": "ok",
     "itemCount": 12,
-    "lastAttemptAt": "2026-12-21T05:45:13.437Z",
-    "lastSuccessAt": "2026-12-21T05:45:13.437Z",
+    "lastAttemptAt": "2026-12-22T06:47:50.125Z",
+    "lastSuccessAt": "2026-12-22T06:47:50.125Z",
     "error": null
   },
   {
@@ -256,8 +256,8 @@
     "name": "Agriland",
     "status": "ok",
     "itemCount": 80,
-    "lastAttemptAt": "2026-12-21T05:45:15.812Z",
-    "lastSuccessAt": "2026-12-21T05:45:15.812Z",
+    "lastAttemptAt": "2026-12-22T06:47:53.119Z",
+    "lastSuccessAt": "2026-12-22T06:47:53.119Z",
     "error": null
   },
   {
@@ -265,8 +265,8 @@
     "name": "Farm Progress",
     "status": "ok",
     "itemCount": 50,
-    "lastAttemptAt": "2026-12-21T05:45:17.709Z",
-    "lastSuccessAt": "2026-12-21T05:45:17.709Z",
+    "lastAttemptAt": "2026-12-22T06:47:55.313Z",
+    "lastSuccessAt": "2026-12-22T06:47:55.313Z",
     "error": null
   },
   {
@@ -274,17 +274,17 @@
     "name": "Vertical Farm Daily",
     "status": "ok",
     "itemCount": 11,
-    "lastAttemptAt": "2026-12-21T05:45:18.066Z",
-    "lastSuccessAt": "2026-12-21T05:45:18.066Z",
+    "lastAttemptAt": "2026-12-22T06:47:56.512Z",
+    "lastSuccessAt": "2026-12-22T06:47:56.512Z",
     "error": null
   },
   {
     "id": "hortidaily",
     "name": "HortiDaily",
     "status": "ok",
-    "itemCount": 27,
-    "lastAttemptAt": "2026-12-21T05:45:18.490Z",
-    "lastSuccessAt": "2026-12-21T05:45:18.490Z",
+    "itemCount": 28,
+    "lastAttemptAt": "2026-12-22T06:47:56.972Z",
+    "lastSuccessAt": "2026-12-22T06:47:56.972Z",
     "error": null
   },
   {
@@ -337,8 +337,8 @@
     "name": "TechCrunch Pet Tech",
     "status": "ok",
     "itemCount": 16,
-    "lastAttemptAt": "2026-12-21T05:45:18.799Z",
-    "lastSuccessAt": "2026-12-21T05:45:18.799Z",
+    "lastAttemptAt": "2026-12-22T06:47:57.609Z",
+    "lastSuccessAt": "2026-12-22T06:47:57.609Z",
     "error": null
   },
   {
@@ -346,8 +346,8 @@
     "name": "Petfood Industry",
     "status": "ok",
     "itemCount": 10,
-    "lastAttemptAt": "2026-12-21T05:45:19.417Z",
-    "lastSuccessAt": "2026-12-21T05:45:19.417Z",
+    "lastAttemptAt": "2026-12-22T06:47:58.414Z",
+    "lastSuccessAt": "2026-12-22T06:47:58.414Z",
     "error": null
   }
 ]
