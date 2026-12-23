@@ -1,5 +1,80 @@
 [
   {
+    "id": "cmxzq9p2y00034yeu1el3vh2f",
+    "titleEn": "Lemken puts IC Weeder AI hoe on hold",
+    "titleZh": "Lemken暂停IC Weeder AI智能除草机生产",
+    "summaryZh": "德国农机厂商Lemken已将锄草机和精密齿式除草机生产从荷兰迁至德国阿尔彭，同时暂停了可识别作物行内杂草的IC Weeder AI生产。原因是行内除草机需求骤降：作业速度仅2-3公里/小时、产能有限，补贴取消，大田投资意愿低迷，且新技术进入该细分市场。Lemken仍在荷兰研发其继任技术，细节尚未公开。",
+    "featuredReason": "该消息反映了大田智能除草装备从“AI行内识别”路线阶段性退潮的现实：作业效率、补贴退坡与投资意愿共同压制需求，同时厂商转向下一代技术。对关注精准农业、机械除草与农机产业动向的读者具有跟踪价值，但材料仅为一则简讯，缺少技术细节与市场数据，适合作为行业趋势线索而非深度分析依据。",
+    "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/lemken-puts-ic-weeder-ai-hoe-on-hold/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 69,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 68.8,
+    "publishedAt": "2026-12-23T06:00:00.000Z"
+  },
+  {
+    "id": "cmxzq9p3300054yeupwln6pcb",
+    "titleEn": "Is your field robot available in 2027? Get it listed in Future Farming’s Buyers’ Guide",
+    "titleZh": "你的田间机器人2027年能买到吗？快来列入Future Farming买家指南",
+    "summaryZh": "Future Farming正在征集将于2027年可购买或租赁的农业田间机器人，纳入其第七版国际田间机器人买家指南。指南涵盖采收机器人、专用机器人（除草、喷药、巡田监测）以及多功能机器人和自主牵引单元三大类，目前收录70多款产品，帮助农户和承包商比较性能、规格、作业能力与价格。仅限商业化产品，原型和研究项目不收录，但可向编辑部提供线索。",
+    "featuredReason": "该新闻本身是买家指南的征集公告，信息量有限、新颖性不高，但它是目前唯一专门针对商业化露天田间机器人的国际买家指南，收录70多款产品，对跟踪农业机器人商业化进程、了解采收/专用/多功能三类产品格局具有持续参考价值，适合作为行业跟踪线索。",
+    "url": "https://www.futurefarming.com/tech-in-focus/field-robots/is-your-field-robot-available-in-2027-get-it-listed-in-future-farming-s-buyers-guide/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 69.4,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 45.5,
+    "publishedAt": "2026-12-22T14:13:34.000Z"
+  },
+  {
+    "id": "cmxzqb6f0001n4yeuf9rld5em",
+    "titleEn": "11 ways to use artificial intelligence on the farm",
+    "titleZh": "农场应用人工智能的11种方式",
+    "summaryZh": "威斯康星州农民丹尼斯·伦德自6月起使用ChatGPT，每月支付50美元购买两个商业账户，称已节省约15万美元。他用AI审查合同、优化电子表格、管理发票、采购零件、辅助维修、分析市场、调整粮仓管理、制作个性化地图等，并提醒需核实AI信息。",
+    "featuredReason": "该报道以具体农户案例呈现AI在农场管理中的多种落地场景，涵盖合同审查、财务、采购、维修、市场分析等，实践价值高，适合作为智慧农业AI应用跟踪素材；但为单一农户经验分享，效果数据未经独立验证，需谨慎看待。",
+    "url": "https://www.farmprogress.com/technology/11-ways-to-use-artificial-intelligence-on-the-farm",
+    "source": {
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "farmprogress",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 85.4,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "heatScore": 52.2,
+    "publishedAt": "2026-12-22T08:00:00.000Z"
+  },
+  {
     "id": "cmxyccgsg0001biag1hv4nh18",
     "titleEn": "AgXeed raises €20 million to grow AgBot market share",
     "titleZh": "AgXeed融资2000万欧元，扩大AgBot市场份额",
@@ -21,7 +96,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 44.7,
+    "heatScore": 9.7,
     "publishedAt": "2026-12-21T10:23:00.000Z"
   },
   {
@@ -269,7 +344,7 @@
     "techTags": "",
     "qualityScore": 78.4,
     "multiSourceCount": 1,
-    "isFeatured": true,
+    "isFeatured": false,
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-12-04T08:00:00.000Z"

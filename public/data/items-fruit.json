@@ -1,5 +1,55 @@
 [
   {
+    "id": "cmxzq9p2s00014yeul768oenn",
+    "titleEn": "Far more uniformity in the orchard with precision technology",
+    "titleZh": "精准技术助力果园实现更高均匀度",
+    "summaryZh": "荷兰兰德韦克水果研究中心于2026年12月9日举办精准水果种植主题日，果农了解精准技术最新进展、同行经验及智能技术如何提升收益。活动由NPPL+R与NXTGEN Hightech组织，荷兰果农组织（NFO）和Fruitvooruit.nl合作参与。材料仅含活动预告与一张喷雾机图片，未提供具体技术细节或数据。",
+    "featuredReason": "该材料为活动预告，信息量有限，缺乏具体技术方案、试验数据或经济效益分析，但精准果园管理是果蔬种植智能化的重要方向，适合作为后续跟踪该主题日成果与技术落地的线索。",
+    "url": "https://www.futurefarming.com/smart-farming/far-more-uniformity-in-the-orchard-with-precision-technology/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "fruit",
+    "category": "crop",
+    "subcategory": "fruit",
+    "techTags": "",
+    "qualityScore": 54,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 53.8,
+    "publishedAt": "2026-12-23T06:00:00.000Z"
+  },
+  {
+    "id": "cmxzq9ul500074yeuqtwv0g08",
+    "titleEn": "Deere paid $251m for crop intelligence startup Orchard Robotics, filing shows",
+    "titleZh": "迪尔2.51亿美元收购果园机器人公司Orchard Robotics",
+    "summaryZh": "迪尔公司年报披露，其于11月19日以约2.51亿美元（扣除所获现金）收购农业AI初创公司Orchard Robotics（运营名Orchard AI）。该公司2022年成立于旧金山，其AI摄像头可安装于农机上，对果树和藤蔓进行全季扫描，为果园和葡萄园种植者提供产量预估、果实计数及大小颜色数据。交易后Orchard将并入迪尔小型农业与草坪业务板块。",
+    "featuredReason": "该交易是大型农机巨头在果园AI感知与产量预估领域的重要并购，金额约为标的融资额的10倍，显示精准农业数据采集正从大田向高价值果蔬园艺场景延伸，值得跟踪其技术整合与商业化落地。",
+    "url": "https://agfundernews.com/deere-paid-251m-for-crop-intelligence-startup-orchard-robotics-filing-shows",
+    "source": {
+      "name": "AgFunderNews",
+      "nameZh": "农业科技投",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "agfundernews",
+    "species": "fruit",
+    "category": "crop",
+    "subcategory": "fruit",
+    "techTags": "",
+    "qualityScore": 83,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-12-18T21:54:40.000Z"
+  },
+  {
     "id": "cmxj4kkwt003l3vmftbdo9fov",
     "titleEn": "Inside the AI vision tech reshaping farming",
     "titleZh": "重塑农业的AI视觉技术",

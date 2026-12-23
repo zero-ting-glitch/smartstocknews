@@ -1,5 +1,30 @@
 [
   {
+    "id": "cmxzqb5p6001h4yeu3pwavqfs",
+    "titleEn": "EFSA review upholds previous conclusion about Bovaer",
+    "titleZh": "EFSA复审维持Bovaer安全性结论，建议加强上市后监测",
+    "summaryZh": "欧洲食品安全局（EFSA）应欧盟委员会要求，对甲烷减排饲料添加剂3-硝基氧丙醇（Bovaer）进行复审，维持其按推荐用量对奶牛及繁殖母牛安全的原有结论。此前丹麦约四分之一使用该添加剂的奶牛场报告消化和代谢紊乱症状。EFSA指出部分研究显示3-NOP可能降低干物质采食量，甚至影响增重或产奶量，但效应不一致，且现有研究证据价值有限。EFSA建议实施上市后监测计划，重点关注长期使用对动物生产性能、繁殖、健康、行为和福利的潜在影响。丹麦奶农协会对此表示“深感失望”。",
+    "featuredReason": "该报道涉及欧盟对甲烷减排饲料添加剂Bovaer安全性的最新监管复审，直接关系奶牛养殖业的减排合规、动物健康与饲料选择，具有较高的行业相关性和政策重要性。EFSA维持安全结论但建议上市后监测，丹麦奶农协会表达不满，显示科学评估与农场实践之间仍存分歧，值得持续跟踪后续欧盟授权决定及监测计划落地情况。",
+    "url": "https://www.agriland.ie/farming-news/efsa-review-confirms-bovaers-safety-recommends-further-monitoring/",
+    "source": {
+      "name": "Agriland",
+      "nameZh": "爱尔兰农业新闻",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "agriland",
+    "species": "cattle",
+    "category": "livestock",
+    "subcategory": "cattle-sheep",
+    "techTags": "",
+    "qualityScore": 74.6,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 49.6,
+    "publishedAt": "2026-12-22T13:30:18.000Z"
+  },
+  {
     "id": "cmxwupdtz000lly5efuo4y21x",
     "titleEn": "Watch: From sucklers to dairy in Cork with the help of Lely robots",
     "titleZh": "科克农场借助Lely机器人从肉牛转向奶牛",
