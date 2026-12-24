@@ -950,6 +950,31 @@
     "publishedAt": "2026-11-09T14:34:29.000Z"
   },
   {
+    "id": "cmy16jwg60001txf6em47ahsa",
+    "titleEn": "BBLeap launches LeapEye camera system",
+    "titleZh": "BBLeap推出LeapEye相机系统",
+    "summaryZh": "BBLeap在原有PWM精准喷嘴基础上推出LeapEye相机系统，可进行树木、花和果实检测，支持实时精准喷洒或生成作业地图。该系统通过RGB、深度和红外图像按需调节每个喷嘴的输出，据称可节省高达30%的植保产品。相机图像还可用于优化苹果和梨的花果检测基础模型。荷兰已有约50台果园喷雾机采用BBLeap PWM喷嘴，其中7台配备LeapEye相机。",
+    "featuredReason": "该新闻展示了精准喷洒从“按地图”向“实时感知+按需施药”的升级路径，对果园植保减量增效具有直接参考价值；LeapEye与PWM喷嘴、LeapSpace平台的闭环整合，以及可节省高达30%植保产品的数据，值得果蔬种植者和农机改装服务商持续跟踪。",
+    "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/bbleap-launches-leapeye-camera-system/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "fruit",
+    "category": "crop",
+    "subcategory": "fruit",
+    "techTags": "",
+    "qualityScore": 86.6,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "heatScore": 57.3,
+    "publishedAt": "2026-12-23T11:00:00.000Z"
+  },
+  {
     "id": "cmrvh8b91000x94umctokkb9u",
     "titleEn": "又一大模型公司杀入农业！零一万物联手正大集团合资，要用AI接管蛋鸡养殖场",
     "titleZh": "又一大模型公司杀入农业！零一万物联手正大集团合资，要用AI接管蛋鸡养殖场",
@@ -1221,7 +1246,7 @@
     "multiSourceCount": 1,
     "isFeatured": true,
     "isHot": true,
-    "heatScore": 52.2,
+    "heatScore": 15.6,
     "publishedAt": "2026-12-22T08:00:00.000Z"
   },
   {
@@ -1245,8 +1270,8 @@
     "qualityScore": 85.2,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
-    "heatScore": 30.4,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-12-21T17:36:49.000Z"
   },
   {
@@ -2096,7 +2121,7 @@
     "multiSourceCount": 1,
     "isFeatured": true,
     "isHot": true,
-    "heatScore": 82.8,
+    "heatScore": 46.2,
     "publishedAt": "2026-12-23T06:00:00.099Z"
   },
   {

@@ -1,0 +1,40 @@
+{
+  "id": "cmy16jwg60001txf6em47ahsa",
+  "titleEn": "BBLeap launches LeapEye camera system",
+  "titleZh": "BBLeap推出LeapEye相机系统",
+  "summaryZh": "BBLeap在原有PWM精准喷嘴基础上推出LeapEye相机系统，可进行树木、花和果实检测，支持实时精准喷洒或生成作业地图。该系统通过RGB、深度和红外图像按需调节每个喷嘴的输出，据称可节省高达30%的植保产品。相机图像还可用于优化苹果和梨的花果检测基础模型。荷兰已有约50台果园喷雾机采用BBLeap PWM喷嘴，其中7台配备LeapEye相机。",
+  "featuredReason": "该新闻展示了精准喷洒从“按地图”向“实时感知+按需施药”的升级路径，对果园植保减量增效具有直接参考价值；LeapEye与PWM喷嘴、LeapSpace平台的闭环整合，以及可节省高达30%植保产品的数据，值得果蔬种植者和农机改装服务商持续跟踪。",
+  "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/bbleap-launches-leapeye-camera-system/",
+  "source": {
+    "name": "Future Farming",
+    "nameZh": "未来农业",
+    "tier": "T1",
+    "sourceType": "行业新闻站"
+  },
+  "sourceId": "futurefarming",
+  "species": "fruit",
+  "category": "crop",
+  "subcategory": "fruit",
+  "techTags": "",
+  "qualityScore": 86.6,
+  "multiSourceCount": 1,
+  "isFeatured": true,
+  "isHot": true,
+  "heatScore": 57.3,
+  "publishedAt": "2026-12-23T11:00:00.000Z",
+  "contentFull": "BBLeap launches LeapEye camera system\n\n 23-12 | Weed/Pest control | News\n\nLinkedInFacebookXWhatsAppPrint\n\nAn orchard sprayer with BBLeap PWM nozzles and LeapEye cameras. Photo: Peter Roek\n\nBBLeap has long been known for its PWM nozzles that deliver spray liquid ‘to measure’. Now the company is adding a camera system for real-time or task-map-based precision spraying.\n\n“We can convert any existing sprayer into a PWM precision sprayer,” Koen Voordendag of BBLeap said at the precision fruit growing event at FRC Randwijk in the Netherlands. With PWM, the volume of liquid delivered to each individual nozzle is adjusted to the conditions – tailor-made, in other words. The working pressure at the nozzle always stays constant, so droplet size and spray pattern do not change either. During the conversion, each nozzle is fitted with a fast-acting open/close solenoid valve, and a control computer (the LeapBox) controls the individual valves. The task map needed for tree-specific spraying – from Agromanager or the Treescout – is imported into BBLeap’s platform (LeapSpace) and sent from there to the control unit on the sprayer (LeapMap), without the need for a USB stick.\n\nReal time or task map\n\nNew is the camera system on the sprayer (LeapEye) for tree, blossom and fruit detection. This information (RGB, depth images and infrared) can be used for real-time precision spraying or to create task maps. In the first case, the information is used directly to control each individual nozzle. In the second case, it is sent to the LeapSpace platform as an ‘as-detected’ map. This gives an overview of the entire orchard and is created anew every time the sprayer drives through the plot. That information can then be converted into a task map. The LeapSpace platform also lets growers view all detection data, task maps and spraying results.\n\nA view of the blossom detection by the LeapEye camera system. Photo: Peter RoekCurrent conditions\n\nWith both working methods (real-time spraying or with a task map), the output per nozzle is adjusted to the current conditions. For example, nothing is sprayed for a moment where there are gaps in the tree row, and if the number of blossom clusters varies within one and the same tree, the output per nozzle can be adjusted. According to BBLeap product specialist Koen Voordendag, this can save up to 30% more crop protection product. A single-row sprayer needs two LeapEye cameras; a three-row sprayer needs six.\n\nOwn images improve the model\n\nThe images taken by LeapEye can also be used in LeapSpace to optimise the base models for blossom and fruit detection in apples and pears. Voordendag: “Because every orchard and variety is different, the images actually collected can sometimes differ somewhat from those in the base models. With the LeapEye images, growers can optimise the base models for their own orchard or specific variety.” In the Netherlands, around 50 new or converted orchard sprayers are running with BBLeap PWM nozzles, 7 of which are also equipped with LeapEye cameras.\n\nThis article was first published by Proeftuin Precisielandbouw.\n\nJoin 17,000+ subscribers\n\nSubscribe to our newsletter to stay updated about all the need-to-know content in the agricultural sector, two times a week.\n\n \n\n\"*\" indicates required fields\n\n \n\nLinkedInFacebookXWhatsAppPrint\n\n \n\n Joost Stallen arable writer for GF Actueel\n\nMore about\n\ncamera technology\n\ncrop protection\n\nprecision spraying\n\ntask maps\n\nad\n\nLEARN MORE\n\nRelated articles\n\n03-12 | \n News\n\nChinese Ironbull spot sprayer heads for the Netherlands and Germany\n\n02-12 | \n News\n\nAgrivaux equips Metis hoes with camera-guided InRow technology\n\nPremium\n\n26-11 | \n Article\n\nFour closed transfer systems tested for safer chemical handling when filling sprayers\n\nPremium\n\n26-11 | \n Article\n\nFour closed transfer systems for sprayers: a test report for each model\n\n \n\n Buyers guides & Catalogues\n\n \n\n Subscribe to our YouTube channel",
+  "translationZh": "BBLeap长期以来以其PWM喷嘴而闻名，该喷嘴能够“按需”输送喷洒液。如今，该公司新增了一套相机系统，用于实时或基于作业地图的精准喷洒。\n\n“我们可以将任何现有喷雾机改造为PWM精准喷雾机，”BBLeap的Koen Voordendag在荷兰FRC Randwijk举办的精准果树种植活动上表示。借助PWM，输送到每个单独喷嘴的液体量会根据条件进行调整——换言之，即量身定制。喷嘴处的工作压力始终保持恒定，因此液滴大小和喷雾模式也不会改变。在改造过程中，每个喷嘴都配备一个快速开/关电磁阀，控制计算机（LeapBox）控制各个阀门。树木特定喷洒所需的作业地图——来自Agromanager或Treescout——被导入BBLeap的平台（LeapSpace），并从那里发送到喷雾机上的控制单元（LeapMap），无需使用U盘。\n\n**实时或作业地图**\n\n新推出的是喷雾机上的相机系统（LeapEye），用于树木、花和果实检测。这些信息（RGB、深度图像和红外）可用于实时精准喷洒或创建作业地图。在第一种情况下，信息直接用于控制每个单独喷嘴。在第二种情况下，信息作为“检测原样”地图发送到LeapSpace平台。这提供了整个果园的概览，并且每次喷雾机驶过地块时都会重新创建。然后该信息可以转换为作业地图。LeapSpace平台还允许种植者查看所有检测数据、作业地图和喷洒结果。\n\n**当前条件**\n\n无论采用哪种工作方式（实时喷洒或使用作业地图），每个喷嘴的输出都会根据当前条件进行调整。例如，树行间隙处暂时不喷洒；如果同一棵树内的花簇数量不同，则可以调整每个喷嘴的输出。据BBLeap产品专家Koen Voordendag称，这可节省高达30%的植保产品。单行喷雾机需要两台LeapEye相机；三行喷雾机需要六台。\n\n**自有图像改进模型**\n\nLeapEye拍摄的图像还可以在LeapSpace中用于优化苹果和梨的花和果实检测基础模型。Voordendag表示：“因为每个果园和品种都不同，实际收集的图像有时可能与基础模型中的图像有所不同。借助LeapEye图像，种植者可以针对自己的果园或特定品种优化基础模型。”在荷兰，约有50台新的或改造的果园喷雾机运行着BBLeap PWM喷嘴，其中7台还配备了LeapEye相机。\n\n本文最初由Proeftuin Precisielandbouw发表。",
+  "images": [
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_750,h_500/https://www.futurefarming.com/app/uploads/2026/12/bbleap-leapeye-orchard-sprayer.jpg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_750,h_500/https://www.futurefarming.com/app/uploads/2026/12/bbleap-leapeye-blossom-detection.jpg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_272,h_272/https://www.futurefarming.com/app/uploads/2021/02/Joost-Stallen.jpg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/12/117-crop-resize-2000-resize-2000-389x260.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/12/agrivaux-metis-inrow-resize-2000-389x260.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/11/Winner-1-389x260.jpg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/11/Winner-2-1-389x260.jpg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_818,h_619/https://www.futurefarming.com/app/uploads/2025/02/DG-Do-you-want-to-know-whats-happening-2.png"
+  ],
+  "author": "Joost Stallen",
+  "contentHtml": "BBLeap has long been known for its PWM nozzles that deliver spray liquid ‘to measure’. Now the company is adding a camera system for real-time or task-map-based precision spraying.",
+  "scrapeMethod": "web_scrape"
+}

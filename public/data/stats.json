@@ -1,24 +1,24 @@
 {
   "sources": 39,
-  "items": 680,
-  "featured": 158,
+  "items": 682,
+  "featured": 159,
   "hot": 3,
-  "lastUpdated": "2026-12-23T06:09:29.802Z",
+  "lastUpdated": "2026-12-24T06:31:45.559Z",
   "domains": {
     "livestock": {
       "items": 263,
       "featured": 54
     },
     "crop": {
-      "items": 283,
-      "featured": 73
+      "items": 284,
+      "featured": 74
     },
     "companion": {
       "items": 11,
       "featured": 1
     },
     "aggtech": {
-      "items": 123,
+      "items": 124,
       "featured": 30
     }
   }

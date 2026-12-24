@@ -1,5 +1,30 @@
 [
   {
+    "id": "cmy16jwg60001txf6em47ahsa",
+    "titleEn": "BBLeap launches LeapEye camera system",
+    "titleZh": "BBLeap推出LeapEye相机系统",
+    "summaryZh": "BBLeap在原有PWM精准喷嘴基础上推出LeapEye相机系统，可进行树木、花和果实检测，支持实时精准喷洒或生成作业地图。该系统通过RGB、深度和红外图像按需调节每个喷嘴的输出，据称可节省高达30%的植保产品。相机图像还可用于优化苹果和梨的花果检测基础模型。荷兰已有约50台果园喷雾机采用BBLeap PWM喷嘴，其中7台配备LeapEye相机。",
+    "featuredReason": "该新闻展示了精准喷洒从“按地图”向“实时感知+按需施药”的升级路径，对果园植保减量增效具有直接参考价值；LeapEye与PWM喷嘴、LeapSpace平台的闭环整合，以及可节省高达30%植保产品的数据，值得果蔬种植者和农机改装服务商持续跟踪。",
+    "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/bbleap-launches-leapeye-camera-system/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "fruit",
+    "category": "crop",
+    "subcategory": "fruit",
+    "techTags": "",
+    "qualityScore": 86.6,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "heatScore": 57.3,
+    "publishedAt": "2026-12-23T11:00:00.000Z"
+  },
+  {
     "id": "cmxzqaic200134yeuzz0rpbrq",
     "titleEn": "Dec 23ArticlePig ProgressBig Brother is watching every gilt and sowSows in good body condition are essential for optimal piglet production. At EuroTier 2026, held in November, several technologies were on show that detect whether sows are getting too fat or too thin – and adjust their feed rations accordingly.\n\nIn the future, monitoring sow body condition will increasingly become an automated and continuous process. Weighing scales have been used for this purpose for several years. Recently, various camera and sensor systems have also entered the market to assess sow condition automatically. That trend was clearly visible at EuroTier 2026.\n\nMost of the camera systems work in a similar way. A camera captur...",
     "titleZh": "“老大哥”正盯着每一头后备母猪和经产母猪",
@@ -21,7 +46,7 @@
     "multiSourceCount": 1,
     "isFeatured": true,
     "isHot": true,
-    "heatScore": 82.8,
+    "heatScore": 46.2,
     "publishedAt": "2026-12-23T06:00:00.099Z"
   },
   {
@@ -46,7 +71,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 53.8,
+    "heatScore": 17.2,
     "publishedAt": "2026-12-23T06:00:00.000Z"
   },
   {
@@ -71,7 +96,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 68.8,
+    "heatScore": 32.2,
     "publishedAt": "2026-12-23T06:00:00.000Z"
   },
   {
@@ -96,7 +121,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 45.5,
+    "heatScore": 8.9,
     "publishedAt": "2026-12-22T14:13:34.000Z"
   },
   {
@@ -121,7 +146,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 49.6,
+    "heatScore": 13.1,
     "publishedAt": "2026-12-22T13:30:18.000Z"
   },
   {
@@ -146,7 +171,7 @@
     "multiSourceCount": 1,
     "isFeatured": true,
     "isHot": true,
-    "heatScore": 52.2,
+    "heatScore": 15.6,
     "publishedAt": "2026-12-22T08:00:00.000Z"
   },
   {
@@ -170,9 +195,34 @@
     "qualityScore": 85.2,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
-    "heatScore": 30.4,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-12-21T17:36:49.000Z"
+  },
+  {
+    "id": "cmy16k1zi0005txf6e8ujwmir",
+    "titleEn": "🎥 The AgFunderNews festive roundtable: Food fights, virtual fences and the road to 2027",
+    "titleZh": "AgFunderNews年终圆桌：食品之争、虚拟围栏与通往2027之路",
+    "summaryZh": "AgFunderNews年终圆桌回顾2026年农业食品科技：培养肉监管遭USDA部长Rollins意外逆转、Monarch Tractor倒闭、Halter估值达53亿美元、HHS重新定义超加工食品。尽管替代蛋白领域动荡，生物制造规模化合作增多，昆虫蛋白、无动物乳制品和农业机器人出现第二波创业潮；网络安全事件激增，AI降低软件门槛推动资本转向深科技。",
+    "featuredReason": "该圆桌覆盖培养肉监管逆转、生物制造规模化、农业机器人、网络安全与AI对软件护城河的影响，属跨品类行业趋势综述，适合作为2027年农业食品科技投资与政策跟踪的参考；但材料为对话节选且结尾截断，具体数据与可操作建议有限，实践价值需保守看待。",
+    "url": "https://agfundernews.com/%f0%9f%8e%a5-the-agfundernews-festive-roundtable-food-fights-virtual-fences-and-the-road-to-2027",
+    "source": {
+      "name": "AgFunderNews",
+      "nameZh": "农业科技投",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "agfundernews",
+    "species": "general",
+    "category": "aggtech",
+    "subcategory": "general",
+    "techTags": "",
+    "qualityScore": 71.4,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-12-21T11:00:03.000Z"
   },
   {
     "id": "cmxyccgsg0001biag1hv4nh18",
@@ -196,7 +246,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 9.7,
+    "heatScore": 0,
     "publishedAt": "2026-12-21T10:23:00.000Z"
   },
   {

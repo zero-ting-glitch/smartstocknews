@@ -1,5 +1,30 @@
 [
   {
+    "id": "cmy16k1zi0005txf6e8ujwmir",
+    "titleEn": "🎥 The AgFunderNews festive roundtable: Food fights, virtual fences and the road to 2027",
+    "titleZh": "AgFunderNews年终圆桌：食品之争、虚拟围栏与通往2027之路",
+    "summaryZh": "AgFunderNews年终圆桌回顾2026年农业食品科技：培养肉监管遭USDA部长Rollins意外逆转、Monarch Tractor倒闭、Halter估值达53亿美元、HHS重新定义超加工食品。尽管替代蛋白领域动荡，生物制造规模化合作增多，昆虫蛋白、无动物乳制品和农业机器人出现第二波创业潮；网络安全事件激增，AI降低软件门槛推动资本转向深科技。",
+    "featuredReason": "该圆桌覆盖培养肉监管逆转、生物制造规模化、农业机器人、网络安全与AI对软件护城河的影响，属跨品类行业趋势综述，适合作为2027年农业食品科技投资与政策跟踪的参考；但材料为对话节选且结尾截断，具体数据与可操作建议有限，实践价值需保守看待。",
+    "url": "https://agfundernews.com/%f0%9f%8e%a5-the-agfundernews-festive-roundtable-food-fights-virtual-fences-and-the-road-to-2027",
+    "source": {
+      "name": "AgFunderNews",
+      "nameZh": "农业科技投",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "agfundernews",
+    "species": "general",
+    "category": "aggtech",
+    "subcategory": "general",
+    "techTags": "",
+    "qualityScore": 71.4,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-12-21T11:00:03.000Z"
+  },
+  {
     "id": "cmxycclu7000dbiag7hr8mopw",
     "titleEn": "The race to build better crops: 15 plant breeding startups to watch in 2027",
     "titleZh": "2027年值得关注的15家植物育种初创公司：更优作物的竞赛",
