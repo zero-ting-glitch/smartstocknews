@@ -1,7 +1,107 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T06:31:45.559Z",
+  "generatedAt": "2026-12-25T06:07:46.149Z",
   "items": [
+    {
+      "id": "cmy2l563900018nu77vb3tc6j",
+      "titleEn": "Beam Gen2 laser weeder targets 8 hectares per day",
+      "titleZh": "Naiture Beam Gen2激光除草机瞄准日处理8公顷",
+      "summaryZh": "德国Naiture公司计划2027年推出Beam Gen2激光除草机，工作幅宽3或6米，日处理能力最高8公顷。该机采用1940纳米铥光纤激光，对植物表面湿度不敏感，配合每秒30帧相机识别杂草。在胡萝卜和甜菜试验中，识别率分别为84.7%和98.7%。1500小时作业平均效率0.33公顷/小时，油耗4.5升/小时，估算运营成本每公顷250至600欧元，远低于有机胡萝卜人工除草每公顷1800欧元。",
+      "featuredReason": "该报道提供了激光除草机从研发走向商业化前的关键性能数据（识别率、处理成功率、效率、油耗、成本对比），对果蔬有机种植和精准农业装备跟踪具有较高参考价值；但产品尚未上市、价格未公开，实践落地信息有限，适合作为技术趋势持续关注。",
+      "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/beam-gen2-laser-weeder-targets-8-hectares-per-day/",
+      "source": {
+        "name": "Future Farming",
+        "nameZh": "未来农业",
+        "tier": "T1",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "futurefarming",
+      "species": "fruit",
+      "category": "crop",
+      "subcategory": "fruit",
+      "techTags": "",
+      "qualityScore": 85,
+      "multiSourceCount": 1,
+      "isFeatured": true,
+      "isHot": true,
+      "heatScore": 84.8,
+      "publishedAt": "2026-12-25T06:00:00.000Z"
+    },
+    {
+      "id": "cmy2l6kdf002h8nu78l25456a",
+      "titleEn": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "titleZh": "Maven Pet 追踪犬猫生命体征，AI 帮你解读健康数据",
+      "summaryZh": "Maven Pet 推出一款可挂在犬猫项圈下的健康追踪器，记录心率、呼吸、饮水、舔舐、活动等数据，先建立七天基线再标记异常。配套 App 提供生命体征时间线、兽医就诊记录、趋势图表和 AI 健康提醒，并可生成三个月健康报告。订阅价每年 168 美元（含传感器），传感器续航约一周，通过 WiFi 上传数据，无 GPS。评测认为对老年宠物、已有健康问题或需外出寄养的宠物较有价值，但 AI 聊天机器人仍处测试阶段，存在日期错误、遗忘上下文和幻觉等问题。",
+      "featuredReason": "该产品直接面向犬猫智能健康硬件与数字化健康管理，覆盖心率、呼吸、活动、抓挠等多维数据，并引入 AI 解读与报告生成，对老年宠物、慢病管理和寄养场景有实际参考价值；评测也客观指出 AI 仍处测试阶段、无 GPS、WiFi 上传受限等不足，信息较完整，适合作为宠物智能硬件与健康科技领域的跟踪案例。",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "source": {
+        "name": "TechCrunch Pet Tech",
+        "nameZh": "TechCrunch 宠物科技",
+        "tier": "T2",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "tc-pet-tech",
+      "species": "dog,cat",
+      "category": "companion",
+      "subcategory": "dog-cat",
+      "techTags": "",
+      "qualityScore": 82,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": true,
+      "heatScore": 61.8,
+      "publishedAt": "2026-12-24T16:38:02.000Z"
+    },
+    {
+      "id": "cmy2l56fb00038nu74a05w003",
+      "titleEn": "Naïo’s Sanka puts existing implements to work autonomously",
+      "titleZh": "Naïo推出Sanka：让现有农具实现自主作业",
+      "summaryZh": "法国Naïo Technologies发布全电动自主履带式工具载体Sanka，配备标准三点悬挂、PTO和液压单元，举升能力1吨，可直接挂接农户现有常规农具，无需农具本身智能化。该机面向葡萄园、果园、浆果、苗圃及农光互补场景，已完成四个种植季田间测试，计划2027年下半年首批交付，售价13.5万至17.5万欧元。",
+      "featuredReason": "该产品以“常规农具+自主载体”的路线降低果园、葡萄园等场景的自动化门槛，且已完成四个种植季田间测试、给出明确交付时间与价格区间，对果蔬种植者评估行间作业自动化具有跟踪价值；但材料未提供作业效率、可靠性及实际用户反馈数据，实践价值需后续验证。",
+      "url": "https://www.futurefarming.com/tech-in-focus/field-robots/naios-sanka-puts-existing-implements-to-work-autonomously/",
+      "source": {
+        "name": "Future Farming",
+        "nameZh": "未来农业",
+        "tier": "T1",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "futurefarming",
+      "species": "fruit",
+      "category": "crop",
+      "subcategory": "fruit",
+      "techTags": "",
+      "qualityScore": 85,
+      "multiSourceCount": 1,
+      "isFeatured": true,
+      "isHot": true,
+      "heatScore": 59.7,
+      "publishedAt": "2026-12-24T13:14:00.000Z"
+    },
+    {
+      "id": "cmy2l6iwf00158nu7v51ktqmm",
+      "titleEn": "Steam treatment kills weed seeds up to 14 inches deep",
+      "titleZh": "蒸汽处理可杀死深达14英寸的杂草种子",
+      "summaryZh": "High Degree Machinery开发了一套向土壤注入蒸汽的系统，可杀死杂草种子和土传病原菌，处理深度达14英寸，无需许可或处理后隔离期。该系统主要面向有机生产，也可用于常规农业。公司成立于2025年，2026年首次商业化运营，采用服务模式而非直接销售设备，早期市场 traction 来自加州草莓种植者，相关试验结果将由加州大学圣克鲁兹分校发表。",
+      "featuredReason": "该新闻涉及有机农业中杂草和土传病害的物理防控新技术，处理深度达14英寸且无需许可或隔离期，对有机果蔬种植者具有潜在实用价值。但材料中缺乏具体成本、处理速度细节和第三方试验数据，建议跟踪后续加州大学圣克鲁兹分校的发表结果及商业化服务定价。",
+      "url": "https://www.farmprogress.com/technology/steam-treatment-kills-weed-seeds-up-to-14-inches",
+      "source": {
+        "name": "Farm Progress",
+        "nameZh": "农场进展",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "farmprogress",
+      "species": "fruit",
+      "category": "crop",
+      "subcategory": "fruit",
+      "techTags": "",
+      "qualityScore": 80,
+      "multiSourceCount": 1,
+      "isFeatured": true,
+      "isHot": false,
+      "heatScore": 46.8,
+      "publishedAt": "2026-12-24T08:00:00.000Z"
+    },
     {
       "id": "cmy16jwg60001txf6em47ahsa",
       "titleEn": "BBLeap launches LeapEye camera system",
@@ -24,7 +124,7 @@
       "multiSourceCount": 1,
       "isFeatured": true,
       "isHot": true,
-      "heatScore": 57.3,
+      "heatScore": 21.9,
       "publishedAt": "2026-12-23T11:00:00.000Z"
     },
     {
@@ -48,8 +148,8 @@
       "qualityScore": 83,
       "multiSourceCount": 1,
       "isFeatured": true,
-      "isHot": true,
-      "heatScore": 46.2,
+      "isHot": false,
+      "heatScore": 0,
       "publishedAt": "2026-12-23T06:00:00.099Z"
     },
     {
@@ -74,7 +174,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 17.2,
+      "heatScore": 0,
       "publishedAt": "2026-12-23T06:00:00.000Z"
     },
     {
@@ -99,7 +199,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 32.2,
+      "heatScore": 0,
       "publishedAt": "2026-12-23T06:00:00.000Z"
     },
     {
@@ -124,7 +224,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 8.9,
+      "heatScore": 0,
       "publishedAt": "2026-12-22T14:13:34.000Z"
     },
     {
@@ -149,7 +249,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 13.1,
+      "heatScore": 0,
       "publishedAt": "2026-12-22T13:30:18.000Z"
     },
     {
@@ -173,8 +273,8 @@
       "qualityScore": 85.4,
       "multiSourceCount": 1,
       "isFeatured": true,
-      "isHot": true,
-      "heatScore": 15.6,
+      "isHot": false,
+      "heatScore": 0,
       "publishedAt": "2026-12-22T08:00:00.000Z"
     },
     {
@@ -847,7 +947,7 @@
       "techTags": "",
       "qualityScore": 79,
       "multiSourceCount": 1,
-      "isFeatured": true,
+      "isFeatured": false,
       "isHot": false,
       "heatScore": 0,
       "publishedAt": "2026-12-10T07:00:00.000Z"
@@ -2547,7 +2647,7 @@
       "techTags": "",
       "qualityScore": 78,
       "multiSourceCount": 1,
-      "isFeatured": true,
+      "isFeatured": false,
       "isHot": false,
       "heatScore": 0,
       "publishedAt": "2026-11-10T11:00:00.000Z"
@@ -7922,7 +8022,7 @@
       "techTags": "",
       "qualityScore": 77.6,
       "multiSourceCount": 1,
-      "isFeatured": true,
+      "isFeatured": false,
       "isHot": false,
       "heatScore": 0,
       "publishedAt": "2026-08-18T06:30:00.000Z"

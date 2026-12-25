@@ -1,5 +1,55 @@
 [
   {
+    "id": "cmy2l563900018nu77vb3tc6j",
+    "titleEn": "Beam Gen2 laser weeder targets 8 hectares per day",
+    "titleZh": "Naiture Beam Gen2激光除草机瞄准日处理8公顷",
+    "summaryZh": "德国Naiture公司计划2027年推出Beam Gen2激光除草机，工作幅宽3或6米，日处理能力最高8公顷。该机采用1940纳米铥光纤激光，对植物表面湿度不敏感，配合每秒30帧相机识别杂草。在胡萝卜和甜菜试验中，识别率分别为84.7%和98.7%。1500小时作业平均效率0.33公顷/小时，油耗4.5升/小时，估算运营成本每公顷250至600欧元，远低于有机胡萝卜人工除草每公顷1800欧元。",
+    "featuredReason": "该报道提供了激光除草机从研发走向商业化前的关键性能数据（识别率、处理成功率、效率、油耗、成本对比），对果蔬有机种植和精准农业装备跟踪具有较高参考价值；但产品尚未上市、价格未公开，实践落地信息有限，适合作为技术趋势持续关注。",
+    "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/beam-gen2-laser-weeder-targets-8-hectares-per-day/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "fruit",
+    "category": "crop",
+    "subcategory": "fruit",
+    "techTags": "",
+    "qualityScore": 85,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "heatScore": 84.8,
+    "publishedAt": "2026-12-25T06:00:00.000Z"
+  },
+  {
+    "id": "cmy2l56fb00038nu74a05w003",
+    "titleEn": "Naïo’s Sanka puts existing implements to work autonomously",
+    "titleZh": "Naïo推出Sanka：让现有农具实现自主作业",
+    "summaryZh": "法国Naïo Technologies发布全电动自主履带式工具载体Sanka，配备标准三点悬挂、PTO和液压单元，举升能力1吨，可直接挂接农户现有常规农具，无需农具本身智能化。该机面向葡萄园、果园、浆果、苗圃及农光互补场景，已完成四个种植季田间测试，计划2027年下半年首批交付，售价13.5万至17.5万欧元。",
+    "featuredReason": "该产品以“常规农具+自主载体”的路线降低果园、葡萄园等场景的自动化门槛，且已完成四个种植季田间测试、给出明确交付时间与价格区间，对果蔬种植者评估行间作业自动化具有跟踪价值；但材料未提供作业效率、可靠性及实际用户反馈数据，实践价值需后续验证。",
+    "url": "https://www.futurefarming.com/tech-in-focus/field-robots/naios-sanka-puts-existing-implements-to-work-autonomously/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "fruit",
+    "category": "crop",
+    "subcategory": "fruit",
+    "techTags": "",
+    "qualityScore": 85,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "heatScore": 59.7,
+    "publishedAt": "2026-12-24T13:14:00.000Z"
+  },
+  {
     "id": "cmy16jwg60001txf6em47ahsa",
     "titleEn": "BBLeap launches LeapEye camera system",
     "titleZh": "BBLeap推出LeapEye相机系统",
@@ -21,7 +71,7 @@
     "multiSourceCount": 1,
     "isFeatured": true,
     "isHot": true,
-    "heatScore": 57.3,
+    "heatScore": 21.9,
     "publishedAt": "2026-12-23T11:00:00.000Z"
   }
 ]

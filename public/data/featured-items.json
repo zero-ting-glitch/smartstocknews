@@ -971,7 +971,7 @@
     "multiSourceCount": 1,
     "isFeatured": true,
     "isHot": true,
-    "heatScore": 57.3,
+    "heatScore": 21.9,
     "publishedAt": "2026-12-23T11:00:00.000Z"
   },
   {
@@ -1245,8 +1245,8 @@
     "qualityScore": 85.4,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
-    "heatScore": 15.6,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-12-22T08:00:00.000Z"
   },
   {
@@ -1373,6 +1373,56 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-08-19T07:00:00.000Z"
+  },
+  {
+    "id": "cmy2l56fb00038nu74a05w003",
+    "titleEn": "Naïo’s Sanka puts existing implements to work autonomously",
+    "titleZh": "Naïo推出Sanka：让现有农具实现自主作业",
+    "summaryZh": "法国Naïo Technologies发布全电动自主履带式工具载体Sanka，配备标准三点悬挂、PTO和液压单元，举升能力1吨，可直接挂接农户现有常规农具，无需农具本身智能化。该机面向葡萄园、果园、浆果、苗圃及农光互补场景，已完成四个种植季田间测试，计划2027年下半年首批交付，售价13.5万至17.5万欧元。",
+    "featuredReason": "该产品以“常规农具+自主载体”的路线降低果园、葡萄园等场景的自动化门槛，且已完成四个种植季田间测试、给出明确交付时间与价格区间，对果蔬种植者评估行间作业自动化具有跟踪价值；但材料未提供作业效率、可靠性及实际用户反馈数据，实践价值需后续验证。",
+    "url": "https://www.futurefarming.com/tech-in-focus/field-robots/naios-sanka-puts-existing-implements-to-work-autonomously/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "fruit",
+    "category": "crop",
+    "subcategory": "fruit",
+    "techTags": "",
+    "qualityScore": 85,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "heatScore": 59.7,
+    "publishedAt": "2026-12-24T13:14:00.000Z"
+  },
+  {
+    "id": "cmy2l563900018nu77vb3tc6j",
+    "titleEn": "Beam Gen2 laser weeder targets 8 hectares per day",
+    "titleZh": "Naiture Beam Gen2激光除草机瞄准日处理8公顷",
+    "summaryZh": "德国Naiture公司计划2027年推出Beam Gen2激光除草机，工作幅宽3或6米，日处理能力最高8公顷。该机采用1940纳米铥光纤激光，对植物表面湿度不敏感，配合每秒30帧相机识别杂草。在胡萝卜和甜菜试验中，识别率分别为84.7%和98.7%。1500小时作业平均效率0.33公顷/小时，油耗4.5升/小时，估算运营成本每公顷250至600欧元，远低于有机胡萝卜人工除草每公顷1800欧元。",
+    "featuredReason": "该报道提供了激光除草机从研发走向商业化前的关键性能数据（识别率、处理成功率、效率、油耗、成本对比），对果蔬有机种植和精准农业装备跟踪具有较高参考价值；但产品尚未上市、价格未公开，实践落地信息有限，适合作为技术趋势持续关注。",
+    "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/beam-gen2-laser-weeder-targets-8-hectares-per-day/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "fruit",
+    "category": "crop",
+    "subcategory": "fruit",
+    "techTags": "",
+    "qualityScore": 85,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "heatScore": 84.8,
+    "publishedAt": "2026-12-25T06:00:00.000Z"
   },
   {
     "id": "cmx6nfuq50067nfaxlchkcu9w",
@@ -2120,8 +2170,8 @@
     "qualityScore": 83,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
-    "heatScore": 46.2,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-12-23T06:00:00.099Z"
   },
   {
@@ -2875,6 +2925,31 @@
     "publishedAt": "2026-10-01T05:00:00.000Z"
   },
   {
+    "id": "cmy2l6iwf00158nu7v51ktqmm",
+    "titleEn": "Steam treatment kills weed seeds up to 14 inches deep",
+    "titleZh": "蒸汽处理可杀死深达14英寸的杂草种子",
+    "summaryZh": "High Degree Machinery开发了一套向土壤注入蒸汽的系统，可杀死杂草种子和土传病原菌，处理深度达14英寸，无需许可或处理后隔离期。该系统主要面向有机生产，也可用于常规农业。公司成立于2025年，2026年首次商业化运营，采用服务模式而非直接销售设备，早期市场 traction 来自加州草莓种植者，相关试验结果将由加州大学圣克鲁兹分校发表。",
+    "featuredReason": "该新闻涉及有机农业中杂草和土传病害的物理防控新技术，处理深度达14英寸且无需许可或隔离期，对有机果蔬种植者具有潜在实用价值。但材料中缺乏具体成本、处理速度细节和第三方试验数据，建议跟踪后续加州大学圣克鲁兹分校的发表结果及商业化服务定价。",
+    "url": "https://www.farmprogress.com/technology/steam-treatment-kills-weed-seeds-up-to-14-inches",
+    "source": {
+      "name": "Farm Progress",
+      "nameZh": "农场进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "farmprogress",
+    "species": "fruit",
+    "category": "crop",
+    "subcategory": "fruit",
+    "techTags": "",
+    "qualityScore": 80,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 46.8,
+    "publishedAt": "2026-12-24T08:00:00.000Z"
+  },
+  {
     "id": "cmtqqqlni01ndeil7ctm8nxtr",
     "titleEn": "Claas launches new generation of tractors",
     "titleZh": "科乐收（Claas）发布新一代拖拉机系列：聚焦效率、自动化与操作舒适性",
@@ -3350,31 +3425,6 @@
     "publishedAt": "2026-08-27T06:00:15.000Z"
   },
   {
-    "id": "cmxj4kkwt003l3vmftbdo9fov",
-    "titleEn": "Inside the AI vision tech reshaping farming",
-    "titleZh": "重塑农业的AI视觉技术",
-    "summaryZh": "迪尔公司收购的Orchard AI利用车载计算机视觉系统，在农场车辆上实时识别果实数量、大小、颜色、病害及冠层健康，速度远超人工巡查。该技术可生成大范围果园报告，并联动变量喷洒与采收决策。文章介绍了其边缘计算模型原理、训练方式及对果农管理效率的提升潜力。",
-    "featuredReason": "该报道聚焦迪尔收购Orchard AI后的果园视觉识别技术落地路径，涉及边缘计算、病害图谱与变量作业联动，对果蔬种植智能化有直接参考价值；但材料以产品介绍为主，缺乏实测数据与成本信息，适合作为技术跟踪线索而非立即决策依据。",
-    "url": "https://www.farmprogress.com/technology/inside-the-ai-vision-tech-reshaping-farming",
-    "source": {
-      "name": "Farm Progress",
-      "nameZh": "农场进展",
-      "tier": "T1.5",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "farmprogress",
-    "species": "fruit",
-    "category": "crop",
-    "subcategory": "fruit",
-    "techTags": "",
-    "qualityScore": 79,
-    "multiSourceCount": 1,
-    "isFeatured": true,
-    "isHot": false,
-    "heatScore": 0,
-    "publishedAt": "2026-12-10T07:00:00.000Z"
-  },
-  {
     "id": "cmxycclu7000dbiag7hr8mopw",
     "titleEn": "The race to build better crops: 15 plant breeding startups to watch in 2027",
     "titleZh": "2027年值得关注的15家植物育种初创公司：更优作物的竞赛",
@@ -3773,56 +3823,6 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-11-09T07:00:00.000Z"
-  },
-  {
-    "id": "cmwivcpdt000p4qc7lv0dfpkl",
-    "titleEn": "Spray Logics: how a wildlife saving innovation led to protecting crops and fruits",
-    "titleZh": "Spray Logics：从拯救野生动物到保护果蔬的传感器创新",
-    "summaryZh": "Spray Logics公司将其用于割草时探测幼鹿的红外传感器技术，拓展至大田和果园/葡萄园的精准喷雾。该系统通过NIR传感器识别树干、叶片、花朵和果实，实现变量喷洒，可减少70-80%的植保化学品使用和80%以上的飘移。文章介绍了技术原理、产品形态、成本及与Goldacres的合作，对智慧农业传感器应用有参考价值。",
-    "featuredReason": "该案例展示了红外传感器技术从野生动物保护跨界到精准植保的创新路径，其减少70-80%化学品使用的数据对智慧种植和畜牧场周边作物管理均有借鉴意义，且成本信息明确，便于评估落地可行性。",
-    "url": "https://www.futurefarming.com/smart-farming/spray-logics-how-a-wildlife-saving-innovation-led-to-protecting-crops-and-fruits/",
-    "source": {
-      "name": "Future Farming",
-      "nameZh": "未来农业",
-      "tier": "T1",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "futurefarming",
-    "species": "fruit",
-    "category": "crop",
-    "subcategory": "fruit",
-    "techTags": "",
-    "qualityScore": 78,
-    "multiSourceCount": 1,
-    "isFeatured": true,
-    "isHot": false,
-    "heatScore": 0,
-    "publishedAt": "2026-11-10T11:00:00.000Z"
-  },
-  {
-    "id": "cmt6p743z000lbr17yqzdm71r",
-    "titleEn": "Sami Robotics scales up broccoli harvesting as it builds towards a multi-crop, multi-task platform",
-    "titleZh": "Sami Robotics扩大西兰花收获规模，打造多作物多任务机器人平台",
-    "summaryZh": "加拿大初创公司Sami Robotics的西兰花收获机器人已从原型走向商业应用，采用12至18个机械臂并行作业，可识别并采摘成熟蔬菜。公司计划将同一平台扩展至生菜、花椰菜等作物，并未来实现除草、间苗、施肥等多项田间任务。该平台强调可扩展性和多任务能力，旨在解决劳动力短缺问题，提高收获效率。",
-    "featuredReason": "该新闻展示了农业机器人从单一作物向多作物、多任务平台演进的趋势，对智慧畜牧行业了解机器人技术跨界应用和劳动力替代方案具有参考价值。",
-    "url": "https://www.futurefarming.com/crop-solutions/sami-robotics-scales-up-broccoli-harvesting-as-it-builds-towards-a-multi-crop-multi-task-platform/",
-    "source": {
-      "name": "Future Farming",
-      "nameZh": "未来农业",
-      "tier": "T1",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "futurefarming",
-    "species": "fruit",
-    "category": "crop",
-    "subcategory": "fruit",
-    "techTags": "",
-    "qualityScore": 77.6,
-    "multiSourceCount": 1,
-    "isFeatured": true,
-    "isHot": false,
-    "heatScore": 0,
-    "publishedAt": "2026-08-18T06:30:00.000Z"
   },
   {
     "id": "cmu0ribss0003zq982a6jx22e",

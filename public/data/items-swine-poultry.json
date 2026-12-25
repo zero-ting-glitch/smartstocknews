@@ -20,8 +20,8 @@
     "qualityScore": 83,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
-    "heatScore": 46.2,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-12-23T06:00:00.099Z"
   },
   {

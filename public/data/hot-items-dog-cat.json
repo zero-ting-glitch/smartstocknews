@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "id": "cmy2l6kdf002h8nu78l25456a",
+    "titleEn": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+    "titleZh": "Maven Pet 追踪犬猫生命体征，AI 帮你解读健康数据",
+    "summaryZh": "Maven Pet 推出一款可挂在犬猫项圈下的健康追踪器，记录心率、呼吸、饮水、舔舐、活动等数据，先建立七天基线再标记异常。配套 App 提供生命体征时间线、兽医就诊记录、趋势图表和 AI 健康提醒，并可生成三个月健康报告。订阅价每年 168 美元（含传感器），传感器续航约一周，通过 WiFi 上传数据，无 GPS。评测认为对老年宠物、已有健康问题或需外出寄养的宠物较有价值，但 AI 聊天机器人仍处测试阶段，存在日期错误、遗忘上下文和幻觉等问题。",
+    "featuredReason": "该产品直接面向犬猫智能健康硬件与数字化健康管理，覆盖心率、呼吸、活动、抓挠等多维数据，并引入 AI 解读与报告生成，对老年宠物、慢病管理和寄养场景有实际参考价值；评测也客观指出 AI 仍处测试阶段、无 GPS、WiFi 上传受限等不足，信息较完整，适合作为宠物智能硬件与健康科技领域的跟踪案例。",
+    "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+    "source": {
+      "name": "TechCrunch Pet Tech",
+      "nameZh": "TechCrunch 宠物科技",
+      "tier": "T2",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "tc-pet-tech",
+    "species": "dog,cat",
+    "category": "companion",
+    "subcategory": "dog-cat",
+    "techTags": "",
+    "qualityScore": 82,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": true,
+    "heatScore": 61.8,
+    "publishedAt": "2026-12-24T16:38:02.000Z"
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "id": "cmy2l563900018nu77vb3tc6j",
+  "titleEn": "Beam Gen2 laser weeder targets 8 hectares per day",
+  "titleZh": "Naiture Beam Gen2激光除草机瞄准日处理8公顷",
+  "summaryZh": "德国Naiture公司计划2027年推出Beam Gen2激光除草机，工作幅宽3或6米，日处理能力最高8公顷。该机采用1940纳米铥光纤激光，对植物表面湿度不敏感，配合每秒30帧相机识别杂草。在胡萝卜和甜菜试验中，识别率分别为84.7%和98.7%。1500小时作业平均效率0.33公顷/小时，油耗4.5升/小时，估算运营成本每公顷250至600欧元，远低于有机胡萝卜人工除草每公顷1800欧元。",
+  "featuredReason": "该报道提供了激光除草机从研发走向商业化前的关键性能数据（识别率、处理成功率、效率、油耗、成本对比），对果蔬有机种植和精准农业装备跟踪具有较高参考价值；但产品尚未上市、价格未公开，实践落地信息有限，适合作为技术趋势持续关注。",
+  "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/beam-gen2-laser-weeder-targets-8-hectares-per-day/",
+  "source": {
+    "name": "Future Farming",
+    "nameZh": "未来农业",
+    "tier": "T1",
+    "sourceType": "行业新闻站"
+  },
+  "sourceId": "futurefarming",
+  "species": "fruit",
+  "category": "crop",
+  "subcategory": "fruit",
+  "techTags": "",
+  "qualityScore": 85,
+  "multiSourceCount": 1,
+  "isFeatured": true,
+  "isHot": true,
+  "heatScore": 84.8,
+  "publishedAt": "2026-12-25T06:00:00.000Z",
+  "contentFull": "Beam Gen2 laser weeder targets 8 hectares per day\n\n 07:00 | Weed/Pest control | News\n\nLinkedInFacebookXWhatsAppPrint\n\nThe 6-metre-wide, three-point-mounted version of the Beam Gen2 laser weeder from German robot manufacturer Naiture was on show at the organic farming and technology fair in Creil, the Netherlands, on 10 December. Photo: Martin Smits\n\nGerman manufacturer Naiture will launch the Beam Gen2 in 2027, a laser weeder with a working width of 3 or 6 metres. According to the manufacturer, the machine can treat up to 8 hectares per day. It has been tested partly autonomously in combination with an AgBot from AgXeed.\n\nThe machine has been in development for several years. The Beam Gen2 went to work in the field for the first time last year.\n\nNaiture uses thulium fibre lasers. These are water-cooled and operate at a wavelength of 1,940 nanometres (1.94 µm). By comparison, a blue diode laser operates at 450 nanometres and an infrared diode laser at 1,000 nanometres. Blue laser light mainly acts on chlorophyll. Infrared radiation is absorbed by the water in the plant tissue, which effectively cooks the plant.\n\nCamera determines accuracy\n\nThe Beam Gen2 was the subject of a scientific field study by the Faculty of Engineering at West Coast University of Applied Sciences in Germany, co-authored by Naiture employees. According to the researchers, this type of laser is far less sensitive to surface moisture on the plants than the CO2 lasers used in some other laser weeders.\n\nHow well the laser hits weeds depends largely on detection by the camera, which captures 30 images per second. At a driving speed of 500 metres per hour, that equates to one image every 4.6 millimetres. In carrots, the camera detected an average of 84.7% of the weeds, and the laser successfully treated 95.4% of the weeds it targeted. In beetroot, that success rate reached 98.7%. The researchers note that detection declines as the crop develops, because leaves can hide weeds from the camera.\n\nAverage of 0.33 hectares per hour\n\nThe Beam Gen2 clocked up a total of 1,500 operating hours in the 2025 and 2026 seasons. One 200-watt laser unit is fitted for every 75 centimetres of working width. Driving speed ranged from 0.5 to 0.7 kilometres per hour, while 1 kilometre per hour is possible under low weed pressure. Over the 1,500 operating hours, the average capacity was 0.33 hectares per hour, with fuel consumption of 4.5 litres per hour.\n\nNaiture says the Beam Gen2 can burn away weeds from 1 millimetre in size. The machine requires 75 hp. The 6-metre-wide version weighs less than 2.5 tonnes.\n\nPrice through Agravis\n\nFor pricing of the Beam Gen2, the manufacturer refers to Agravis, the Naiture partner that handles sales of the laser weeder. The study puts the estimated operating costs of laser weeding at €250 to €600 per hectare. By comparison, manual weeding in organic carrots costs around €1,800 per hectare per season, according to the study.\n\nLinkedInFacebookXWhatsAppPrint\n\n \n\n Martin Smits Machinery writer\n\nMore about\n\nLaser weeder\n\nlaser weeding\n\norganic farming\n\nprecision agriculture\n\nrobotics\n\nad\n\nLEARN MORE\n\nRelated articles\n\n24-12 | \n News\n\nNaïo’s Sanka puts existing implements to work autonomously\n\n23-12 | \n News\n\nLemken puts IC Weeder AI hoe on hold\n\n24-11 | \n News\n\nPixelfarming declared bankrupt, website immediately taken offline\n\n16-11 | \n Article\n\nUser review: Will field robots become the next milking robots?\n\n \n\n Buyers guides & Catalogues\n\n \n\n Subscribe to our YouTube channel",
+  "translationZh": "德国机器人制造商Naiture的Beam Gen2激光除草机6米宽、三点悬挂版本于12月10日在荷兰克赖尔举行的有机农业与技术展上展出。图片：Martin Smits\n\n德国制造商Naiture将于2027年推出Beam Gen2激光除草机，工作幅宽为3米或6米。据制造商称，该机器每天可处理多达8公顷。它已与AgXeed的AgBot结合进行了部分自主测试。\n\n该机器已研发数年。Beam Gen2去年首次在田间作业。\n\nNaiture使用铥光纤激光器。这些激光器为水冷式，工作波长为1940纳米（1.94微米）。相比之下，蓝色二极管激光器的工作波长为450纳米，红外二极管激光器为1000纳米。蓝光主要作用于叶绿素。红外辐射被植物组织中的水分吸收，从而有效地将植物“煮熟”。\n\n**相机决定精度**\n\nBeam Gen2是德国西海岸应用科学大学工程学院一项科学田间研究的对象，Naiture员工参与了合著。据研究人员称，与一些其他激光除草机使用的CO2激光器相比，这种激光器对植物表面水分的敏感度要低得多。\n\n激光击中杂草的效果很大程度上取决于相机的检测，相机每秒捕捉30张图像。在每小时500米的行驶速度下，相当于每4.6毫米一张图像。在胡萝卜中，相机平均检测到84.7%的杂草，激光成功处理了其瞄准杂草的95.4%。在甜菜中，成功率达到了98.7%。研究人员指出，随着作物生长，检测率会下降，因为叶片可能遮挡杂草，使相机无法看到。\n\n**平均每小时0.33公顷**\n\nBeam Gen2在2025和2026季节累计运行了1500小时。每75厘米工作幅宽配备一个200瓦激光单元。行驶速度范围为每小时0.5至0.7公里，在杂草压力低的情况下可达每小时1公里。在1500个运行小时内，平均效率为每小时0.33公顷，油耗为每小时4.5升。\n\nNaiture表示，Beam Gen2可以烧除小至1毫米的杂草。该机器需要75马力。6米宽版本重量不到2.5吨。\n\n**通过Agravis定价**\n\n关于Beam Gen2的价格，制造商指向Agravis，这是负责销售该激光除草机的Naiture合作伙伴。该研究估算激光除草的运营成本为每公顷250至600欧元。相比之下，根据该研究，有机胡萝卜的人工除草成本约为每公顷每季1800欧元。",
+  "images": [
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_848,h_565/https://www.futurefarming.com/app/uploads/2026/12/Naiture_Beam_Gen2-resize-2000-848x565.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_300,h_300/https://www.futurefarming.com/app/uploads/2021/02/Martin-Smits-300x300.jpg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/12/Naio_Sanka_1-resize-2000-389x260.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/12/LEMKEN_IC-Weeder-low-res-resize-2000-389x260.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/11/roe415163_16-resize-2000-1024x683-resize-2000-389x260.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_389,h_260/https://www.futurefarming.com/app/uploads/2026/11/Tweede-keer-AgXeed-15-06-2026-030-resize-2000-389x260.jpeg",
+    "https://sp-ao.shortpixel.ai/client/to_webp,q_glossy,ret_img,w_818,h_619/https://www.futurefarming.com/app/uploads/2025/02/DG-Do-you-want-to-know-whats-happening-2.png"
+  ],
+  "author": "Martin Smits",
+  "contentHtml": "German manufacturer Naiture will launch the Beam Gen2 in 2027, a laser weeder with a working width of 3 or 6 metres. According to the manufacturer, the machine can treat up to 8 hectares per day. It has been tested partly autonomously in combination with an AgBot from AgXeed.",
+  "scrapeMethod": "web_scrape"
+}
