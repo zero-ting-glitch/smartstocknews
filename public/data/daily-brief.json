@@ -1,30 +1,55 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "items": [
     {
-      "id": "cmy2l563900018nu77vb3tc6j",
-      "titleEn": "Beam Gen2 laser weeder targets 8 hectares per day",
-      "titleZh": "Naiture Beam Gen2激光除草机瞄准日处理8公顷",
-      "summaryZh": "德国Naiture公司计划2027年推出Beam Gen2激光除草机，工作幅宽3或6米，日处理能力最高8公顷。该机采用1940纳米铥光纤激光，对植物表面湿度不敏感，配合每秒30帧相机识别杂草。在胡萝卜和甜菜试验中，识别率分别为84.7%和98.7%。1500小时作业平均效率0.33公顷/小时，油耗4.5升/小时，估算运营成本每公顷250至600欧元，远低于有机胡萝卜人工除草每公顷1800欧元。",
-      "featuredReason": "该报道提供了激光除草机从研发走向商业化前的关键性能数据（识别率、处理成功率、效率、油耗、成本对比），对果蔬有机种植和精准农业装备跟踪具有较高参考价值；但产品尚未上市、价格未公开，实践落地信息有限，适合作为技术趋势持续关注。",
-      "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/beam-gen2-laser-weeder-targets-8-hectares-per-day/",
+      "id": "cmy5fis1c0007mr3lig19r7sm",
+      "titleEn": "Monaghan teen devises wireless camera system to eliminate blind spots",
+      "titleZh": "莫纳汉少年研发无线摄像头系统消除盲区",
+      "summaryZh": "爱尔兰莫纳汉郡17岁少年Blake McVicar在家族农场发现拖拉机倒车挂接粪浆罐车时存在视野盲区，遂在过渡年学生创业项目中开发出Wirelesscam无线摄像头系统。该系统采用磁吸底座、可充电电池和内置WiFi，无需布线或手机数据即可通过免费App查看实时画面，可快速在不同机械间转移。产品已在爱尔兰和英国农业及马术展会上销售，并获农场承包商用于前置割草机观察路况。",
+      "featuredReason": "该案例展示了低成本、即插即用的无线视觉方案在农机安全与畜牧运输监控中的实际应用，对智慧农业中的设备安全改造和跨场景复用具有参考价值；但产品技术门槛不高，材料未提供性能参数与规模化数据，适合作为农业安全创新与青年创业的跟踪案例。",
+      "url": "https://www.agriland.ie/farming-news/monaghan-teen-devises-wireless-camera-system-to-eliminate-blind-spots/",
       "source": {
-        "name": "Future Farming",
-        "nameZh": "未来农业",
-        "tier": "T1",
+        "name": "Agriland",
+        "nameZh": "爱尔兰农业新闻",
+        "tier": "T1.5",
         "sourceType": "行业新闻站"
       },
-      "sourceId": "futurefarming",
-      "species": "fruit",
-      "category": "crop",
-      "subcategory": "fruit",
+      "sourceId": "agriland",
+      "species": "general",
+      "category": "aggtech",
+      "subcategory": "general",
       "techTags": "",
-      "qualityScore": 85,
+      "qualityScore": 66.6,
       "multiSourceCount": 1,
-      "isFeatured": true,
-      "isHot": true,
-      "heatScore": 49,
-      "publishedAt": "2026-12-25T06:00:00.000Z"
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 32.3,
+      "publishedAt": "2026-12-26T07:00:00.000Z"
+    },
+    {
+      "id": "cmy5fis170005mr3lho4qf978",
+      "titleEn": "A look back at the award-winning machinery of 2026",
+      "titleZh": "2026年度获奖农机回顾",
+      "summaryZh": "文章回顾了2026年多个国际农机奖项的获奖机型，包括LAMMA展会的JCB Fastrac 6000系列、爱尔兰全国犁耕锦标赛的Manitou MLT 625 e电动伸缩臂叉装车，以及TOTY奖项中的Steyr、Massey Ferguson、Claas、New Holland和AgXeed等获奖产品，涵盖大马力拖拉机、电动化设备、甲烷动力和无人驾驶拖拉机等方向。",
+      "featuredReason": "该文为年度农机获奖盘点，信息覆盖面广但以产品参数罗列为主，缺乏对智慧农业技术应用、经济性和实际作业效果的深入分析。对关注农机电动化、甲烷动力和无人驾驶拖拉机趋势的读者有跟踪价值，但实践指导意义有限。",
+      "url": "https://www.agriland.ie/farming-news/a-look-back-at-the-award-winning-machinery-of-2026/",
+      "source": {
+        "name": "Agriland",
+        "nameZh": "爱尔兰农业新闻",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "agriland",
+      "species": "general",
+      "category": "aggtech",
+      "subcategory": "general",
+      "techTags": "",
+      "qualityScore": 52,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 23.7,
+      "publishedAt": "2026-12-26T11:00:00.000Z"
     }
   ]
 }

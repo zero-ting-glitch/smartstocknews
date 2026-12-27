@@ -1,9 +1,9 @@
 {
   "sources": 39,
-  "items": 686,
-  "featured": 159,
-  "hot": 3,
-  "lastUpdated": "2026-12-26T05:59:14.249Z",
+  "items": 688,
+  "featured": 160,
+  "hot": 1,
+  "lastUpdated": "2026-12-27T05:51:41.139Z",
   "domains": {
     "livestock": {
       "items": 263,
@@ -18,8 +18,8 @@
       "featured": 1
     },
     "aggtech": {
-      "items": 124,
-      "featured": 30
+      "items": 126,
+      "featured": 31
     }
   }
 }

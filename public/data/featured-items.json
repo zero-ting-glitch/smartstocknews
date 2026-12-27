@@ -1395,8 +1395,8 @@
     "qualityScore": 85,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
-    "heatScore": 23.9,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-12-24T13:14:00.000Z"
   },
   {
@@ -1421,7 +1421,7 @@
     "multiSourceCount": 1,
     "isFeatured": true,
     "isHot": true,
-    "heatScore": 49,
+    "heatScore": 13.2,
     "publishedAt": "2026-12-25T06:00:00.000Z"
   },
   {
@@ -2946,7 +2946,7 @@
     "multiSourceCount": 1,
     "isFeatured": true,
     "isHot": false,
-    "heatScore": 11,
+    "heatScore": 0,
     "publishedAt": "2026-12-24T08:00:00.000Z"
   },
   {
@@ -3948,6 +3948,31 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-08-27T12:03:04.000Z"
+  },
+  {
+    "id": "cmu0riwl3003jzq98vbi1x1hf",
+    "titleEn": "Brief finds AI in agriculture outpacing federal policy response",
+    "titleZh": "政策简报：农业AI应用已超越联邦政策响应速度",
+    "summaryZh": "美国农业科学与技术委员会（CAST）发布同行评审政策简报，指出AI已深入应用于农业生产各环节，从基因选种到光学食品安全检测，并正从数据分析工具演进为可执行物理动作的自主系统。简报提出五项关键发现，强调农村数据基础设施、数据所有权、宽带连接和劳动力发展等政策缺口亟待解决，呼吁国会和联邦机构加快政策制定以跟上技术发展步伐。",
+    "featuredReason": "该简报系统梳理了AI在农业中的应用现状与政策缺口，特别指出AI正从数据分析向自主物理行动演进，对智慧畜牧从业者理解行业技术趋势和政策走向具有重要参考价值。",
+    "url": "https://www.nationalhogfarmer.com/farming-business-management/brief-finds-ai-in-agriculture-outpacing-federal-policy-response",
+    "source": {
+      "name": "National Hog Farmer",
+      "nameZh": "美国养猪人",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "nationalhogfarmer",
+    "species": "general",
+    "category": "aggtech",
+    "subcategory": "general",
+    "techTags": "",
+    "qualityScore": 77,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-09-09T13:04:39.000Z"
   },
   {
     "id": "cmxj4jeco000h3vmfq2unefw6",
