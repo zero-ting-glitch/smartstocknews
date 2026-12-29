@@ -1,7 +1,107 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T05:51:41.139Z",
+  "generatedAt": "2026-12-29T07:20:47.010Z",
   "items": [
+    {
+      "id": "cmy8dgs6o001712x30j087gcz",
+      "titleEn": "Dec 28Expert opinionPig ProgressFreedom farrowing is gaining traction in many ways“I will never go back.” That was the clear message from the pig producers who shared their experiences with free farrowing and loose lactation systems at the recent Freedom in Farrowing and Lactation workshop (FFL26). What are the latest insights in this field? Dr Vivi Aarestrup Moustsen, as one of the organisers of the workshop, looks back.\n\nFFL is the housing system of the future; that much became clear to the 81 stakeholders at the 6th FFL meeting, held 12-13 November 2026 in Herning, Denmark. In total, 51 of them were present in person at the Danish Pig Academy and a further 30 were online. I planned this workshop together with my grea...",
+      "titleZh": "自由分娩与散养哺乳系统正加速推广",
+      "summaryZh": "第六届自由分娩与哺乳研讨会（FFL26）在丹麦举行，81位来自五大洲的专家参会。会议指出，自由分娩系统正成为欧盟猪业未来方向，但面临经济成本、立法协调等挑战。研究建议母猪无阻碍转身宽度至少160厘米，并分享了减排技术、新型筑巢材料BioNest、母猪入栏时机及人员管理经验。多位生产者表示“绝不会回到限位栏”。",
+      "featuredReason": "该报道聚焦猪业福利养殖的关键转型方向——自由分娩与散养哺乳系统，涵盖欧盟立法趋势、空间宽度研究、减排技术、新型筑巢材料及人员管理等多维度最新实践信息，对养猪从业者和行业研究者具有较高参考价值，适合持续跟踪。",
+      "url": "https://www.foodagribusiness.world/pigs/freedom-farrowing-is-gaining-traction-in-many-ways",
+      "source": {
+        "name": "Pig Progress",
+        "nameZh": "猪业进展",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "pigprogress",
+      "species": "pig",
+      "category": "livestock",
+      "subcategory": "swine-poultry",
+      "techTags": "",
+      "qualityScore": 86.6,
+      "multiSourceCount": 1,
+      "isFeatured": true,
+      "isHot": true,
+      "heatScore": 60.9,
+      "publishedAt": "2026-12-28T14:12:39.220Z"
+    },
+    {
+      "id": "cmy8dg1dg000112x34inuwryf",
+      "titleEn": "2026, the year laser weeders made their breakthrough",
+      "titleZh": "2026：激光除草机迎来突破之年",
+      "summaryZh": "文章回顾激光除草机从2021年Carbon Robotics的自主机器人起步，到2026年全球厂商和初创企业竞相涌入的市场格局。作者指出，激光除草机先在有机高值蔬菜中立足，其真正优势在于作物行内贴近植株的杂草；但成本、作业效率和能耗仍远不及喷雾器和机械锄。随着竞争加剧及中国厂商加入，设备将更快、更轻、更节能、更便宜，2026年或成为激光除草机确立为严肃农机品类的年份。",
+      "featuredReason": "该文由行业资深主编撰写，系统梳理激光除草机从单一厂商到全球竞相入局的演变，并给出成本、效率、能耗的现实对比，对判断精准除草技术路线和商业化节奏有参考价值；虽为评论性文章、缺少一手数据，但适合作为跟踪该品类发展的背景材料。",
+      "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/2026-the-year-laser-weeders-made-their-breakthrough/",
+      "source": {
+        "name": "Future Farming",
+        "nameZh": "未来农业",
+        "tier": "T1",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "futurefarming",
+      "species": "field",
+      "category": "crop",
+      "subcategory": "field",
+      "techTags": "",
+      "qualityScore": 83.4,
+      "multiSourceCount": 1,
+      "isFeatured": true,
+      "isHot": true,
+      "heatScore": 46.1,
+      "publishedAt": "2026-12-28T06:30:00.000Z"
+    },
+    {
+      "id": "cmy8dg1dl000312x3ewbdx54o",
+      "titleEn": "2026 top 5: Most read articles of the year",
+      "titleZh": "2026年度最受关注文章前五：机器人、激光除草与自主化",
+      "summaryZh": "Future Farming盘点2026年阅读量最高的五篇文章：夏威夷玉米田用机器狗巡逻、八款激光除草机对比与选购建议、澳大利亚农场十年自主拖拉机经验及其对制造商的挑战、Monarch Tractors重组后转向自主软件授权，以及温室番茄采摘机器人受作物条件制约的试验结果。整体反映读者关注技术是否真正落地、成本几何、由谁提供。",
+      "featuredReason": "该文为年度阅读榜盘点，单条信息量有限，但集中反映了2026年智慧农业的三大热点——田间安防机器人、激光除草和自主化商业模式转变，适合作为行业趋势跟踪的入口；具体技术细节与成本数据需回溯原文，故实践价值评分保守。",
+      "url": "https://www.futurefarming.com/smart-farming/2026-top-5-most-read-articles-of-the-year/",
+      "source": {
+        "name": "Future Farming",
+        "nameZh": "未来农业",
+        "tier": "T1",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "futurefarming",
+      "species": "general",
+      "category": "aggtech",
+      "subcategory": "general",
+      "techTags": "",
+      "qualityScore": 66.4,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 28.4,
+      "publishedAt": "2026-12-28T06:00:00.000Z"
+    },
+    {
+      "id": "cmy8dhgae001x12x3uvnx58a6",
+      "titleEn": "Why ABP is sending 150 cattle/year to a beef finishing research yard",
+      "titleZh": "ABP为何每年向肉牛育肥研究场输送150头牛",
+      "summaryZh": "ABP Food Group持续十年向爱尔兰养牛育种联合会（ICBF）位于基尔代尔郡的Tully后代测试中心输送肉牛，每年100头奶牛肉用阉牛和50头母牛，用于采食量、饮水量和甲烷排放测定。这些牛来自ABP位于卡洛的示范农场，该农场每年从Dairy-Beef Gene Ireland项目购入400头犊牛，涉及20头不同公牛的后代。ABP希望借此提升后代胴体重和胴体品质，ICBF则借此收集高质量表型数据，用于育种计划和全生命周期环境排放评估。",
+      "featuredReason": "该报道展示了肉牛加工企业、育种机构与示范农场之间的数据协作模式，涉及采食量、饮水量和甲烷排放等关键表型测定，对奶牛肉用化育种和低碳养殖具有跟踪价值。但材料以项目介绍为主，缺乏具体试验结果和量化效益数据，实践指导性有限，适合作为行业动态持续关注。",
+      "url": "https://www.agriland.ie/farming-news/why-abp-is-sending-150-cattle-year-to-a-beef-finishing-research-yard/",
+      "source": {
+        "name": "Agriland",
+        "nameZh": "爱尔兰农业新闻",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "agriland",
+      "species": "cattle",
+      "category": "livestock",
+      "subcategory": "cattle-sheep",
+      "techTags": "",
+      "qualityScore": 73,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 14,
+      "publishedAt": "2026-12-27T16:00:00.000Z"
+    },
     {
       "id": "cmy5fis170005mr3lho4qf978",
       "titleEn": "A look back at the award-winning machinery of 2026",
@@ -24,7 +124,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 23.7,
+      "heatScore": 0,
       "publishedAt": "2026-12-26T11:00:00.000Z"
     },
     {
@@ -49,7 +149,7 @@
       "multiSourceCount": 1,
       "isFeatured": false,
       "isHot": false,
-      "heatScore": 32.3,
+      "heatScore": 0,
       "publishedAt": "2026-12-26T07:00:00.000Z"
     },
     {
@@ -73,8 +173,8 @@
       "qualityScore": 85,
       "multiSourceCount": 1,
       "isFeatured": true,
-      "isHot": true,
-      "heatScore": 13.2,
+      "isHot": false,
+      "heatScore": 0,
       "publishedAt": "2026-12-25T06:00:00.000Z"
     },
     {
@@ -178,6 +278,31 @@
       "publishedAt": "2026-12-23T11:00:00.000Z"
     },
     {
+      "id": "cmy8dgs70001b12x36d7owgtb",
+      "titleEn": "Pig ProgressPartnerGenePro: Bring genetic progress into your own herdDec 23",
+      "titleZh": "DanBred推出GenePro：将遗传进展引入自有猪群",
+      "summaryZh": "DanBred推出GenePro场内育种方案，面向自行生产后备母猪的猪场，通过AI站公猪精液持续引入遗传进展，并结合Nucleus Management在线育种管理工具进行指数选种、配种规划与近交控制，以及GenePro Advance提供的饲养、培育和选种实操支持，帮助猪场在自繁后备母猪的同时持续提升猪群遗传水平并转化为生产效益。",
+      "featuredReason": "该材料为DanBred GenePro场内育种方案的产品介绍，属于猪业育种管理领域，对自繁后备母猪的规模化猪场具有参考价值，涉及遗传进展引入、指数选种、数据集成与实操支持等环节。但内容以产品宣传为主，缺乏具体生产数据或案例验证，新颖性有限，适合作为猪场育种管理方案跟踪。",
+      "url": "https://www.foodagribusiness.world/pigs/genepro-bring-genetic-progress-into-your-own-herd",
+      "source": {
+        "name": "Pig Progress",
+        "nameZh": "猪业进展",
+        "tier": "T1.5",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "pigprogress",
+      "species": "pig",
+      "category": "livestock",
+      "subcategory": "swine-poultry",
+      "techTags": "",
+      "qualityScore": 74.6,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 0,
+      "publishedAt": "2026-12-23T07:00:00.000Z"
+    },
+    {
       "id": "cmxzqaic200134yeuzz0rpbrq",
       "titleEn": "Dec 23ArticlePig ProgressBig Brother is watching every gilt and sowSows in good body condition are essential for optimal piglet production. At EuroTier 2026, held in November, several technologies were on show that detect whether sows are getting too fat or too thin – and adjust their feed rations accordingly.\n\nIn the future, monitoring sow body condition will increasingly become an automated and continuous process. Weighing scales have been used for this purpose for several years. Recently, various camera and sensor systems have also entered the market to assess sow condition automatically. That trend was clearly visible at EuroTier 2026.\n\nMost of the camera systems work in a similar way. A camera captur...",
       "titleZh": "“老大哥”正盯着每一头后备母猪和经产母猪",
@@ -251,6 +376,31 @@
       "isHot": false,
       "heatScore": 0,
       "publishedAt": "2026-12-23T06:00:00.000Z"
+    },
+    {
+      "id": "cmy8dg6gd000512x3c2itk6we",
+      "titleEn": "Klim, ALDI SÜD team up to build drought resilience in the vegetable supply chain",
+      "titleZh": "Klim与ALDI SÜD合作提升蔬菜供应链抗旱韧性",
+      "summaryZh": "德国超市连锁ALDI SÜD与再生农业服务商Klim启动为期五年的蔬菜种植合作，联合果蔬营销商Gemüsering Stuttgart和普法尔茨地区种植者，在胡萝卜、苤蓝、香草、芝麻菜和西葫芦上测试覆盖作物、堆肥、精准喷施、无人机播种等再生农业措施，重点监测土壤健康、水分与养分效率、产量、碳足迹及土壤碳变化，以增强供应链抗旱能力。",
+      "featuredReason": "该案例将零售商主导的供应链抗旱投资与再生农业的量化监测结合，覆盖多个蔬菜品类和具体农艺措施，对果蔬供应链风险管理具有跟踪价值；但项目尚处启动阶段，缺乏结果数据，实践价值需持续观察。",
+      "url": "https://agfundernews.com/klim-aldi-sud-team-up-to-build-drought-resilience-in-the-vegetable-supply-chain",
+      "source": {
+        "name": "AgFunderNews",
+        "nameZh": "农业科技投",
+        "tier": "T1",
+        "sourceType": "行业新闻站"
+      },
+      "sourceId": "agfundernews",
+      "species": "fruit",
+      "category": "crop",
+      "subcategory": "fruit",
+      "techTags": "",
+      "qualityScore": 78,
+      "multiSourceCount": 1,
+      "isFeatured": false,
+      "isHot": false,
+      "heatScore": 0,
+      "publishedAt": "2026-12-22T17:13:42.000Z"
     },
     {
       "id": "cmxzq9p3300054yeupwln6pcb",
@@ -947,7 +1097,7 @@
       "techTags": "",
       "qualityScore": 82,
       "multiSourceCount": 1,
-      "isFeatured": true,
+      "isFeatured": false,
       "isHot": false,
       "heatScore": 0,
       "publishedAt": "2026-12-11T06:00:00.075Z"

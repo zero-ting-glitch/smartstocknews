@@ -1,5 +1,30 @@
 [
   {
+    "id": "cmy8dhgae001x12x3uvnx58a6",
+    "titleEn": "Why ABP is sending 150 cattle/year to a beef finishing research yard",
+    "titleZh": "ABP为何每年向肉牛育肥研究场输送150头牛",
+    "summaryZh": "ABP Food Group持续十年向爱尔兰养牛育种联合会（ICBF）位于基尔代尔郡的Tully后代测试中心输送肉牛，每年100头奶牛肉用阉牛和50头母牛，用于采食量、饮水量和甲烷排放测定。这些牛来自ABP位于卡洛的示范农场，该农场每年从Dairy-Beef Gene Ireland项目购入400头犊牛，涉及20头不同公牛的后代。ABP希望借此提升后代胴体重和胴体品质，ICBF则借此收集高质量表型数据，用于育种计划和全生命周期环境排放评估。",
+    "featuredReason": "该报道展示了肉牛加工企业、育种机构与示范农场之间的数据协作模式，涉及采食量、饮水量和甲烷排放等关键表型测定，对奶牛肉用化育种和低碳养殖具有跟踪价值。但材料以项目介绍为主，缺乏具体试验结果和量化效益数据，实践指导性有限，适合作为行业动态持续关注。",
+    "url": "https://www.agriland.ie/farming-news/why-abp-is-sending-150-cattle-year-to-a-beef-finishing-research-yard/",
+    "source": {
+      "name": "Agriland",
+      "nameZh": "爱尔兰农业新闻",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "agriland",
+    "species": "cattle",
+    "category": "livestock",
+    "subcategory": "cattle-sheep",
+    "techTags": "",
+    "qualityScore": 73,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 14,
+    "publishedAt": "2026-12-27T16:00:00.000Z"
+  },
+  {
     "id": "cmxzqb5p6001h4yeu3pwavqfs",
     "titleEn": "EFSA review upholds previous conclusion about Bovaer",
     "titleZh": "EFSA复审维持Bovaer安全性结论，建议加强上市后监测",

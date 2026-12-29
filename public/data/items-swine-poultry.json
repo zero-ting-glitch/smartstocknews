@@ -1,5 +1,55 @@
 [
   {
+    "id": "cmy8dgs6o001712x30j087gcz",
+    "titleEn": "Dec 28Expert opinionPig ProgressFreedom farrowing is gaining traction in many ways“I will never go back.” That was the clear message from the pig producers who shared their experiences with free farrowing and loose lactation systems at the recent Freedom in Farrowing and Lactation workshop (FFL26). What are the latest insights in this field? Dr Vivi Aarestrup Moustsen, as one of the organisers of the workshop, looks back.\n\nFFL is the housing system of the future; that much became clear to the 81 stakeholders at the 6th FFL meeting, held 12-13 November 2026 in Herning, Denmark. In total, 51 of them were present in person at the Danish Pig Academy and a further 30 were online. I planned this workshop together with my grea...",
+    "titleZh": "自由分娩与散养哺乳系统正加速推广",
+    "summaryZh": "第六届自由分娩与哺乳研讨会（FFL26）在丹麦举行，81位来自五大洲的专家参会。会议指出，自由分娩系统正成为欧盟猪业未来方向，但面临经济成本、立法协调等挑战。研究建议母猪无阻碍转身宽度至少160厘米，并分享了减排技术、新型筑巢材料BioNest、母猪入栏时机及人员管理经验。多位生产者表示“绝不会回到限位栏”。",
+    "featuredReason": "该报道聚焦猪业福利养殖的关键转型方向——自由分娩与散养哺乳系统，涵盖欧盟立法趋势、空间宽度研究、减排技术、新型筑巢材料及人员管理等多维度最新实践信息，对养猪从业者和行业研究者具有较高参考价值，适合持续跟踪。",
+    "url": "https://www.foodagribusiness.world/pigs/freedom-farrowing-is-gaining-traction-in-many-ways",
+    "source": {
+      "name": "Pig Progress",
+      "nameZh": "猪业进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "pigprogress",
+    "species": "pig",
+    "category": "livestock",
+    "subcategory": "swine-poultry",
+    "techTags": "",
+    "qualityScore": 86.6,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "heatScore": 60.9,
+    "publishedAt": "2026-12-28T14:12:39.220Z"
+  },
+  {
+    "id": "cmy8dgs70001b12x36d7owgtb",
+    "titleEn": "Pig ProgressPartnerGenePro: Bring genetic progress into your own herdDec 23",
+    "titleZh": "DanBred推出GenePro：将遗传进展引入自有猪群",
+    "summaryZh": "DanBred推出GenePro场内育种方案，面向自行生产后备母猪的猪场，通过AI站公猪精液持续引入遗传进展，并结合Nucleus Management在线育种管理工具进行指数选种、配种规划与近交控制，以及GenePro Advance提供的饲养、培育和选种实操支持，帮助猪场在自繁后备母猪的同时持续提升猪群遗传水平并转化为生产效益。",
+    "featuredReason": "该材料为DanBred GenePro场内育种方案的产品介绍，属于猪业育种管理领域，对自繁后备母猪的规模化猪场具有参考价值，涉及遗传进展引入、指数选种、数据集成与实操支持等环节。但内容以产品宣传为主，缺乏具体生产数据或案例验证，新颖性有限，适合作为猪场育种管理方案跟踪。",
+    "url": "https://www.foodagribusiness.world/pigs/genepro-bring-genetic-progress-into-your-own-herd",
+    "source": {
+      "name": "Pig Progress",
+      "nameZh": "猪业进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "pigprogress",
+    "species": "pig",
+    "category": "livestock",
+    "subcategory": "swine-poultry",
+    "techTags": "",
+    "qualityScore": 74.6,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-12-23T07:00:00.000Z"
+  },
+  {
     "id": "cmxzqaic200134yeuzz0rpbrq",
     "titleEn": "Dec 23ArticlePig ProgressBig Brother is watching every gilt and sowSows in good body condition are essential for optimal piglet production. At EuroTier 2026, held in November, several technologies were on show that detect whether sows are getting too fat or too thin – and adjust their feed rations accordingly.\n\nIn the future, monitoring sow body condition will increasingly become an automated and continuous process. Weighing scales have been used for this purpose for several years. Recently, various camera and sensor systems have also entered the market to assess sow condition automatically. That trend was clearly visible at EuroTier 2026.\n\nMost of the camera systems work in a similar way. A camera captur...",
     "titleZh": "“老大哥”正盯着每一头后备母猪和经产母猪",
@@ -119,7 +169,7 @@
     "techTags": "",
     "qualityScore": 82,
     "multiSourceCount": 1,
-    "isFeatured": true,
+    "isFeatured": false,
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-12-11T06:00:00.075Z"

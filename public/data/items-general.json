@@ -1,5 +1,30 @@
 [
   {
+    "id": "cmy8dg1dl000312x3ewbdx54o",
+    "titleEn": "2026 top 5: Most read articles of the year",
+    "titleZh": "2026年度最受关注文章前五：机器人、激光除草与自主化",
+    "summaryZh": "Future Farming盘点2026年阅读量最高的五篇文章：夏威夷玉米田用机器狗巡逻、八款激光除草机对比与选购建议、澳大利亚农场十年自主拖拉机经验及其对制造商的挑战、Monarch Tractors重组后转向自主软件授权，以及温室番茄采摘机器人受作物条件制约的试验结果。整体反映读者关注技术是否真正落地、成本几何、由谁提供。",
+    "featuredReason": "该文为年度阅读榜盘点，单条信息量有限，但集中反映了2026年智慧农业的三大热点——田间安防机器人、激光除草和自主化商业模式转变，适合作为行业趋势跟踪的入口；具体技术细节与成本数据需回溯原文，故实践价值评分保守。",
+    "url": "https://www.futurefarming.com/smart-farming/2026-top-5-most-read-articles-of-the-year/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "general",
+    "category": "aggtech",
+    "subcategory": "general",
+    "techTags": "",
+    "qualityScore": 66.4,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 28.4,
+    "publishedAt": "2026-12-28T06:00:00.000Z"
+  },
+  {
     "id": "cmy5fis170005mr3lho4qf978",
     "titleEn": "A look back at the award-winning machinery of 2026",
     "titleZh": "2026年度获奖农机回顾",
@@ -21,7 +46,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 23.7,
+    "heatScore": 0,
     "publishedAt": "2026-12-26T11:00:00.000Z"
   },
   {
@@ -46,7 +71,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 32.3,
+    "heatScore": 0,
     "publishedAt": "2026-12-26T07:00:00.000Z"
   },
   {

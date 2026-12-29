@@ -20,8 +20,8 @@
     "qualityScore": 85,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
-    "heatScore": 13.2,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-12-25T06:00:00.000Z"
   },
   {
@@ -123,6 +123,31 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-12-23T06:00:00.000Z"
+  },
+  {
+    "id": "cmy8dg6gd000512x3c2itk6we",
+    "titleEn": "Klim, ALDI SÜD team up to build drought resilience in the vegetable supply chain",
+    "titleZh": "Klim与ALDI SÜD合作提升蔬菜供应链抗旱韧性",
+    "summaryZh": "德国超市连锁ALDI SÜD与再生农业服务商Klim启动为期五年的蔬菜种植合作，联合果蔬营销商Gemüsering Stuttgart和普法尔茨地区种植者，在胡萝卜、苤蓝、香草、芝麻菜和西葫芦上测试覆盖作物、堆肥、精准喷施、无人机播种等再生农业措施，重点监测土壤健康、水分与养分效率、产量、碳足迹及土壤碳变化，以增强供应链抗旱能力。",
+    "featuredReason": "该案例将零售商主导的供应链抗旱投资与再生农业的量化监测结合，覆盖多个蔬菜品类和具体农艺措施，对果蔬供应链风险管理具有跟踪价值；但项目尚处启动阶段，缺乏结果数据，实践价值需持续观察。",
+    "url": "https://agfundernews.com/klim-aldi-sud-team-up-to-build-drought-resilience-in-the-vegetable-supply-chain",
+    "source": {
+      "name": "AgFunderNews",
+      "nameZh": "农业科技投",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "agfundernews",
+    "species": "fruit",
+    "category": "crop",
+    "subcategory": "fruit",
+    "techTags": "",
+    "qualityScore": 78,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-12-22T17:13:42.000Z"
   },
   {
     "id": "cmxzq9ul500074yeuqtwv0g08",

@@ -975,6 +975,31 @@
     "publishedAt": "2026-12-23T11:00:00.000Z"
   },
   {
+    "id": "cmy8dgs6o001712x30j087gcz",
+    "titleEn": "Dec 28Expert opinionPig ProgressFreedom farrowing is gaining traction in many ways“I will never go back.” That was the clear message from the pig producers who shared their experiences with free farrowing and loose lactation systems at the recent Freedom in Farrowing and Lactation workshop (FFL26). What are the latest insights in this field? Dr Vivi Aarestrup Moustsen, as one of the organisers of the workshop, looks back.\n\nFFL is the housing system of the future; that much became clear to the 81 stakeholders at the 6th FFL meeting, held 12-13 November 2026 in Herning, Denmark. In total, 51 of them were present in person at the Danish Pig Academy and a further 30 were online. I planned this workshop together with my grea...",
+    "titleZh": "自由分娩与散养哺乳系统正加速推广",
+    "summaryZh": "第六届自由分娩与哺乳研讨会（FFL26）在丹麦举行，81位来自五大洲的专家参会。会议指出，自由分娩系统正成为欧盟猪业未来方向，但面临经济成本、立法协调等挑战。研究建议母猪无阻碍转身宽度至少160厘米，并分享了减排技术、新型筑巢材料BioNest、母猪入栏时机及人员管理经验。多位生产者表示“绝不会回到限位栏”。",
+    "featuredReason": "该报道聚焦猪业福利养殖的关键转型方向——自由分娩与散养哺乳系统，涵盖欧盟立法趋势、空间宽度研究、减排技术、新型筑巢材料及人员管理等多维度最新实践信息，对养猪从业者和行业研究者具有较高参考价值，适合持续跟踪。",
+    "url": "https://www.foodagribusiness.world/pigs/freedom-farrowing-is-gaining-traction-in-many-ways",
+    "source": {
+      "name": "Pig Progress",
+      "nameZh": "猪业进展",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "pigprogress",
+    "species": "pig",
+    "category": "livestock",
+    "subcategory": "swine-poultry",
+    "techTags": "",
+    "qualityScore": 86.6,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "heatScore": 60.9,
+    "publishedAt": "2026-12-28T14:12:39.220Z"
+  },
+  {
     "id": "cmrvh8b91000x94umctokkb9u",
     "titleEn": "又一大模型公司杀入农业！零一万物联手正大集团合资，要用AI接管蛋鸡养殖场",
     "titleZh": "又一大模型公司杀入农业！零一万物联手正大集团合资，要用AI接管蛋鸡养殖场",
@@ -1420,8 +1445,8 @@
     "qualityScore": 85,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
-    "heatScore": 13.2,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-12-25T06:00:00.000Z"
   },
   {
@@ -2000,6 +2025,31 @@
     "publishedAt": "2026-09-13T05:00:00.000Z"
   },
   {
+    "id": "cmy8dg1dg000112x34inuwryf",
+    "titleEn": "2026, the year laser weeders made their breakthrough",
+    "titleZh": "2026：激光除草机迎来突破之年",
+    "summaryZh": "文章回顾激光除草机从2021年Carbon Robotics的自主机器人起步，到2026年全球厂商和初创企业竞相涌入的市场格局。作者指出，激光除草机先在有机高值蔬菜中立足，其真正优势在于作物行内贴近植株的杂草；但成本、作业效率和能耗仍远不及喷雾器和机械锄。随着竞争加剧及中国厂商加入，设备将更快、更轻、更节能、更便宜，2026年或成为激光除草机确立为严肃农机品类的年份。",
+    "featuredReason": "该文由行业资深主编撰写，系统梳理激光除草机从单一厂商到全球竞相入局的演变，并给出成本、效率、能耗的现实对比，对判断精准除草技术路线和商业化节奏有参考价值；虽为评论性文章、缺少一手数据，但适合作为跟踪该品类发展的背景材料。",
+    "url": "https://www.futurefarming.com/crop-solutions/weed-pest-control/2026-the-year-laser-weeders-made-their-breakthrough/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 83.4,
+    "multiSourceCount": 1,
+    "isFeatured": true,
+    "isHot": true,
+    "heatScore": 46.1,
+    "publishedAt": "2026-12-28T06:30:00.000Z"
+  },
+  {
     "id": "cmv4u05ei01hfuproj4vmu3ti",
     "titleEn": "Poultry WorldPartnerHow real-time egg counting helps detect production drops earlyOct 7",
     "titleZh": "实时鸡蛋计数如何帮助早期发现产蛋量下降",
@@ -2498,31 +2548,6 @@
     "isHot": false,
     "heatScore": 0,
     "publishedAt": "2026-07-21T23:30:00.000Z"
-  },
-  {
-    "id": "cmxj4jz5200273vmf9kfwmzw3",
-    "titleEn": "Dec 11ArticlePig ProgressFarm Visit: More piglets and healthier sows in five-star farrowing houseBoth the sows and piglets enjoy excellent conditions in the farrowing house run by Mickaël and Yann Le Hellaye. Every conceivable luxury is provided, and for the piglets, the buffet is open around the clock.\n\nNewborn piglets need a little time to find their bearings on the Le Hellaye brothers’ farm. The free-farrowing pens measure 2.70 × 2.60 metres, providing more than 7 square metres of space. To guide the piglets in the right direction, the creep area is equipped with LED lighting and a red heat lamp. The red light is switched off when the piglets are 36 hours old. By then, they have learnt their way around.\n\nAs well as being spacious,...",
-    "titleZh": "五星级产房：更多仔猪与更健康的母猪",
-    "summaryZh": "法国Le Hellaye兄弟农场新建自由分娩猪舍，每栏面积超7平方米，配备移动地板、沼气加热、自动液态饲喂和垫料降温系统。自2025年3月启用以来，每窝断奶仔猪增加1头，达到15.5头，压死仔猪从0.6头降至0.15头，母猪死亡率仅5%。",
-    "featuredReason": "该报道详细展示了欧洲自由分娩猪舍的工程配置与生产数据，对国内猪场改造产房、降低压死率有直接参考价值；但单场案例、成本较高，需结合本地条件评估。",
-    "url": "https://www.foodagribusiness.world/pigs/farm-visit-more-piglets-and-healthier-sows-in-five-star-farrowing-house",
-    "source": {
-      "name": "Pig Progress",
-      "nameZh": "猪业进展",
-      "tier": "T1.5",
-      "sourceType": "行业新闻站"
-    },
-    "sourceId": "pigprogress",
-    "species": "pig",
-    "category": "livestock",
-    "subcategory": "swine-poultry",
-    "techTags": "",
-    "qualityScore": 82,
-    "multiSourceCount": 1,
-    "isFeatured": true,
-    "isHot": false,
-    "heatScore": 0,
-    "publishedAt": "2026-12-11T06:00:00.075Z"
   },
   {
     "id": "cmuksoaes01nld7bez59nh8av",
