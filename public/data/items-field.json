@@ -1,5 +1,30 @@
 [
   {
+    "id": "cmycn67sx0001vl1w5unhzdut",
+    "titleEn": "2026 top 5: Most read articles on robots",
+    "titleZh": "2026年度机器人文章阅读量前五",
+    "summaryZh": "Future Farming盘点2026年读者阅读量最高的5篇机器人文章，涵盖夏威夷玉米田机器人犬巡逻、温室番茄采摘机器人试验、丹麦Robotti制造商Agrointelli破产、挪威AutoAgri推出IC12自主作业平台，以及荷兰农户对AgBot一年的试用评价。整体显示机器人正从试验田走向日常农事，但商业化与投资时机仍存挑战。",
+    "featuredReason": "该文为年度阅读量榜单，反映行业关注焦点：机器人犬、采摘机器人、企业破产、自主平台与农户投资观望并存，适合作为大田机器人商业化进程的跟踪线索；但材料为榜单摘要，缺少技术细节与数据，实践指导价值有限。",
+    "url": "https://www.futurefarming.com/tech-in-focus/field-robots/2026-top-5-most-read-articles-on-robots/",
+    "source": {
+      "name": "Future Farming",
+      "nameZh": "未来农业",
+      "tier": "T1",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "futurefarming",
+    "species": "field",
+    "category": "crop",
+    "subcategory": "field",
+    "techTags": "",
+    "qualityScore": 67,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 0,
+    "publishedAt": "2026-12-30T06:00:00.000Z"
+  },
+  {
     "id": "cmy8dg1dg000112x34inuwryf",
     "titleEn": "2026, the year laser weeders made their breakthrough",
     "titleZh": "2026：激光除草机迎来突破之年",
@@ -20,8 +45,8 @@
     "qualityScore": 83.4,
     "multiSourceCount": 1,
     "isFeatured": true,
-    "isHot": true,
-    "heatScore": 46.1,
+    "isHot": false,
+    "heatScore": 0,
     "publishedAt": "2026-12-28T06:30:00.000Z"
   },
   {
