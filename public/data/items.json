@@ -1,5 +1,30 @@
 [
   {
+    "id": "cmye1e0ec00078y4emxz3n7dy",
+    "titleEn": "Will virtual fencing be the next step for dairy farmers?",
+    "titleZh": "虚拟围栏会成为奶农的下一步吗？",
+    "summaryZh": "文章介绍虚拟围栏技术在爱尔兰农业中的应用：通过牛只佩戴的项圈发出声音提示和轻微电脉冲来替代实体围栏，农民可用手机远程划分牧场。该技术主要被采用ABC机器人挤奶系统的奶农以及丘陵地形农户使用。Teagasc在Moorepark的研究显示，80头奶牛分两组试验，虚拟围栏组将牧场分为三次分配，四周内音频提示从每头每天7.3次升至10.9次，电脉冲稳定在0.3次，采食前后产量和产奶量无差异，表明奶牛能良好适应音频提示。",
+    "featuredReason": "虚拟围栏是智慧畜牧领域的新兴技术，该报道提供了Teagasc的实证研究数据，涵盖动物福利、生产性能和劳动力节省等关键维度，对奶农和肉牛养殖者具有参考价值。虽然材料为单一新闻报道，但研究数据具体，适合作为技术跟踪和决策参考。",
+    "url": "https://www.agriland.ie/farming-news/will-virtual-fencing-be-the-next-step-for-dairy-farmers/",
+    "source": {
+      "name": "Agriland",
+      "nameZh": "爱尔兰农业新闻",
+      "tier": "T1.5",
+      "sourceType": "行业新闻站"
+    },
+    "sourceId": "agriland",
+    "species": "cattle",
+    "category": "livestock",
+    "subcategory": "cattle-sheep",
+    "techTags": "",
+    "qualityScore": 80,
+    "multiSourceCount": 1,
+    "isFeatured": false,
+    "isHot": false,
+    "heatScore": 79.7,
+    "publishedAt": "2027-01-02T06:15:00.000Z"
+  },
+  {
     "id": "cmycn6cfl0003vl1w66mw1ptw",
     "titleEn": "AI lending, cybersecurity tools, and ag biologicals: AFN’s top guests posts in 2026 show abundant opportunity in agrifoodtech",
     "titleZh": "AI贷款、网络安全工具与农业生物制剂：AFN 2026年热门客座文章显示农业食品科技机遇丰富",
@@ -21,7 +46,7 @@
     "multiSourceCount": 1,
     "isFeatured": false,
     "isHot": false,
-    "heatScore": 29.3,
+    "heatScore": -5.7,
     "publishedAt": "2026-12-31T11:00:21.000Z"
   },
   {
